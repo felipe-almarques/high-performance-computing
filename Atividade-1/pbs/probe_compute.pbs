@@ -1,0 +1,29 @@
+#!/bin/bash
+# -----------------------------------------------------------------------------
+# Job curto (fila `testes`, 2 CPUs, 5 min) para inspecionar um nó de computação:
+# OFED, HCA InfiniBand, CPU, acesso à internet e Apptainer.
+#   qsub pbs/probe_compute.pbs
+# -----------------------------------------------------------------------------
+#PBS -N ativ1-probe
+#PBS -q testes
+#PBS -l nodes=1:ppn=2
+#PBS -l walltime=00:05:00
+#PBS -j oe
+
+cd "$PBS_O_WORKDIR"
+sec() { printf '\n===== %s =====\n' "$*"; }
+
+sec "nó"; hostname; uname -r; grep PRETTY_NAME /etc/os-release
+sec "CPU"; lscpu | grep -E 'Model name|^CPU\(s\)|NUMA node'
+sec "OFED"; command -v ofed_info >/dev/null && ofed_info -s || echo "ofed_info: não encontrado"
+rpm -q rdma-core libibverbs mlnx-ofa_kernel 2>/dev/null
+sec "HCA"
+command -v ibv_devinfo >/dev/null && ibv_devinfo | grep -E 'hca_id|fw_ver|board_id|link_layer|state|active_width|active_speed'
+for p in /sys/class/infiniband/*/ports/*; do
+  [ -r "$p/rate" ] && echo "$p: $(cat "$p/rate") $(cat "$p/state")"
+done
+command -v ibstat >/dev/null && ibstat | grep -E "CA '|Rate|State|Link layer"
+sec "Internet no nó de computação"
+curl -sI --max-time 10 https://github.com | head -1 || echo "sem acesso"
+sec "Apptainer"; module load apptainer/1.5.0 && apptainer --version
+sec "ssh entre nós (necessário para o hydra)"; ls /etc/pam.d | grep -i pbs; command -v pbs_tmrsh

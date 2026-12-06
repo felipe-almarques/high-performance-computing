@@ -1,0 +1,27 @@
+#!/bin/bash
+# -----------------------------------------------------------------------------
+# Passo 1b: compila o ambiente Spack (MPICH 5.0.2 + UCX 1.23.0 + OSU 7.5.3)
+# em um nó de computação, evitando carga no nó de login compartilhado.
+#   qsub pbs/spack_install.pbs
+# -----------------------------------------------------------------------------
+#PBS -N ativ1-spack
+#PBS -q par16
+#PBS -l nodes=1:ppn=16
+#PBS -l walltime=02:00:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+source ./env.sh
+source "$SPACK_ROOT/share/spack/setup-env.sh"
+spack env activate -d "$SPACK_ENV_DIR"
+
+echo "Nó: $(hostname)  Início: $(date -Is)"
+# Build stage em disco local do nó (rápido, sem I/O no FS compartilhado)
+export TMPDIR="/tmp/$USER-spack-$PBS_JOBID"; mkdir -p "$TMPDIR"
+trap 'rm -rf "$TMPDIR"' EXIT
+
+spack install --fail-fast -j "${PBS_NP:-16}"
+
+spack find -lvd
+echo "Fim: $(date -Is)"

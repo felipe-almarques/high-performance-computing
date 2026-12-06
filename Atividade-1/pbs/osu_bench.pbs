@@ -1,0 +1,111 @@
+#!/bin/bash
+# -----------------------------------------------------------------------------
+# Passo 3: osu_bw e osu_latency entre 2 nós (1 processo MPI por nó), nativo
+# (MPICH do Spack) e em contêiner (Apptainer, lançado pelo mpiexec do host).
+#
+# Os dois cenários rodam NO MESMO JOB, no mesmo par de nós, com os mesmos
+# tamanhos de mensagem e parâmetros, intercalados a cada repetição (a ordem
+# alterna entre repetições para não favorecer nenhum cenário).
+#
+#   qsub pbs/osu_bench.pbs                 # 5 repetições (padrão)
+#   qsub -v REPS=3 pbs/osu_bench.pbs
+#
+# A fila parexp só aceita nós inteiros (48 núcleos), por isso o job reserva 2
+# nós completos e exclusivos (place=scatter:excl garante nós distintos), mas usa
+# 1 núcleo por nó: o walltime é curto para minimizar o tempo de recursos
+# reservados. parexp foi escolhida por ter nós menores (48 vs 128 núcleos) e
+# menor custo em UAs que a paralela.
+# -----------------------------------------------------------------------------
+#PBS -N ativ1-osu
+#PBS -q parexp
+#PBS -l select=2:ncpus=48:mpiprocs=1
+#PBS -l place=scatter:excl
+#PBS -l walltime=00:40:00
+#PBS -j oe
+
+cd "$PBS_O_WORKDIR"
+source ./env.sh
+source "$SPACK_ROOT/share/spack/setup-env.sh"
+spack env activate -d "$SPACK_ENV_DIR"
+module load "$APPTAINER_MODULE"
+
+REPS="${REPS:-5}"
+JOBID="${PBS_JOBID%%.*}"
+OUT="$ATIV1_DIR/results/run_$JOBID"
+mkdir -p "$OUT/native" "$OUT/container" "$OUT/check"
+
+# ---- Nós e parâmetros comuns ------------------------------------------------
+mapfile -t NODES < <(sort -u "$PBS_NODEFILE")
+if [ "${#NODES[@]}" -ne 2 ]; then echo "ERRO: esperava 2 nós, obtive ${#NODES[@]}"; exit 1; fi
+HOSTS="${NODES[0]},${NODES[1]}"
+
+export UCX_NET_DEVICES="$IB_DEV"       # força a HCA InfiniBand
+# Processos remotos iniciados via PBS TM (pbs_tmrsh), não por ssh: o PBS
+# contabiliza e limpa os processos ao final do job.
+MPIEXEC=(mpiexec -launcher rsh -launcher-exec /opt/pbs/bin/pbs_tmrsh
+         -n 2 -ppn 1 -hosts "$HOSTS" -bind-to core)
+
+OSU_HOST_DIR="$SPACK_ENV_DIR/.spack-env/view/libexec/osu-micro-benchmarks/mpi/pt2pt"
+SIZES="1:4194304"
+declare -A ARGS=(
+  [latency]="-m $SIZES -x 1000 -i 10000"
+  [bw]="-m $SIZES -x 50 -i 500 -W 64"
+)
+
+run_native()    { "${MPIEXEC[@]}" "$OSU_HOST_DIR/osu_$1" ${ARGS[$1]}; }
+# LD_LIBRARY_PATH do host é removido para garantir que o binário do contêiner
+# use apenas o MPICH/UCX do próprio contêiner.
+run_container() { env -u LD_LIBRARY_PATH "${MPIEXEC[@]}" apptainer exec "$SIF" "$OSU_CTR_DIR/osu_$1" ${ARGS[$1]}; }
+
+header() {  # cabeçalho de cada log (linhas "##" são ignoradas pelo parser)
+  echo "## job=$PBS_JOBID scenario=$1 test=osu_$2 rep=$3 hosts=$HOSTS"
+  echo "## date=$(date -Is) UCX_NET_DEVICES=$UCX_NET_DEVICES args=${ARGS[$2]}"
+}
+
+# ---- Registro do ambiente ----------------------------------------------------
+{
+  echo "job=$PBS_JOBID queue=$PBS_QUEUE hosts=$HOSTS reps=$REPS"
+  echo "--- host"; mpichversion; ucx_info -v; spack find -lv mpich ucx osu-micro-benchmarks
+  echo "--- contêiner ($SIF)"; sha256sum "$SIF"
+  apptainer exec "$SIF" mpichversion; apptainer exec "$SIF" ucx_info -v
+  echo "--- bibliotecas: nativo"; ldd "$OSU_HOST_DIR/osu_bw"
+  echo "--- bibliotecas: contêiner"; env -u LD_LIBRARY_PATH apptainer exec "$SIF" ldd "$OSU_CTR_DIR/osu_bw"
+  echo "--- nós"
+  "${MPIEXEC[@]}" -l bash -c 'hostname; uname -r; ofed_info -s 2>/dev/null; lscpu | grep "Model name";
+     cat /sys/class/infiniband/'"${IB_DEV%%:*}"'/ports/'"${IB_DEV##*:}"'/rate'
+  echo "--- dispositivos UCX visíveis dentro do contêiner"
+  env -u LD_LIBRARY_PATH "${MPIEXEC[@]}" -l apptainer exec "$SIF" ucx_info -d | grep -E 'Transport:|Device:' | sort -u
+} > "$OUT/environment.txt" 2>&1
+
+# ---- Verificação de uso do InfiniBand -----------------------------------------
+# (1) contadores de bytes transmitidos da porta IB antes/depois de uma transferência
+# (2) UCX_PROTO_INFO=y mostra os transportes/protocolos escolhidos pelo UCX
+ib_xmit() {
+  "${MPIEXEC[@]}" -l bash -c 'echo $(hostname) $(cat /sys/class/infiniband/'"${IB_DEV%%:*}"'/ports/'"${IB_DEV##*:}"'/counters/port_xmit_data)'
+}
+for sc in native container; do
+  {
+    echo "### $sc: port_xmit_data (unidades de 4 bytes) antes"; ib_xmit
+    if [ "$sc" = native ]; then
+      UCX_PROTO_INFO=y "${MPIEXEC[@]}" "$OSU_HOST_DIR/osu_bw" -m 4194304:4194304 -x 10 -i 100 -W 64
+    else
+      UCX_PROTO_INFO=y env -u LD_LIBRARY_PATH "${MPIEXEC[@]}" apptainer exec "$SIF" "$OSU_CTR_DIR/osu_bw" -m 4194304:4194304 -x 10 -i 100 -W 64
+    fi
+    echo "### $sc: port_xmit_data depois"; ib_xmit
+    echo "### dados esperados: 110 iterações x 64 msgs x 4 MiB = $((110*64*4194304)) bytes"
+  } > "$OUT/check/ib_check_$sc.log" 2>&1
+done
+
+# ---- Experimentos ---------------------------------------------------------------
+for r in $(seq 1 "$REPS"); do
+  if (( r % 2 )); then order=(native container); else order=(container native); fi
+  for t in latency bw; do
+    for sc in "${order[@]}"; do
+      log="$OUT/$sc/osu_${t}_rep${r}.log"
+      { header "$sc" "$t" "$r"; "run_$sc" "$t"; echo "## exit=$?"; } > "$log" 2>&1
+      echo "$(date +%T) rep=$r $t $sc -> $(tail -1 "$log")"
+    done
+  done
+done
+
+echo "Resultados em $OUT"

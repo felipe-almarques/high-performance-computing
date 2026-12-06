@@ -1,0 +1,59 @@
+# -----------------------------------------------------------------------------
+# Ambiente Spack da Atividade 1 - MPICH (CH4 + UCX) e OSU Micro-Benchmarks no host
+#
+#   Spack:              v1.2.2 (clone em $HOME, ver scripts/01_spack_setup.sh)
+#   Pacotes (builtin):  spack-packages@ddbf8301 (develop, 2026-12-05), único
+#                       commit com MPICH 5.0.2, UCX 1.23.0 e OSU 7.5.3
+#   Compilador:         GCC do sistema (AlmaLinux 8.10), registrado como externo
+#   rdma-core:          48.0, a mesma versão do sistema (AlmaLinux 8.10; o Lovelace
+#                       não usa MLNX_OFED). Como o cluster não tem rdma-core-devel,
+#                       é compilado pelo Spack; a versão 48.0 vem do overlay
+#                       repo/spack_repo/ativ1 (o builtin só tem 47.1 e 49.0+)
+#   Alvo:               zen (-march=znver1): o GCC 8.5 não suporta znver2 (só GCC>=9);
+#                       roda nos nós Zen2 (EPYC 7282/7662) e Zen3 (EPYC 7443)
+#
+# O spack.lock gerado ao concretizar contém a especificação concreta completa.
+# -----------------------------------------------------------------------------
+spack:
+  # Spack 1.x: variantes ANTES de %gcc (o que vem depois de %gcc se aplica ao compilador)
+  specs:
+  - mpich@5.0.2 device=ch4 netmod=ucx pmi=default +hydra +romio ~fortran ~cuda ~rocm ~slurm ~verbs ~xpmem %gcc
+  - ucx@1.23.0 +verbs +rc +ud +dc +mlx5_dv +ib_hw_tm +dm +rdmacm +cma +optimizations ~logging ~debug ~assertions ~parameter_checking ~thread_multiple ~cuda ~knem ~xpmem ~gdrcopy %gcc
+  - osu-micro-benchmarks@7.5.3 ~cuda ~rocm %gcc
+
+  repos:
+    ativ1: $env/repo/spack_repo/ativ1
+    builtin:
+      git: https://github.com/spack/spack-packages.git
+      commit: ddbf8301d314a84c323d1f7bc926fcd416abd3ab
+
+  concretizer:
+    unify: true
+    reuse: false
+
+  config:
+    build_jobs: 16
+
+  packages:
+    all:
+      require: [target=zen]
+    rdma-core:
+      require: ['@48.0 ~pyverbs ~man_pages ~static build_type=Release']
+    c:
+      require: [gcc]
+    cxx:
+      require: [gcc]
+    mpi:
+      require: [mpich]
+    gcc:
+      externals:
+      - spec: gcc@8.5.0 languages:='c,c++,fortran'
+        prefix: /usr
+        extra_attributes:
+          compilers:
+            c: /usr/bin/gcc
+            cxx: /usr/bin/g++
+            fortran: /usr/bin/gfortran
+      buildable: false
+
+  view: true

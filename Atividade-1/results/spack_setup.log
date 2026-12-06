@@ -1,0 +1,36 @@
+rdma-core do sistema: rdma-core-48.0-1.el8.x86_64 package rdma-core-devel is not installed 
+spack: 1.2.2 (3e19345b6e12f5ff1b874f4059622fc6a1fd804a)
+[+] ativ1      v2.5    /home/lovelace/proj/proj1164/f236106/hpc-ativ1/spack/repo/spack_repo/ativ1
+[+] builtin    v2.2    /home/lovelace/proj/proj1164/f236106/.cache/spack-ativ1/package_repos/fncqgg4/repos/spack_repo/builtin
+==> Error: failed to concretize `mpich@5.0.2~cuda~fortran+hydra~rocm+romio~slurm~verbs~xpmem device=ch4 netmod=ucx pmi=default %gcc`, `ucx@1.23.0~assertions+cma~cuda+dc~debug+dm~gdrcopy+ib_hw_tm~knem~logging+mlx5_dv+optimizations~parameter_checking+rc+rdmacm~thread_multiple+ud+verbs~xpmem %gcc`, `osu-micro-benchmarks@7.5.3~cuda~rocm %gcc` for the following reasons:
+     1. ucx compiler 'gcc@8.5.0' incompatible with 'target=zen2'
+     2. osu-micro-benchmarks compiler 'gcc@8.5.0' incompatible with 'target=zen2'
+     3. mpich compiler 'gcc@8.5.0' incompatible with 'target=zen2'
+     4. Only external, or concrete, compilers are allowed for the cxx language
+     5. Only external, or concrete, compilers are allowed for the c language
+     6. bison: bison is likely miscompiled by oneapi compilers, see https://github.com/spack/spack/issues/37172
+     7. bison: bison is likely miscompiled by oneapi compilers, see https://github.com/spack/spack/issues/37172
+        required because conflict is triggered when %oneapi 
+          required because flex depends on bison 
+            required because libnl depends on flex 
+              required because rdma-core depends on libnl 
+                required because ucx depends on rdma-core when +rdmacm 
+                  required because mpich depends on ucx when netmod=ucx 
+                    required because mpich is a requirement for package mpi 
+                      required because mpich@5.0.2~cuda~fortran+hydra~rocm+romio~slurm~verbs~xpmem device=ch4 netmod=ucx pmi=default %gcc requested explicitly 
+                    required because mpich@5.0.2~cuda~fortran+hydra~rocm+romio~slurm~verbs~xpmem device=ch4 netmod=ucx pmi=default %gcc requested explicitly 
+                  required because ucx@1.23.0~assertions+cma~cuda+dc~debug+dm~gdrcopy+ib_hw_tm~knem~logging+mlx5_dv+optimizations~parameter_checking+rc+rdmacm~thread_multiple+ud+verbs~xpmem %gcc requested explicitly 
+                required because ucx depends on rdma-core when +verbs 
+          required because libnl depends on bison 
+        required because conflict constraint  
+          required because flex depends on bison 
+            required because libnl depends on flex 
+              required because rdma-core depends on libnl 
+                required because ucx depends on rdma-core when +rdmacm 
+                  required because mpich depends on ucx when netmod=ucx 
+                    required because mpich is a requirement for package mpi 
+                      required because mpich@5.0.2~cuda~fortran+hydra~rocm+romio~slurm~verbs~xpmem device=ch4 netmod=ucx pmi=default %gcc requested explicitly 
+                    required because mpich@5.0.2~cuda~fortran+hydra~rocm+romio~slurm~verbs~xpmem device=ch4 netmod=ucx pmi=default %gcc requested explicitly 
+                  required because ucx@1.23.0~assertions+cma~cuda+dc~debug+dm~gdrcopy+ib_hw_tm~knem~logging+mlx5_dv+optimizations~parameter_checking+rc+rdmacm~thread_multiple+ud+verbs~xpmem %gcc requested explicitly 
+                required because ucx depends on rdma-core when +verbs 
+          required because libnl depends on bison . You could consider setting `concretizer:unify` to `when_possible` or `false` to allow multiple versions of some packages.

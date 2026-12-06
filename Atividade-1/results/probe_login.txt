@@ -1,0 +1,244 @@
+
+===== host / SO =====
+lovelace.ada.cenapad.unicamp.br
+4.18.0-553.150.1.el8_10.x86_64
+NAME="AlmaLinux"
+VERSION="8.10 (Cerulean Leopard)"
+
+===== CPU =====
+CPU(s):              16
+Socket(s):           1
+NUMA node(s):        1
+Model name:          AMD EPYC 7282 16-Core Processor
+
+===== OFED / rdma-core =====
+ofed_info: não encontrado
+rdma-core-48.0-1.el8.x86_64
+libibverbs-48.0-1.el8.x86_64
+ucx-1.15.0-2.el8.x86_64
+package mlnx-ofa_kernel is not installed
+
+===== Dispositivos InfiniBand =====
+mlx5_0
+/sys/class/infiniband/mlx5_0/ports/1: 100 Gb/sec (2X HDR) 4: ACTIVE
+
+===== Compiladores =====
+gcc (GCC) 8.5.0 20210514 (Red Hat 8.5.0-28)
+/usr/bin/gfortran
+GNU Fortran (GCC) 8.5.0 20210514 (Red Hat 8.5.0-28)
+
+===== Módulos relevantes =====
+/opt/ohpc/pub/moduledeps/gnu9-openmpi4:
+trilinos/13.2.0-gcc-9.4.0
+/opt/ohpc/pub/moduledeps/gnu9-mvapich2:
+scalapack/2.1.0-gcc-9.4.0-mvapich2
+trilinos/13.2.0-gcc-9.4.0-mvapich2
+/opt/ohpc/pub/moduledeps/gnu9:
+openblas/0.3.7-gcc-9.4.0
+gnu9/
+gnu9/9.4.0
+singularity/
+singularity/3.7.1
+ucx/
+ucx/1.15.0
+/opt/pub/spack/modulefiles:
+adios2/2.8.3-gcc-12.2.0
+amdscalapack/4.2.0-gcc-12.2.0
+anaconda2/2019.10-gcc-9.4.0
+antlr/2.7.7-gcc-9.4.0
+apr-util/1.6.1-gcc-9.4.0
+apr/1.6.2-gcc-9.4.0
+armadillo/12.2.0-gcc-9.4.0
+arpack-ng/3.8.0-gcc-9.4.0
+autoconf-archive/2019.01.06-gcc-8.5.0
+autoconf/2.69-gcc-9.4.0
+autoconf/2.69-gcc-11.2.0
+autoconf/2.69-gcc-15.2.0
+automake/1.16.1-gcc-9.4.0
+automake/1.16.1-gcc-11.2.0
+automake/1.16.1-gcc-15.2.0
+automake/1.16.5-gcc-9.4.0
+bdftopcf/1.0.5-gcc-9.4.0
+bdftopcf/1.1-gcc-12.2.0
+bdw-gc/8.2.2-gcc-9.4.0
+berkeley-db/18.1.40-gcc-9.4.0
+berkeley-db/18.1.40-gcc-12.2.0
+binutils/2.37-gcc-9.4.0
+binutils/2.40-gcc-9.4.0
+binutils/2.40-gcc-12.2.0
+binutils/2.44-gcc-8.5.0
+bison/3.0.4-gcc-9.4.0
+
+===== Apptainer =====
+apptainer version 1.5.0
+entradas em /etc/subuid: 0
+
+===== Acesso à internet (login) =====
+HTTP/2 200 
+
+===== Filas PBS =====
+Queue              Max   Tot Ena Str   Que   Run   Hld   Wat   Trn   Ext Type
+---------------- ----- ----- --- --- ----- ----- ----- ----- ----- ----- ----
+par128               0   125 yes yes    85    38     0     0     0     0 Exe*
+paralela             0     5 yes yes     0     5     0     0     0     0 Exe*
+expressa             0     0  no  no     0     0     0     0     0     0 Exe*
+testes               0     3 yes yes     0     3     0     0     0     0 Exe*
+serial               0     7 yes yes     0     7     0     0     0     0 Exe*
+memshort             0     2 yes yes     1     1     0     0     0     0 Exe*
+duasgpus             0     7 yes yes     4     2     1     0     0     0 Exe*
+testegpu             0     0 yes yes     0     0     0     0     0     0 Exe*
+umagpu               0    29 yes yes    22     4     3     0     0     0 Exe*
+memlong              0     3 yes yes     2     1     0     0     0     0 Exe*
+suporte              0     0  no yes     0     0     0     0     0     0 Exe*
+vhpc                 0     0  no  no     0     0     0     0     0     0 Exe*
+par16                0    42 yes yes     8    34     0     0     0     0 Exe*
+versatus128          0     0  no yes     0     0     0     0     0     0 Exe*
+par16sup             0     0  no  no     0     0     0     0     0     0 Exe*
+testessup            0     0  no  no     0     0     0     0     0     0 Exe*
+serialsup            0     0  no  no     0     0     0     0     0     0 Exe*
+par128sup            0     0  no yes     0     0     0     0     0     0 Exe*
+parexp               0     7 yes yes     0     5     2     0     0     0 Exe*
+miggpu               0     9 yes yes     6     2     1     0     0     0 Exe*
+parfem               0     3 yes yes     0     3     0     0     0     0 Exe*
+miggpu24h            0     5 yes yes     4     1     0     0     0     0 Exe*
+parfeq               0     4 yes yes     1     3     0     0     0     0 Exe*
+feqgpu               0     1 yes yes     0     1     0     0     0     0 Exe*
+testesup             0     0  no yes     0     0     0     0     0     0 Exe*
+--- parexp
+    resources_max.ncpus = 528
+    resources_max.nodect = 11
+    resources_max.walltime = 24:00:00
+    resources_min.ncpus = 48
+    resources_min.nodect = 1
+    resources_default.ncpus = 48
+    resources_default.nodect = 1
+    resources_default.place = free
+    resources_default.Qlist = parexp
+    resources_default.walltime = 24:00:00
+    default_chunk.Qlist = parexp
+    max_run = [g:PBS_GENERIC=5]
+    max_run = [u:PBS_GENERIC=3]
+    enabled = True
+    started = True
+--- paralela
+    resources_max.ncpus = 1280
+    resources_max.nodect = 10
+    resources_max.Qlist = paralela
+    resources_max.walltime = 72:00:00
+    resources_min.ncpus = 256
+    resources_min.nodect = 2
+    resources_min.Qlist = paralela
+    resources_default.place = scatter:exclhost
+    resources_default.Qlist = paralela
+    resources_default.walltime = 72:00:00
+    default_chunk.ncpus = 128
+    default_chunk.Qlist = paralela
+    max_run = [g:PBS_GENERIC=6]
+    max_run = [u:PBS_GENERIC=2]
+    enabled = True
+    started = True
+--- par16
+    resources_max.mem = 60gb
+    resources_max.ncpus = 16
+    resources_max.nodect = 1
+    resources_max.Qlist = par16
+    resources_max.walltime = 240:00:00
+    resources_min.ncpus = 16
+    resources_min.nodect = 1
+    resources_min.Qlist = par16
+    resources_default.mem = 60gb
+    resources_default.ncpus = 16
+    resources_default.nodect = 1
+    resources_default.Qlist = par16
+    resources_default.walltime = 240:00:00
+    default_chunk.mem = 60gb
+    default_chunk.Qlist = par16
+    max_run = [g:PBS_GENERIC=12]
+    max_run = [o:PBS_ALL=68]
+    max_run = [u:PBS_GENERIC=4]
+    enabled = True
+    started = True
+--- testes
+    resources_max.ncpus = 4
+    resources_max.nodect = 1
+    resources_max.Qlist = testes
+    resources_max.walltime = 01:00:00
+    resources_min.ncpus = 2
+    resources_min.nodect = 1
+    resources_min.Qlist = testes
+    resources_default.ncpus = 2
+    resources_default.nodect = 1
+    resources_default.Qlist = testes
+    default_chunk.Qlist = testes
+    max_run = [g:PBS_GENERIC=8]
+    max_run = [u:PBS_GENERIC=2]
+    enabled = True
+    started = True
+
+===== Nós (estado/recursos, resumo) =====
+                                                        mem       ncpus   nmics   ngpus
+vnode           state           njobs   run   susp      f/t        f/t     f/t     f/t   jobs
+--------------- --------------- ------ ----- ------ ------------ ------- ------- ------- -------
+adano23         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1046336
+adano27         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1044932[2]
+adano42         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1046755
+adano47         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1046629
+adano41         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1047770
+adano53         job-exclusive        1     1      0  289gb/489gb   0/128     0/0     0/0 1045792
+adano39         job-exclusive        1     1      0  289gb/489gb   0/128     0/0     0/0 1046810
+adano24         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1046763
+adano40         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1045207
+adano28         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1044861
+adano29         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1047772
+adano10         free                 0     0      0  489gb/489gb 128/128     0/0     0/0 --
+adano49         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1038860
+adano13         free                 0     0      0  489gb/489gb 128/128     0/0     0/0 --
+adano17         free                 0     0      0  489gb/489gb 128/128     0/0     0/0 --
+adano37         job-exclusive        1     1      0  361gb/489gb   0/128     0/0     0/0 1046601
+adafn01         job-exclusive        1     1      0      2tb/2tb   0/128     0/0     0/0 1045272
+adano20         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1047065
+adano05         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1047065
+adano16         free                 0     0      0  489gb/489gb 128/128     0/0     0/0 --
+adano25         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1045902
+adano12         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1046802
+adano08         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1046803
+adano14         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1046803
+adano38         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1046431
+adano06         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1047463
+adano04         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1047463
+adano51         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1045043
+adano31         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1046162
+adano48         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1047240
+adafn02         job-exclusive        1     1      0      2tb/2tb   0/128     0/0     0/0 1047748
+adano03         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1047583
+adano21         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1047583
+adano43         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1046332
+adano33         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1045627
+adano11         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1046802
+adano32         job-exclusive        1     1      0  289gb/489gb   0/128     0/0     0/0 1045699
+adano45         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1043087
+adano22         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1044859
+adano34         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1045580[4]
+adano30         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1046456
+adano07         free                 0     0      0  489gb/489gb 128/128     0/0     0/0 --
+adano02         free                 0     0      0  489gb/489gb 128/128     0/0     0/0 --
+adano35         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1045626
+adano50         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1043088
+adano36         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1043933
+adano55         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1045208
+adano19         free                 0     0      0  489gb/489gb 128/128     0/0     0/0 --
+adano57         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1045904
+adano54         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1043068
+adano15         free                 0     0      0  489gb/489gb 128/128     0/0     0/0 --
+adagp02         <various>            8     8      0    9gb/489gb   0/128     0/0     0/2 1042630,1043116,1047761,1043116,1045359,1037211,1037212,1047588
+adano18         free                 0     0      0  489gb/489gb 128/128     0/0     0/0 --
+adagp04         <various>            8     8      0    9gb/489gb   0/128     0/0     0/2 1047633,1046891,1033212,1047810,1042997,1046955,1047638,1047138
+adano58         <various>           16    16      0  201gb/489gb  45/128     0/0     0/0 1047637,1046927,1047231,1046928,1046930,1047231,1046931,1047232,1047233,1047814,1047864,1047869,1047867,1047861,1047231,1047545
+adano26         job-exclusive        1     1      0  489gb/489gb   0/128     0/0     0/0 1045044
+adano59         job-exclusive        1     1      0  111gb/111gb    0/48     0/0     0/0 1047385
+
+===== Áreas de disco =====
+HOME=/home/lovelace/proj/proj1164/f236106
+Filesystem                                                                                                                                                      Size  Used Avail Use% Mounted on
+172.27.254.1:6789,172.27.254.2:6789,172.27.254.3:6789,172.27.254.4:6789,172.27.254.5:6789,172.27.254.6:6789,172.27.254.7:6789,172.27.254.8:6789:/lovelace/home  948T  562T  386T  60% /home/lovelace
+172.27.254.8@o2ib:/work                                                                                                                                          84T   19T   61T  24% /work
