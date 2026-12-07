@@ -1,0 +1,100 @@
+Nó: adano58  Model name:          AMD EPYC 7662 64-Core Processor
+gcc (GCC) 8.5.0 20210514 (Red Hat 8.5.0-28)
+MPICH Version:      5.0.2
+MPICH Release date: Fri Sep 25 20:45:26 UTC 2026
+cmake version 3.31.12
+-- The C compiler identification is GNU 8.5.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found MPI_C: /home/lovelace/proj/proj1164/f236106/hpc-final/spack/.spack-env/view/lib/libmpi.so (found version "5.0")
+-- Found MPI: TRUE (found version "5.0") found components: C
+-- Found OpenMP_C: -fopenmp (found version "4.5")
+-- Found OpenMP: TRUE (found version "4.5") found components: C
+-- OpenBLAS: /home/lovelace/proj/proj1164/f236106/hpc-final/spack/.spack-env/view/lib/libopenblas.so
+-- Configuring done (6.0s)
+CMake Warning at CMakeLists.txt:27 (add_executable):
+  Cannot generate a safe runtime search path for target cg_bell because files
+  in some directories may conflict with libraries in implicit directories:
+
+    runtime library [libgomp.so.1] in /usr/lib/gcc/x86_64-redhat-linux/8 may be hidden by files in:
+      /home/lovelace/proj/proj1164/f236106/hpc-final/spack/.spack-env/view/lib
+
+  Some of these libraries may not be found correctly.
+
+
+-- Generating done (0.5s)
+-- Build files have been written to: /home/lovelace/proj/proj1164/f236106/hpc-final/build
+[ 57%] Building C object CMakeFiles/cg_bell.dir/src/main.c.o
+[ 57%] Building C object CMakeFiles/cg_bell.dir/src/options.c.o
+[ 57%] Building C object CMakeFiles/cg_bell.dir/src/matrix.c.o
+[ 57%] Building C object CMakeFiles/cg_bell.dir/src/bell.c.o
+[ 71%] Building C object CMakeFiles/cg_bell.dir/src/dist.c.o
+[ 85%] Building C object CMakeFiles/cg_bell.dir/src/solver.c.o
+[100%] Linking C executable cg_bell
+[100%] Built target cg_bell
+Internal ctest changing into directory: /home/lovelace/proj/proj1164/f236106/hpc-final/build
+Test project /home/lovelace/proj/proj1164/f236106/hpc-final/build
+      Start  1: lower_p1_b1
+ 1/19 Test  #1: lower_p1_b1 ......................   Passed    0.73 sec
+      Start  2: upper_p1_b1
+ 2/19 Test  #2: upper_p1_b1 ......................   Passed    0.59 sec
+      Start  3: general_p1_b1
+ 3/19 Test  #3: general_p1_b1 ....................   Passed    0.64 sec
+      Start  4: lower_p3_b4
+ 4/19 Test  #4: lower_p3_b4 ......................   Passed    0.80 sec
+      Start  5: upper_p4_b3
+ 5/19 Test  #5: upper_p4_b3 ......................   Passed    0.97 sec
+      Start  6: general_p4_b5_ag
+ 6/19 Test  #6: general_p4_b5_ag .................   Passed    0.98 sec
+      Start  7: lower_p4_b7_noovl
+ 7/19 Test  #7: lower_p4_b7_noovl ................   Passed    0.88 sec
+      Start  8: lower_p2_b9_generic
+ 8/19 Test  #8: lower_p2_b9_generic ..............   Passed    0.74 sec
+      Start  9: lower_p3_b2_full
+ 9/19 Test  #9: lower_p3_b2_full .................   Passed    0.82 sec
+      Start 10: lower_p4_b1_single
+10/19 Test #10: lower_p4_b1_single ...............   Passed    0.93 sec
+      Start 11: p2d_p4_b4_jacobi
+11/19 Test #11: p2d_p4_b4_jacobi .................   Passed    0.90 sec
+      Start 12: p2d_p3_b3_single
+12/19 Test #12: p2d_p3_b3_single .................   Passed    0.83 sec
+      Start 13: p3d_p4_b8_full
+13/19 Test #13: p3d_p4_b8_full ...................   Passed    0.98 sec
+      Start 14: el3d_p3_b3_generic
+14/19 Test #14: el3d_p3_b3_generic ...............   Passed    0.82 sec
+      Start 15: el3d_p4_b6_rows
+15/19 Test #15: el3d_p4_b6_rows ..................   Passed    0.85 sec
+      Start 16: el3d_p2_t2_b12
+16/19 Test #16: el3d_p2_t2_b12 ...................   Passed    1.62 sec
+      Start 17: el3d_p2_b6_blas
+17/19 Test #17: el3d_p2_b6_blas ..................   Passed    0.76 sec
+      Start 18: reject_both_halves
+18/19 Test #18: reject_both_halves ...............   Passed    0.61 sec
+      Start 19: reject_too_few_blocks
+19/19 Test #19: reject_too_few_blocks ............   Passed    0.96 sec
+
+100% tests passed, 0 tests failed out of 19
+
+Total Test time (real) =  16.46 sec
+=== calibração ===
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+SETUP,-,poisson3d-40,64000,438400,1,4,1,4,1,blocks,fixed,trim,0.003768,0.004766,0.003436,0.012657,0.004731,0.002104,438400,640000,1.0000,1.4599,8.192,5.773,7,3,9600,3200,2,1.50,76.800,1.0000,7.257e-17,139.5
+RESULT,-,poisson3d-40,64000,438400,1,4,1,4,1,blocks,halo,1,none,classic,fixed,trim,0,98,1,0.025628,2.615090e-04,0.018888,0.018831,0.002269,0.002169,0.001268,0.001081,0.003573,0.003476,9.533e-09,98,197
+VERIFY,-,poisson3d-40,64000,1,4,1,none,classic,98,1.0e-08,9.533e-09,9.533e-09,1.587e-08,6.024e-08,1.760519e-02,1.198230e+01,6.8061e+02,6.488e-06,1,OK,0.0004
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+SETUP,-,elast3d-16,12288,244224,3,4,1,4,1,blocks,fixed,trim,0.001479,0.002467,0.001653,0.011292,0.003178,0.002184,27136,40960,1.0000,1.5094,3.146,3.029,7,3,1536,512,2,1.50,36.864,1.0000,4.949e-16,133.1
+RESULT,-,elast3d-16,12288,244224,3,4,1,4,1,blocks,halo,1,none,classic,fixed,trim,0,67,1,0.004580,6.835710e-05,0.002740,0.002692,0.001061,0.000874,0.000810,0.000593,0.000389,0.000381,7.783e-09,67,135
+VERIFY,-,elast3d-16,12288,3,4,1,none,classic,67,1.0e-08,7.783e-09,7.783e-09,4.531e-08,8.302e-08,2.874678e-01,6.765278e+01,2.3534e+02,1.832e-06,1,OK,0.0001
+AFF,0,adano58,threads=2,cpus= 84 85
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+AFF,1,adano58,threads=2,cpus= 86 87
+RESULT,-,elast3d-16,12288,244224,3,2,1,2,2,blocks,halo,1,none,classic,fixed,trim,0,67,1,0.004441,6.628291e-05,0.003153,0.003123,0.000560,0.000558,0.000320,0.000261,0.000481,0.000463,7.783e-09,67,135
+VERIFY,-,elast3d-16,12288,3,2,2,none,classic,67,1.0e-08,7.783e-09,7.783e-09,4.531e-08,8.302e-08,2.874678e-01,6.765278e+01,2.3534e+02,1.832e-06,1,OK,0.0001

@@ -1,0 +1,103 @@
+# Um nó: blocos, kernels e otimizações
+# tamanho de bloco (48 processos MPI, kernel especializado, só blocos reais)
+block    consph              1  1 48  1 3
+block    consph              2  1 48  1 3
+block    consph              3  1 48  1 3
+block    consph              4  1 48  1 3
+block    consph              6  1 48  1 3
+block    boneS01             1  1 48  1 3
+block    boneS01             2  1 48  1 3
+block    boneS01             3  1 48  1 3
+block    boneS01             6  1 48  1 3
+block    thermal2            1  1 48  1 3
+block    thermal2            2  1 48  1 3
+block    thermal2            4  1 48  1 3
+block    gen:elast3d:64      1  1 48  1 3
+block    gen:elast3d:64      2  1 48  1 3
+block    gen:elast3d:64      3  1 48  1 3
+block    gen:elast3d:64      6  1 48  1 3
+block    gen:poisson3d:128   1  1 48  1 3
+block    gen:poisson3d:128   2  1 48  1 3
+block    gen:poisson3d:128   4  1 48  1 3
+block    gen:poisson3d:128   8  1 48  1 3
+# mesmo estudo com 8 processos x 6 threads
+blockh   consph              1  1  8  6 3
+blockh   consph              2  1  8  6 3
+blockh   consph              3  1  8  6 3
+blockh   consph              4  1  8  6 3
+blockh   consph              6  1  8  6 3
+blockh   boneS01             1  1  8  6 3
+blockh   boneS01             2  1  8  6 3
+blockh   boneS01             3  1  8  6 3
+blockh   boneS01             6  1  8  6 3
+blockh   thermal2            1  1  8  6 3
+blockh   thermal2            2  1  8  6 3
+blockh   thermal2            4  1  8  6 3
+blockh   gen:elast3d:64      1  1  8  6 3
+blockh   gen:elast3d:64      2  1  8  6 3
+blockh   gen:elast3d:64      3  1  8  6 3
+blockh   gen:elast3d:64      6  1  8  6 3
+blockh   gen:poisson3d:128   1  1  8  6 3
+blockh   gen:poisson3d:128   2  1  8  6 3
+blockh   gen:poisson3d:128   4  1  8  6 3
+blockh   gen:poisson3d:128   8  1  8  6 3
+# kernel do bloco: genérico (b em tempo de execução) e cblas_dgemv por bloco
+kernel   consph              3  1 48  1 3 --kernel generic
+kernel   consph              3  1 48  1 3 --kernel blas
+kernel   consph              6  1 48  1 3 --kernel generic
+kernel   consph              6  1 48  1 3 --kernel blas
+kernel   boneS01             3  1 48  1 3 --kernel generic
+kernel   boneS01             3  1 48  1 3 --kernel blas
+kernel   boneS01             6  1 48  1 3 --kernel generic
+kernel   boneS01             6  1 48  1 3 --kernel blas
+kernel   gen:elast3d:64      3  1 48  1 3 --kernel generic
+kernel   gen:elast3d:64      3  1 48  1 3 --kernel blas
+kernel   gen:elast3d:64      6  1 48  1 3 --kernel generic
+kernel   gen:elast3d:64      6  1 48  1 3 --kernel blas
+# variações em relação à configuração padrão (halo com sobreposição, partição
+# por blocos, RCM, CG clássico, sem pré-condicionador, ELL só com blocos reais)
+ellfull  consph              3  1 48  1 3 --ell full
+norcm    consph              3  1 48  1 3 --reorder none
+allgath  consph              3  1 48  1 3 --comm allgather
+noovl    consph              3  1 48  1 3 --overlap 0
+rows     consph              3  1 48  1 3 --part rows
+single   consph              3  1 48  1 3 --cg single
+jacobi   consph              3  1 48  1 3 --prec jacobi
+ucxdef   consph              3  1 48  1 3 UCX_TLS=all
+ucxdef   consph              3  1  8  6 3 UCX_TLS=all
+ellfull  boneS01             3  1 48  1 3 --ell full
+norcm    boneS01             3  1 48  1 3 --reorder none
+allgath  boneS01             3  1 48  1 3 --comm allgather
+noovl    boneS01             3  1 48  1 3 --overlap 0
+rows     boneS01             3  1 48  1 3 --part rows
+single   boneS01             3  1 48  1 3 --cg single
+jacobi   boneS01             3  1 48  1 3 --prec jacobi
+ucxdef   boneS01             3  1 48  1 3 UCX_TLS=all
+ucxdef   boneS01             3  1  8  6 3 UCX_TLS=all
+ellfull  thermal2            1  1 48  1 3 --ell full
+norcm    thermal2            1  1 48  1 3 --reorder none
+allgath  thermal2            1  1 48  1 3 --comm allgather
+noovl    thermal2            1  1 48  1 3 --overlap 0
+rows     thermal2            1  1 48  1 3 --part rows
+single   thermal2            1  1 48  1 3 --cg single
+jacobi   thermal2            1  1 48  1 3 --prec jacobi
+ucxdef   thermal2            1  1 48  1 3 UCX_TLS=all
+ucxdef   thermal2            1  1  8  6 3 UCX_TLS=all
+ellfull  gen:elast3d:64      3  1 48  1 3 --ell full
+norcm    gen:elast3d:64      3  1 48  1 3 --reorder none
+allgath  gen:elast3d:64      3  1 48  1 3 --comm allgather
+noovl    gen:elast3d:64      3  1 48  1 3 --overlap 0
+rows     gen:elast3d:64      3  1 48  1 3 --part rows
+single   gen:elast3d:64      3  1 48  1 3 --cg single
+jacobi   gen:elast3d:64      3  1 48  1 3 --prec jacobi
+ucxdef   gen:elast3d:64      3  1 48  1 3 UCX_TLS=all
+ucxdef   gen:elast3d:64      3  1  8  6 3 UCX_TLS=all
+ellfull  gen:poisson3d:128   1  1 48  1 3 --ell full
+norcm    gen:poisson3d:128   1  1 48  1 3 --reorder none
+allgath  gen:poisson3d:128   1  1 48  1 3 --comm allgather
+noovl    gen:poisson3d:128   1  1 48  1 3 --overlap 0
+rows     gen:poisson3d:128   1  1 48  1 3 --part rows
+single   gen:poisson3d:128   1  1 48  1 3 --cg single
+jacobi   gen:poisson3d:128   1  1 48  1 3 --prec jacobi
+ucxdef   gen:poisson3d:128   1  1 48  1 3 UCX_TLS=all
+ucxdef   gen:poisson3d:128   1  1  8  6 3 UCX_TLS=all

@@ -1,0 +1,55 @@
+job=1048211.ada queue=parexp nodes=adano73 adano74 adano76 adano77 plan=plans/multi.txt
+date=2026-12-07T14:29:11-03:00 UCX_NET_DEVICES=mlx5_0:1 UCX_TLS=self,sm,ud_x UCX_MAX_RNDV_LANES=padrao OMP_PLACES=cores OMP_PROC_BIND=close
+AlmaLinux release 8.10 (Cerulean Leopard)
+4.18.0-553.150.1.el8_10.x86_64
+gcc (GCC) 8.5.0 20210514 (Red Hat 8.5.0-28)
+MPICH Version:      5.0.2
+MPICH Release date: Fri Sep 25 20:45:26 UTC 2026
+MPICH ABI:          18:2:6
+==> In environment /home/lovelace/proj/proj1164/f236106/hpc-final/spack (4 root specs)
+[+] bgydubj cmake@3.31
+[+] mk5w3i7 mpich@5.0.2~cuda~fortran+hydra~rocm+romio~slurm~verbs~xpmem device=ch4 netmod=ucx pmi=default
+[+] sbkn5nc openblas@0.3.34+dynamic_dispatch~ilp64+locking threads=pthreads
+[+] le33nh5 ucx@1.23.0~assertions+cma~cuda+dc~debug+dm~gdrcopy+ib_hw_tm~knem~logging+mlx5_dv+optimizations~parameter_checking+rc+rdmacm~thread_multiple+ud+verbs~xpmem
+
+-- linux-almalinux8-zen / %c,cxx,fortran=gcc@8.5.0 --------------
+sbkn5nc openblas@0.3.34~bignuma~consistent_fpcsr+dynamic_dispatch+fortran~ilp64+locking+pic+shared~static build_system=makefile max_num_threads=512 patches:=7cf59b4,b047da5,cea51fd,e192335 symbol_suffix=none threads=pthreads
+
+-- linux-almalinux8-zen / %c,cxx=gcc@8.5.0 ----------------------
+mk5w3i7 mpich@5.0.2~argobots~cuda~fortran~hcoll+hwloc+hydra~level_zero+libxml2~mpi5-abi+pci~rocm+romio~slurm~vci~verbs+wrapperrpath~xpmem build_system=autotools datatype-engine=auto device=ch4 netmod=ucx pmi=default
+le33nh5 ucx@1.23.0~assertions~backtrace_detail+cma~cuda+dc~debug+dm+examples~gdrcopy~gtest+ib_hw_tm~java~knem~logging+mlx5_dv+openmp+optimizations~parameter_checking+pic+rc+rdmacm~rocm~stats~thread_multiple~ucg+ud+verbs~vfs~xpmem~ze build_system=autotools libs:=shared,static opt=3 simd:=auto
+CPU(s):              48
+Thread(s) per core:  1
+Socket(s):           2
+NUMA node(s):        8
+Model name:          AMD EPYC 7443 24-Core Processor
+L2 cache:            512K
+L3 cache:            32768K
+NUMA node0 CPU(s):   0-5
+NUMA node1 CPU(s):   6-11
+NUMA node2 CPU(s):   12-17
+NUMA node3 CPU(s):   18-23
+NUMA node4 CPU(s):   24-29
+NUMA node5 CPU(s):   30-35
+NUMA node6 CPU(s):   36-41
+NUMA node7 CPU(s):   42-47
+available: 8 nodes (0-7)
+node 0 cpus: 0 1 2 3 4 5
+node 1 cpus: 6 7 8 9 10 11
+node 2 cpus: 12 13 14 15 16 17
+node 3 cpus: 18 19 20 21 22 23
+node 4 cpus: 24 25 26 27 28 29
+node 5 cpus: 30 31 32 33 34 35
+node 6 cpus: 36 37 38 39 40 41
+node 7 cpus: 42 43 44 45 46 47
+              total        used        free      shared  buff/cache   available
+Mem:            124           2         113           1           8         118
+mlx5_0
+CA 'mlx5_0'
+		State: Active
+		Rate: 100
+--- nós
+adano73 AMD EPYC 7443 24-Core Processor 1 cpus
+adano77 AMD EPYC 7443 24-Core Processor 1 cpus
+adano76 AMD EPYC 7443 24-Core Processor 1 cpus
+adano74 AMD EPYC 7443 24-Core Processor 1 cpus

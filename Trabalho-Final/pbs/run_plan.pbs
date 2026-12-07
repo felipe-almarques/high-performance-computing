@@ -1,0 +1,102 @@
+#!/bin/bash
+# -----------------------------------------------------------------------------
+# Executa um plano de experimentos (arquivo texto em plans/) nos nós do job.
+#
+# Cada linha do plano é uma configuração:
+#   tag  matriz  bloco  nós  procs_por_nó  threads  repetições  [opções extras]
+# A matriz é um nome da SuiteSparse (lida de $MATRIX_DIR/<nome>/<nome>.mtx) ou
+# uma matriz gerada (gen:poisson3d:M, ...). A configuração usa os primeiros
+# `nós` nós do job; cada processo é fixado em `threads` núcleos consecutivos
+# (-bind-to core:T) e as threads OpenMP em núcleos distintos (OMP_PLACES=cores).
+# Linhas vazias ou iniciadas por '#' são ignoradas.
+#
+# O número de nós é escolhido na submissão, p.ex.:
+#   qsub -l select=4:ncpus=48:mpiprocs=48 -l walltime=01:00:00 \
+#        -v PLAN=plans/strong.txt pbs/run_plan.pbs
+#
+# Saída: results/<plano>_<jobid>/ com raw.log (saída completa), setup.csv,
+# results.csv, verify.csv, environment.txt e uma cópia do plano.
+# -----------------------------------------------------------------------------
+#PBS -N tf-run
+#PBS -q parexp
+#PBS -l place=scatter:excl
+#PBS -j oe
+
+cd "$PBS_O_WORKDIR"
+source ./env.sh
+tf_activate
+
+: "${PLAN:?defina PLAN=plans/<arquivo>.txt com qsub -v}"
+JOBID="${PBS_JOBID%%.*}"
+OUT="$TF_DIR/results/$(basename "$PLAN" .txt)_$JOBID"
+mkdir -p "$OUT"
+cp "$PLAN" "$OUT/plan.txt"
+
+mapfile -t NODES < <(sort -u "$PBS_NODEFILE")
+# processos remotos via PBS TM (ver Atividade 1 e pbs/pbs_tmrsh_shell.sh)
+LAUNCH=(mpiexec -launcher rsh -launcher-exec "$TF_DIR/pbs/pbs_tmrsh_shell.sh")
+
+{
+  echo "job=$PBS_JOBID queue=$PBS_QUEUE nodes=${NODES[*]} plan=$PLAN"
+  echo "date=$(date -Is) UCX_NET_DEVICES=$UCX_NET_DEVICES UCX_TLS=${UCX_TLS:-padrao} UCX_MAX_RNDV_LANES=${UCX_MAX_RNDV_LANES:-padrao} OMP_PLACES=$OMP_PLACES OMP_PROC_BIND=$OMP_PROC_BIND"
+  cat /etc/redhat-release; uname -r
+  gcc --version | head -1; mpichversion | head -3; spack find -lv mpich ucx openblas
+  lscpu | grep -E 'Model name|^CPU\(s\)|Thread|Socket|NUMA node|L2|L3'
+  numactl -H 2>/dev/null | grep -E "available|cpus"; free -g | head -2
+  ls /sys/class/infiniband 2>/dev/null; ibstat 2>/dev/null | grep -E "CA '|Rate|State"
+  echo "--- nós"
+  "${LAUNCH[@]}" -n "${#NODES[@]}" -ppn 1 -hosts "$(IFS=,; echo "${NODES[*]}")" \
+    bash -c 'echo "$(hostname) $(lscpu | grep "Model name" | cut -c22-) $(nproc) cpus"'
+} > "$OUT/environment.txt" 2>&1
+
+nfail=0
+while read -r tag matrix b nodes ppn threads reps extra; do
+  [[ -z "$tag" || "$tag" == \#* ]] && continue
+  extra="${extra%$'\r'}"
+  reps="${reps%$'\r'}"
+  if (( nodes > ${#NODES[@]} )); then
+    echo "PULADO: $tag $matrix precisa de $nodes nós" | tee -a "$OUT/raw.log"; continue
+  fi
+  case "$matrix" in
+    gen:*) mpath="$matrix" ;;
+    *)     mpath="$MATRIX_DIR/$matrix/$matrix.mtx" ;;
+  esac
+  hosts=$(IFS=,; echo "${NODES[*]:0:$nodes}")
+  np=$(( nodes * ppn ))
+  export OMP_NUM_THREADS="$threads"
+  # padrão: processo i nos núcleos [i*T, (i+1)*T) (preenche um domínio NUMA por vez).
+  # 'spread' (só com 1 thread): processos em rodízio pelos 8 domínios NUMA de 6
+  # núcleos (0-5, 6-11, ..., 42-47), para usar todos os controladores de memória.
+  bind="core:$threads"
+  if [[ " $extra " == *" spread "* ]]; then
+    extra=$(echo " $extra " | sed 's/ spread / /; s/^ *//; s/ *$//')
+    list=""
+    for ((i = 0; i < ppn; i++)); do list+="${list:+,}$(( (i % 8) * 6 + i / 8 ))"; done
+    bind="user:$list"
+  fi
+  # tokens VAR=valor nas opções extras viram variáveis de ambiente só desta
+  # execução (p.ex. UCX_TLS=all para comparar com a seleção padrão do UCX)
+  envs=()
+  opts=""
+  for tok in $extra; do
+    if [[ "$tok" =~ ^[A-Z_]+= ]]; then envs+=("$tok"); else opts+="${opts:+ }$tok"; fi
+  done
+  echo "### $(date +%T) $tag $matrix b=$b nodes=$nodes ppn=$ppn np=$np threads=$threads bind=$bind $extra" >> "$OUT/raw.log"
+  # shellcheck disable=SC2086
+  env "${envs[@]}" "${LAUNCH[@]}" -n "$np" -ppn "$ppn" -hosts "$hosts" -bind-to "$bind" \
+    "$CG_BIN" -m "$mpath" -b "$b" -t "$threads" -r "$reps" --tag "$tag" $opts \
+    >> "$OUT/raw.log" 2>&1 < /dev/null   # stdin: não consumir o plano
+  rc=$?
+  (( rc != 0 )) && { nfail=$((nfail + 1)); echo "### ERRO rc=$rc" >> "$OUT/raw.log"; }
+  last=$(grep '^RESULT' "$OUT/raw.log" | tail -1 | cut -d, -f19,21)
+  ver=$(grep '^VERIFY' "$OUT/raw.log" | tail -1 | cut -d, -f21)
+  echo "$(date +%T) $tag $matrix b=$b ${nodes}x${ppn}x${threads} $extra rc=$rc it,t=$last $ver"
+done < "$PLAN"
+
+for kind in SETUP RESULT VERIFY; do
+  f="$OUT/$(echo $kind | tr A-Z a-z).csv"
+  grep -h "^H$kind," "$OUT/raw.log" | head -1 | cut -d, -f2- > "$f"
+  grep -h "^$kind," "$OUT/raw.log" | cut -d, -f2- >> "$f"
+done
+echo "Resultados em $OUT ($nfail falhas)"
+exit $(( nfail > 0 ))

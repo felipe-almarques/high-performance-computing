@@ -1,0 +1,559 @@
+### 13:55:09 block consph b=1 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,block,consph,83334,6010480,1,48,1,48,1,blocks,fixed,trim,0.363788,0.154879,0.009468,0.239162,0.004048,0.003931,6010480,8116610,1.0000,1.3504,98.066,72.792,81,72,180328,4543,8,5.33,1442.624,1.0006,1.031e-15,306.9,rcm,0.256862,44024,5400
+RESULT,block,consph,83334,6010480,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,9861,1,3.720108,3.772546e-04,1.136515,0.994908,2.376135,1.978614,2.617161,0.713650,0.075281,0.028178,9.880e-09,9861,19723,rcm
+RESULT,block,consph,83334,6010480,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,9861,1,3.657028,3.708577e-04,1.129386,0.993119,2.373600,1.963725,2.547854,0.667780,0.075125,0.027879,9.880e-09,9861,19723,rcm
+RESULT,block,consph,83334,6010480,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,9861,1,3.669936,3.721667e-04,1.129170,1.000777,2.369784,1.963251,2.557793,0.673902,0.074708,0.027579,9.880e-09,9861,19723,rcm
+VERIFY,block,consph,83334,1,48,1,none,classic,9861,1.0e-08,9.880e-09,9.880e-09,1.936e-05,1.424e-04,1.980796e-02,7.259266e+04,3.6648e+06,3.621e-02,1,OK,0.0059
+### 13:55:25 block consph b=2 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,block,consph,83334,6010480,2,48,1,48,1,blocks,fixed,trim,0.316306,0.155265,0.013472,0.222154,0.005279,0.003541,1963353,4492739,1.3066,2.9899,162.072,72.792,75,76,131491,3649,11,6.50,2103.856,1.0008,1.732e-15,306.9,rcm,0.247614,22012,4411
+RESULT,block,consph,83334,6010480,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,9862,1,3.515587,3.564781e-04,0.970331,0.883857,2.320384,1.910463,1.700799,0.689875,0.029082,0.027442,9.850e-09,9862,19725,rcm
+RESULT,block,consph,83334,6010480,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,9862,1,3.486857,3.535649e-04,0.941210,0.869724,2.329070,1.937164,1.692409,0.648780,0.029143,0.027383,9.850e-09,9862,19725,rcm
+RESULT,block,consph,83334,6010480,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,9862,1,3.575200,3.625228e-04,0.934212,0.866519,2.323510,1.937656,1.844095,0.739805,0.029227,0.027402,9.850e-09,9862,19725,rcm
+VERIFY,block,consph,83334,2,48,1,none,classic,9862,1.0e-08,9.850e-09,9.850e-09,1.932e-05,1.421e-04,1.980714e-02,7.259266e+04,3.6650e+06,3.610e-02,1,OK,0.0060
+### 13:55:41 block consph b=3 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,block,consph,83334,6010480,3,48,1,48,1,blocks,fixed,trim,0.313378,0.154987,0.009381,0.232762,0.004591,0.003981,705686,916979,1.0567,1.3731,69.913,72.792,27,25,62468,1515,8,5.29,1499.232,1.0015,1.108e-15,306.4,rcm,0.219124,14674,1908
+RESULT,block,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,9860,1,2.908953,2.950257e-04,0.529720,0.437961,2.195410,1.758852,2.403672,0.680092,0.036487,0.027103,9.574e-09,9860,19721,rcm
+RESULT,block,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,9860,1,2.888198,2.929207e-04,0.539828,0.430882,2.202476,1.776912,2.390189,0.648672,0.036068,0.026932,9.574e-09,9860,19721,rcm
+RESULT,block,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,9860,1,2.880404,2.921302e-04,0.539699,0.430597,2.205041,1.786604,2.382860,0.631471,0.036002,0.026930,9.574e-09,9860,19721,rcm
+VERIFY,block,consph,83334,3,48,1,none,classic,9860,1.0e-08,9.574e-09,9.574e-09,1.937e-05,1.425e-04,1.980812e-02,7.259266e+04,3.6648e+06,3.509e-02,1,OK,0.0057
+### 13:55:54 block consph b=4 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,block,consph,83334,6010480,4,48,1,48,1,blocks,fixed,trim,0.314299,0.156826,0.012935,0.227871,0.006204,0.003780,684084,1352964,1.8210,3.6016,178.758,72.792,46,49,73707,2073,10,6.50,2358.624,1.0022,1.631e-15,306.4,rcm,0.232778,11006,2124
+RESULT,block,consph,83334,6010480,4,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,9852,1,3.809760,3.866992e-04,0.894044,0.825984,2.541497,2.000030,2.904109,0.952177,0.029881,0.027463,9.935e-09,9852,19705,rcm
+RESULT,block,consph,83334,6010480,4,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,9852,1,3.663952,3.718994e-04,0.852977,0.783393,2.546738,1.975714,2.804633,0.873415,0.029889,0.027505,9.935e-09,9852,19705,rcm
+RESULT,block,consph,83334,6010480,4,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,9852,1,3.660597,3.715587e-04,0.853151,0.783136,2.543796,1.969328,2.804322,0.876704,0.029927,0.027513,9.935e-09,9852,19705,rcm
+VERIFY,block,consph,83334,4,48,1,none,classic,9852,1.0e-08,9.935e-09,9.935e-09,1.951e-05,1.436e-04,1.981074e-02,7.259266e+04,3.6643e+06,3.641e-02,1,OK,0.0059
+### 13:56:11 block consph b=6 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,block,consph,83334,6010480,6,48,1,48,1,blocks,fixed,trim,0.313556,0.154577,0.010604,0.226201,0.005920,0.003994,314491,608835,1.8837,3.6466,177.891,72.792,32,35,46076,1309,10,6.54,2211.648,1.0032,1.658e-15,306.6,rcm,0.218353,7337,1355
+RESULT,block,consph,83334,6010480,6,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,9844,1,3.101083,3.150226e-04,0.787205,0.737783,1.987228,1.601222,2.274402,0.730403,0.030677,0.027571,9.872e-09,9844,19689,rcm
+RESULT,block,consph,83334,6010480,6,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,9844,1,2.993399,3.040836e-04,0.745097,0.692491,1.992609,1.609453,2.224513,0.659835,0.031119,0.027721,9.872e-09,9844,19689,rcm
+RESULT,block,consph,83334,6010480,6,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,9844,1,2.986733,3.034065e-04,0.744937,0.692965,1.991227,1.607651,2.219587,0.654383,0.031428,0.027833,9.872e-09,9844,19689,rcm
+VERIFY,block,consph,83334,6,48,1,none,classic,9844,1.0e-08,9.872e-09,9.872e-09,1.968e-05,1.450e-04,1.981396e-02,7.259266e+04,3.6637e+06,3.617e-02,1,OK,0.0058
+### 13:56:25 block boneS01 b=1 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=boneS01,field=real,symmetry=symmetric,entries=3421188,lower=3293964,upper=0,diag=127224,n=127224,nnz=6715152
+SETUP,block,boneS01,127224,6715152,1,48,1,48,1,blocks,fixed,trim,0.265210,0.153015,0.010589,0.244097,0.005414,0.009842,6715152,14996668,1.0000,2.2333,180.978,81.600,81,75,221319,5591,6,4.46,1770.552,1.0004,5.521e-16,314.8,rcm,0.283229,3722,8249
+RESULT,block,boneS01,127224,6715152,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,2322,1,1.149925,4.952302e-04,0.375735,0.329925,0.731946,0.567356,0.831031,0.242053,0.010847,0.009365,9.865e-09,2322,4645,rcm
+RESULT,block,boneS01,127224,6715152,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,2322,1,1.128990,4.862144e-04,0.372090,0.327460,0.723529,0.522893,0.807611,0.268561,0.010637,0.009103,9.865e-09,2322,4645,rcm
+RESULT,block,boneS01,127224,6715152,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,2322,1,1.143977,4.926690e-04,0.372668,0.328945,0.721570,0.522450,0.820235,0.282487,0.010663,0.009108,9.865e-09,2322,4645,rcm
+VERIFY,block,boneS01,127224,1,48,1,none,classic,2322,1.0e-08,9.865e-09,9.865e-09,5.182e-07,6.317e-06,2.847271e-03,4.847564e+04,1.7025e+07,1.680e-01,1,OK,0.0015
+### 13:56:33 block boneS01 b=2 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=boneS01,field=real,symmetry=symmetric,entries=3421188,lower=3293964,upper=0,diag=127224,n=127224,nnz=6715152
+SETUP,block,boneS01,127224,6715152,2,48,1,48,1,blocks,fixed,trim,0.226128,0.153512,0.015689,0.240569,0.006372,0.003429,2131706,5201987,1.2698,3.0987,187.780,81.600,64,50,122729,3193,6,4.00,1963.664,1.0008,5.885e-16,315.6,rcm,0.260477,1861,2955
+RESULT,block,boneS01,127224,6715152,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,2323,1,1.258629,5.418117e-04,0.294972,0.269757,0.895750,0.797174,0.471900,0.181462,0.011594,0.009082,9.824e-09,2323,4647,rcm
+RESULT,block,boneS01,127224,6715152,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,2323,1,1.222559,5.262845e-04,0.251234,0.238207,0.904527,0.813863,0.403941,0.160602,0.011105,0.008942,9.824e-09,2323,4647,rcm
+RESULT,block,boneS01,127224,6715152,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,2323,1,1.231773,5.302511e-04,0.253192,0.239352,0.904072,0.813529,0.404223,0.168964,0.011033,0.008977,9.824e-09,2323,4647,rcm
+VERIFY,block,boneS01,127224,2,48,1,none,classic,2323,1.0e-08,9.824e-09,9.824e-09,5.061e-07,6.169e-06,2.847271e-03,4.847564e+04,1.7025e+07,1.673e-01,1,OK,0.0016
+### 13:56:41 block boneS01 b=3 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=boneS01,field=real,symmetry=symmetric,entries=3421188,lower=3293964,upper=0,diag=127224,n=127224,nnz=6715152
+SETUP,block,boneS01,127224,6715152,3,48,1,48,1,blocks,fixed,trim,0.223131,0.153081,0.010458,0.249094,0.005018,0.003977,746128,1664476,1.0000,2.2308,126.839,81.600,27,25,73704,1864,6,4.46,1768.896,1.0016,5.615e-16,315.3,rcm,0.238923,1240,2749
+RESULT,block,boneS01,127224,6715152,3,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,2322,1,0.967896,4.168372e-04,0.215048,0.193614,0.697533,0.552361,0.788688,0.211404,0.010769,0.009288,9.949e-09,2322,4645,rcm
+RESULT,block,boneS01,127224,6715152,3,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,2322,1,0.913766,3.935254e-04,0.168265,0.152296,0.697851,0.542793,0.773043,0.208894,0.010262,0.008799,9.949e-09,2322,4645,rcm
+RESULT,block,boneS01,127224,6715152,3,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,2322,1,0.905314,3.898855e-04,0.162152,0.147761,0.695590,0.535794,0.764426,0.211960,0.010317,0.008819,9.949e-09,2322,4645,rcm
+VERIFY,block,boneS01,127224,3,48,1,none,classic,2322,1.0e-08,9.949e-09,9.949e-09,5.177e-07,6.310e-06,2.847271e-03,4.847564e+04,1.7025e+07,1.694e-01,1,OK,0.0015
+### 13:56:49 block boneS01 b=6 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=boneS01,field=real,symmetry=symmetric,entries=3421188,lower=3293964,upper=0,diag=127224,n=127224,nnz=6715152
+SETUP,block,boneS01,127224,6715152,6,48,1,48,1,blocks,fixed,trim,0.222175,0.154192,0.012223,0.234307,0.007001,0.003537,350100,703951,1.8769,3.7739,205.723,81.600,28,22,43592,1234,6,4.00,2092.416,1.0024,5.706e-16,315.1,rcm,0.220127,620,1085
+RESULT,block,boneS01,127224,6715152,6,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,2322,1,0.947180,4.079154e-04,0.265466,0.251013,0.568892,0.522654,0.262265,0.163169,0.011157,0.009258,9.805e-09,2322,4645,rcm
+RESULT,block,boneS01,127224,6715152,6,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,2322,1,0.570474,2.456821e-04,0.213875,0.195073,0.299330,0.274671,0.132226,0.090876,0.010757,0.009022,9.805e-09,2322,4645,rcm
+RESULT,block,boneS01,127224,6715152,6,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,2322,1,0.569465,2.452478e-04,0.211906,0.192246,0.299691,0.274663,0.134517,0.092677,0.010883,0.009044,9.805e-09,2322,4645,rcm
+VERIFY,block,boneS01,127224,6,48,1,none,classic,2322,1.0e-08,9.805e-09,9.805e-09,5.108e-07,6.226e-06,2.847271e-03,4.847564e+04,1.7025e+07,1.669e-01,1,OK,0.0015
+### 13:56:55 block thermal2 b=1 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=thermal2,field=real,symmetry=symmetric,entries=4904179,lower=3676134,upper=0,diag=1228045,n=1228045,nnz=8580313
+SETUP,block,thermal2,1228045,8580313,1,48,1,48,1,blocks,fixed,trim,0.622187,0.081739,0.014121,0.257742,0.009748,0.003688,8580313,18753026,1.0000,2.1856,234.861,112.788,11,6,55695,1611,2,1.96,445.560,1.0000,3.541e-17,424.0,rcm,0.474339,1226000,925
+RESULT,block,thermal2,1228045,8580313,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,3418,1,1.268867,3.712309e-04,0.964021,0.957503,0.050579,0.032182,0.162461,0.122313,0.166291,0.155374,9.876e-09,3418,6837,rcm
+RESULT,block,thermal2,1228045,8580313,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,3418,1,1.401835,4.101331e-04,0.984843,0.965409,0.061054,0.034883,0.320033,0.263437,0.155571,0.136823,9.876e-09,3418,6837,rcm
+RESULT,block,thermal2,1228045,8580313,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,3418,1,1.266774,3.706185e-04,1.000922,0.965207,0.049276,0.029751,0.202881,0.146825,0.136665,0.123716,9.876e-09,3418,6837,rcm
+VERIFY,block,thermal2,1228045,1,48,1,none,classic,3418,1.0e-08,9.876e-09,9.876e-09,3.650e-05,4.846e-05,1.607914e-06,7.805626e+00,4.8545e+06,4.794e-02,1,OK,0.0025
+### 13:57:04 block thermal2 b=2 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=thermal2,field=real,symmetry=symmetric,entries=4904179,lower=3676134,upper=0,diag=1228045,n=1228045,nnz=8580313
+SETUP,block,thermal2,1228045,8580313,2,48,1,48,1,blocks,fixed,trim,0.535942,0.080434,0.038370,0.258970,0.013437,0.127102,6221657,16135781,2.9004,7.5222,585.800,112.788,16,15,1378104,35670,10,7.50,22049.664,1.0001,2.229e-16,423.3,rcm,0.374992,613000,216672
+RESULT,block,thermal2,1228045,8580313,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,3417,1,9.058563,2.651028e-03,5.481278,4.820214,3.375638,2.928797,4.786483,1.078129,0.249537,0.228615,9.960e-09,3417,6835,rcm
+RESULT,block,thermal2,1228045,8580313,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,3417,1,9.086139,2.659098e-03,5.476758,4.807598,3.446867,3.003526,4.786787,1.043684,0.252674,0.228719,9.960e-09,3417,6835,rcm
+RESULT,block,thermal2,1228045,8580313,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,3417,1,9.077615,2.656604e-03,5.477440,4.809757,3.444689,3.000306,4.788715,1.036133,0.253187,0.228854,9.960e-09,3417,6835,rcm
+VERIFY,block,thermal2,1228045,2,48,1,none,classic,3417,1.0e-08,9.960e-09,9.960e-09,3.657e-05,4.851e-05,1.607914e-06,7.805626e+00,4.8545e+06,4.835e-02,1,OK,0.0046
+### 13:57:37 block thermal2 b=4 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=thermal2,field=real,symmetry=symmetric,entries=4904179,lower=3676134,upper=0,diag=1228045,n=1228045,nnz=8580313
+SETUP,block,thermal2,1228045,8580313,4,48,1,48,1,blocks,fixed,trim,0.529662,0.079711,0.046044,0.260562,0.025438,0.088428,4268218,13032621,7.9591,24.3024,1722.762,112.788,27,28,959107,28103,20,12.25,30691.424,1.0001,2.409e-16,422.3,rcm,0.323985,306500,101644
+RESULT,block,thermal2,1228045,8580313,4,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,3417,1,18.137790,5.308103e-03,12.877705,11.598325,5.825909,4.255176,6.257474,1.969709,0.400568,0.311075,9.953e-09,3417,6835,rcm
+RESULT,block,thermal2,1228045,8580313,4,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,3417,1,18.268462,5.346345e-03,12.857357,11.598493,5.885136,4.320425,6.318166,2.035827,0.399416,0.310451,9.953e-09,3417,6835,rcm
+RESULT,block,thermal2,1228045,8580313,4,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,3417,1,18.075349,5.289830e-03,12.852662,11.651603,5.777389,4.215360,6.186290,1.895262,0.397398,0.309836,9.953e-09,3417,6835,rcm
+VERIFY,block,thermal2,1228045,4,48,1,none,classic,3417,1.0e-08,9.953e-09,9.953e-09,3.657e-05,4.851e-05,1.607914e-06,7.805626e+00,4.8545e+06,4.832e-02,1,OK,0.0072
+### 13:58:37 block gen:elast3d:64 b=1 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=elast3d-64,field=gerada,symmetry=general,entries=16293888,lower=0,upper=0,diag=0,n=786432,nnz=16293888
+SETUP,block,elast3d-64,786432,16293888,1,48,1,48,1,blocks,fixed,trim,0.037339,0.092115,0.026425,0.299487,0.011040,0.056043,16293888,24200641,1.0000,1.4853,296.699,201.818,21,18,653670,18519,2,1.96,5229.360,1.0000,3.787e-16,588.7,rcm,0.429160,12290,9314
+RESULT,block,elast3d-64,786432,16293888,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,238,1,0.297125,1.248426e-03,0.098316,0.089147,0.182398,0.147303,0.111506,0.051589,0.009318,0.008747,8.917e-09,238,477,rcm
+RESULT,block,elast3d-64,786432,16293888,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,238,1,0.288566,1.212461e-03,0.085621,0.079549,0.186097,0.153493,0.103532,0.048351,0.008109,0.007034,8.917e-09,238,477,rcm
+RESULT,block,elast3d-64,786432,16293888,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,238,1,0.291284,1.223882e-03,0.086188,0.079777,0.185676,0.152021,0.099001,0.052751,0.007759,0.006593,8.917e-09,238,477,rcm
+VERIFY,block,elast3d-64,786432,1,48,1,none,classic,238,1.0e-08,8.917e-09,8.917e-09,5.326e-08,2.807e-07,1.971570e-02,6.819385e+01,3.4589e+03,3.084e-05,1,OK,0.0012
+### 13:58:43 block gen:elast3d:64 b=2 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=elast3d-64,field=gerada,symmetry=general,entries=16293888,lower=0,upper=0,diag=0,n=786432,nnz=16293888
+SETUP,block,elast3d-64,786432,16293888,2,48,1,48,1,blocks,fixed,trim,0.036987,0.092900,0.025851,0.298720,0.011619,0.051087,5808128,10789727,1.4258,2.6488,391.576,201.818,19,16,375960,10791,2,1.96,6015.360,1.0001,4.268e-16,585.6,rcm,0.324637,6145,5430
+RESULT,block,elast3d-64,786432,16293888,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,238,1,0.367617,1.544608e-03,0.154583,0.134027,0.214549,0.159023,0.124972,0.065332,0.009394,0.008908,8.917e-09,238,477,rcm
+RESULT,block,elast3d-64,786432,16293888,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,238,1,0.361201,1.517652e-03,0.150738,0.128311,0.214638,0.159092,0.126223,0.065745,0.008497,0.007898,8.917e-09,238,477,rcm
+RESULT,block,elast3d-64,786432,16293888,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,238,1,0.363473,1.527198e-03,0.151366,0.127782,0.214574,0.159465,0.129373,0.068353,0.008290,0.007709,8.917e-09,238,477,rcm
+VERIFY,block,elast3d-64,786432,2,48,1,none,classic,238,1.0e-08,8.917e-09,8.917e-09,5.326e-08,2.807e-07,1.971570e-02,6.819385e+01,3.4589e+03,3.084e-05,1,OK,0.0014
+### 13:58:49 block gen:elast3d:64 b=3 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=elast3d-64,field=gerada,symmetry=general,entries=16293888,lower=0,upper=0,diag=0,n=786432,nnz=16293888
+SETUP,block,elast3d-64,786432,16293888,3,48,1,48,1,blocks,fixed,trim,0.036618,0.091946,0.025364,0.303608,0.010374,0.025077,1810432,2621440,1.0000,1.4480,201.327,201.818,7,6,217860,6172,2,1.96,5228.640,1.0002,4.408e-16,585.5,rcm,0.292142,4096,3104
+RESULT,block,elast3d-64,786432,16293888,3,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,238,1,0.254437,1.069064e-03,0.064701,0.056959,0.177608,0.142819,0.092853,0.045550,0.009255,0.008768,8.917e-09,238,477,rcm
+RESULT,block,elast3d-64,786432,16293888,3,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,238,1,0.233308,9.802867e-04,0.042719,0.038886,0.181296,0.146268,0.094325,0.042131,0.006437,0.005899,8.917e-09,238,477,rcm
+RESULT,block,elast3d-64,786432,16293888,3,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,238,1,0.232252,9.758507e-04,0.042185,0.038224,0.180606,0.144233,0.094853,0.043729,0.006415,0.005938,8.917e-09,238,477,rcm
+VERIFY,block,elast3d-64,786432,3,48,1,none,classic,238,1.0e-08,8.917e-09,8.917e-09,5.326e-08,2.807e-07,1.971570e-02,6.819385e+01,3.4589e+03,3.084e-05,1,OK,0.0010
+### 13:58:54 block gen:elast3d:64 b=6 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=elast3d-64,field=gerada,symmetry=general,entries=16293888,lower=0,upper=0,diag=0,n=786432,nnz=16293888
+SETUP,block,elast3d-64,786432,16293888,6,48,1,48,1,blocks,fixed,trim,0.036715,0.092356,0.025371,0.323000,0.011875,0.003543,901120,1305271,1.9910,2.8839,382.188,201.818,7,6,124654,3594,2,1.96,5983.392,1.0004,4.687e-16,586.0,rcm,0.267825,2048,1808
+RESULT,block,elast3d-64,786432,16293888,6,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,238,1,0.349218,1.467302e-03,0.143513,0.124301,0.201986,0.153625,0.119704,0.062188,0.009593,0.008784,8.917e-09,238,477,rcm
+RESULT,block,elast3d-64,786432,16293888,6,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,238,1,0.338059,1.420415e-03,0.137487,0.116599,0.201894,0.155531,0.114438,0.058106,0.008397,0.007676,8.917e-09,238,477,rcm
+RESULT,block,elast3d-64,786432,16293888,6,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,238,1,0.341168,1.433477e-03,0.137471,0.116321,0.202245,0.154109,0.119949,0.063009,0.008321,0.007574,8.917e-09,238,477,rcm
+VERIFY,block,elast3d-64,786432,6,48,1,none,classic,238,1.0e-08,8.917e-09,8.917e-09,5.326e-08,2.807e-07,1.971570e-02,6.819385e+01,3.4589e+03,3.084e-05,1,OK,0.0014
+### 13:59:00 block gen:poisson3d:128 b=1 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=poisson3d-128,field=gerada,symmetry=general,entries=14581760,lower=0,upper=0,diag=0,n=2097152,nnz=14581760
+SETUP,block,poisson3d-128,2097152,14581760,1,48,1,48,1,blocks,fixed,trim,0.059502,0.090328,0.024753,0.309643,0.014455,0.050327,14581760,20971520,1.0000,1.4382,268.435,191.758,7,3,867150,24617,2,1.96,6937.200,1.0000,1.981e-16,569.9,rcm,0.561997,16384,12352
+RESULT,block,poisson3d-128,2097152,14581760,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,284,1,0.449791,1.583772e-03,0.124787,0.118212,0.288016,0.196184,0.282256,0.103609,0.033250,0.031431,9.585e-09,284,569,rcm
+RESULT,block,poisson3d-128,2097152,14581760,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,284,1,0.467137,1.644850e-03,0.122473,0.116123,0.292154,0.192586,0.325718,0.133396,0.028267,0.024854,9.585e-09,284,569,rcm
+RESULT,block,poisson3d-128,2097152,14581760,1,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,284,1,0.447358,1.575205e-03,0.121703,0.116501,0.294845,0.189531,0.306540,0.117042,0.029528,0.024121,9.585e-09,284,569,rcm
+VERIFY,block,poisson3d-128,2097152,1,48,1,none,classic,284,1.0e-08,9.585e-09,9.585e-09,4.108e-08,3.351e-07,1.779181e-03,1.199513e+01,6.7419e+03,6.462e-05,1,OK,0.0016
+### 13:59:06 block gen:poisson3d:128 b=2 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=poisson3d-128,field=gerada,symmetry=general,entries=14581760,lower=0,upper=0,diag=0,n=2097152,nnz=14581760
+SETUP,block,poisson3d-128,2097152,14581760,2,48,1,48,1,blocks,fixed,trim,0.060381,0.090142,0.023704,0.329695,0.011841,0.049306,7274496,10485760,1.9955,2.8764,385.876,191.758,7,3,497072,14328,2,1.96,7953.152,1.0000,4.241e-16,570.7,rcm,0.394826,8192,7200
+RESULT,block,poisson3d-128,2097152,14581760,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,284,1,0.548371,1.930886e-03,0.202622,0.174963,0.297166,0.194839,0.352675,0.145322,0.034527,0.032848,9.585e-09,284,569,rcm
+RESULT,block,poisson3d-128,2097152,14581760,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,284,1,0.539090,1.898204e-03,0.198111,0.169529,0.294585,0.188240,0.363110,0.153523,0.030096,0.027594,9.585e-09,284,569,rcm
+RESULT,block,poisson3d-128,2097152,14581760,2,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,284,1,0.530425,1.867693e-03,0.197772,0.169328,0.294373,0.188014,0.358235,0.146008,0.029144,0.026879,9.585e-09,284,569,rcm
+VERIFY,block,poisson3d-128,2097152,2,48,1,none,classic,284,1.0e-08,9.585e-09,9.585e-09,4.108e-08,3.351e-07,1.779181e-03,1.199513e+01,6.7419e+03,6.462e-05,1,OK,0.0021
+### 13:59:13 block gen:poisson3d:128 b=4 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=poisson3d-128,field=gerada,symmetry=general,entries=14581760,lower=0,upper=0,diag=0,n=2097152,nnz=14581760
+SETUP,block,poisson3d-128,2097152,14581760,4,48,1,48,1,blocks,fixed,trim,0.060014,0.089942,0.023131,0.328872,0.012828,0.031024,3620864,5242880,3.9730,5.7528,696.254,191.758,7,3,258388,7674,2,1.96,8268.416,1.0001,4.720e-16,570.2,rcm,0.298679,4096,3856
+RESULT,block,poisson3d-128,2097152,14581760,4,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,284,1,0.808839,2.848024e-03,0.455737,0.403603,0.304200,0.212444,0.415213,0.156124,0.038121,0.036251,9.585e-09,284,569,rcm
+RESULT,block,poisson3d-128,2097152,14581760,4,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,284,1,0.805653,2.836807e-03,0.456374,0.402012,0.303841,0.211678,0.416085,0.158073,0.035643,0.033669,9.585e-09,284,569,rcm
+RESULT,block,poisson3d-128,2097152,14581760,4,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,284,1,0.802213,2.824693e-03,0.456387,0.401848,0.304042,0.213555,0.412539,0.153049,0.035285,0.033528,9.585e-09,284,569,rcm
+VERIFY,block,poisson3d-128,2097152,4,48,1,none,classic,284,1.0e-08,9.585e-09,9.585e-09,4.108e-08,3.351e-07,1.779181e-03,1.199513e+01,6.7419e+03,6.462e-05,1,OK,0.0029
+### 13:59:20 block gen:poisson3d:128 b=8 nodes=1 ppn=48 np=48 threads=1 bind=core:1 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=poisson3d-128,field=gerada,symmetry=general,entries=14581760,lower=0,upper=0,diag=0,n=2097152,nnz=14581760
+SETUP,block,poisson3d-128,2097152,14581760,8,48,1,48,1,blocks,fixed,trim,0.060219,0.090152,0.022770,0.329035,0.019080,0.003726,1794048,2621440,7.8742,11.5056,1354.760,191.758,7,3,130496,3961,2,1.96,8351.744,1.0002,4.941e-16,569.4,rcm,0.279526,2048,1992
+RESULT,block,poisson3d-128,2097152,14581760,8,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,284,1,1.329456,4.681183e-03,0.985831,0.874406,0.297212,0.253194,0.454068,0.159457,0.044527,0.041944,9.585e-09,284,569,rcm
+RESULT,block,poisson3d-128,2097152,14581760,8,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,284,1,1.319819,4.647251e-03,0.979504,0.870912,0.297877,0.253905,0.441957,0.154575,0.042819,0.040171,9.585e-09,284,569,rcm
+RESULT,block,poisson3d-128,2097152,14581760,8,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,284,1,1.329679,4.681970e-03,0.980932,0.871477,0.296597,0.252689,0.444511,0.165182,0.042516,0.040040,9.585e-09,284,569,rcm
+VERIFY,block,poisson3d-128,2097152,8,48,1,none,classic,284,1.0e-08,9.585e-09,9.585e-09,4.108e-08,3.351e-07,1.779181e-03,1.199513e+01,6.7419e+03,6.462e-05,1,OK,0.0048
+### 13:59:29 blockh consph b=1 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,blockh,consph,83334,6010480,1,8,1,8,6,blocks,fixed,trim,0.314288,0.054395,0.009477,0.072512,0.005742,0.009138,6010480,10543645,1.0000,1.7542,127.190,72.792,81,57,54225,10110,2,1.75,433.800,1.0001,4.630e-16,301.2,rcm,0.084603,44024,5400
+RESULT,blockh,consph,83334,6010480,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,9862,1,2.648246,2.685303e-04,1.861006,1.338669,1.305596,0.887289,0.720044,0.374340,0.056807,0.043215,9.971e-09,9862,19725,rcm
+RESULT,blockh,consph,83334,6010480,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,9855,1,2.727357,2.767486e-04,2.047763,1.384231,1.330606,0.872745,0.646939,0.423728,0.056835,0.041989,9.769e-09,9855,19711,rcm
+RESULT,blockh,consph,83334,6010480,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,9866,1,2.750801,2.788163e-04,2.112400,1.403290,1.347128,0.858447,0.672756,0.442616,0.057057,0.041754,9.746e-09,9866,19733,rcm
+VERIFY,blockh,consph,83334,1,8,6,none,classic,9866,1.0e-08,9.746e-09,9.746e-09,1.920e-05,1.411e-04,1.980470e-02,7.259266e+04,3.6654e+06,3.572e-02,1,OK,0.0060
+### 13:59:38 blockh consph b=2 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,blockh,consph,83334,6010480,2,8,1,8,6,blocks,fixed,trim,0.320256,0.054865,0.013534,0.070816,0.007372,0.006262,1963353,5334212,1.3066,3.5499,192.365,72.792,84,57,35207,6810,2,1.75,563.312,1.0001,1.617e-15,301.1,rcm,0.070980,22012,4411
+RESULT,blockh,consph,83334,6010480,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,9853,1,2.470256,2.507111e-04,1.118938,1.034197,1.348540,0.927185,0.940078,0.462706,0.044707,0.041439,9.851e-09,9853,19707,rcm
+RESULT,blockh,consph,83334,6010480,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,9856,1,2.517530,2.554312e-04,1.138471,1.064413,1.339349,0.880372,1.185969,0.526742,0.044543,0.041240,9.902e-09,9856,19713,rcm
+RESULT,blockh,consph,83334,6010480,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,9854,1,2.521183,2.558537e-04,1.132714,1.064159,1.337580,0.886000,1.191847,0.525005,0.044838,0.041299,9.968e-09,9854,19709,rcm
+VERIFY,blockh,consph,83334,2,8,6,none,classic,9854,1.0e-08,9.968e-09,9.968e-09,1.946e-05,1.432e-04,1.980989e-02,7.259266e+04,3.6645e+06,3.653e-02,1,OK,0.0060
+### 13:59:47 blockh consph b=3 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,blockh,consph,83334,6010480,3,8,1,8,6,blocks,fixed,trim,0.313837,0.054391,0.009399,0.070563,0.006398,0.002112,705686,1162536,1.0567,1.7408,88.575,72.792,27,19,18682,3484,2,1.75,448.368,1.0002,1.054e-15,301.0,rcm,0.059666,14674,1908
+RESULT,blockh,consph,83334,6010480,3,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,9856,1,1.746635,1.772154e-04,0.650807,0.601460,0.978487,0.695033,0.826923,0.404194,0.045287,0.041187,9.926e-09,9856,19713,rcm
+RESULT,blockh,consph,83334,6010480,3,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,9866,1,1.732583,1.756115e-04,0.650972,0.593997,0.976667,0.699812,0.818670,0.393126,0.045421,0.040934,9.999e-09,9866,19733,rcm
+RESULT,blockh,consph,83334,6010480,3,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,9848,1,1.732189,1.758925e-04,0.644499,0.588629,0.982056,0.707856,0.790349,0.389846,0.045365,0.041155,9.802e-09,9848,19697,rcm
+VERIFY,blockh,consph,83334,3,8,6,none,classic,9848,1.0e-08,9.802e-09,9.802e-09,1.963e-05,1.446e-04,1.981299e-02,7.259266e+04,3.6639e+06,3.591e-02,1,OK,0.0058
+### 13:59:54 blockh consph b=4 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,blockh,consph,83334,6010480,4,8,1,8,6,blocks,fixed,trim,0.315920,0.055099,0.012953,0.070057,0.008493,0.001823,684084,1661323,1.8210,4.4225,219.461,72.792,54,34,17953,3458,2,1.75,574.496,1.0003,1.570e-15,301.1,rcm,0.064074,11006,2124
+RESULT,blockh,consph,83334,6010480,4,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,9865,1,2.385201,2.417842e-04,1.072298,1.016857,1.233460,0.919135,0.888936,0.402826,0.042552,0.041480,9.973e-09,9865,19731,rcm
+RESULT,blockh,consph,83334,6010480,4,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,9854,1,2.394456,2.429933e-04,1.038418,1.011070,1.234241,0.909253,0.998741,0.427724,0.043649,0.041541,9.959e-09,9854,19709,rcm
+RESULT,blockh,consph,83334,6010480,4,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,9842,1,2.503076,2.543259e-04,1.065591,1.016112,1.235630,0.930769,1.091478,0.507344,0.047407,0.043974,9.987e-09,9842,19685,rcm
+VERIFY,blockh,consph,83334,4,8,6,none,classic,9842,1.0e-08,9.987e-09,9.987e-09,1.973e-05,1.454e-04,1.981479e-02,7.259266e+04,3.6636e+06,3.659e-02,1,OK,0.0059
+### 14:00:03 blockh consph b=6 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,blockh,consph,83334,6010480,6,8,1,8,6,blocks,fixed,trim,0.313594,0.054627,0.010619,0.068459,0.010325,0.002356,314491,787218,1.8837,4.7151,229.979,72.792,39,30,12010,2306,2,1.75,576.480,1.0003,1.624e-15,301.3,rcm,0.058348,7337,1355
+RESULT,blockh,consph,83334,6010480,6,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,9872,1,2.215549,2.244276e-04,0.946438,0.900295,1.166738,0.936984,0.522762,0.330542,0.044514,0.042793,9.660e-09,9872,19745,rcm
+RESULT,blockh,consph,83334,6010480,6,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,9846,1,2.190637,2.224900e-04,0.917619,0.887544,1.156603,0.941971,0.494337,0.314448,0.043965,0.041765,9.946e-09,9846,19693,rcm
+RESULT,blockh,consph,83334,6010480,6,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,9859,1,2.199546,2.231003e-04,0.913179,0.888516,1.158331,0.946613,0.475457,0.317685,0.043911,0.041821,9.974e-09,9859,19719,rcm
+VERIFY,blockh,consph,83334,6,8,6,none,classic,9859,1.0e-08,9.974e-09,9.974e-09,1.941e-05,1.428e-04,1.980889e-02,7.259266e+04,3.6647e+06,3.655e-02,1,OK,0.0059
+### 14:00:10 blockh boneS01 b=1 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=boneS01,field=real,symmetry=symmetric,entries=3421188,lower=3293964,upper=0,diag=127224,n=127224,nnz=6715152
+SETUP,blockh,boneS01,127224,6715152,1,8,1,8,6,blocks,fixed,trim,0.223171,0.051674,0.010975,0.077541,0.009386,0.011019,6715152,17166090,1.0000,2.5563,207.011,81.600,81,57,59004,12319,2,1.75,472.032,1.0001,3.173e-16,309.9,rcm,0.097672,3722,8249
+RESULT,blockh,boneS01,127224,6715152,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,2322,1,0.769062,3.312069e-04,0.444555,0.427990,0.313289,0.207600,0.258316,0.119827,0.013105,0.012487,9.941e-09,2322,4645,rcm
+RESULT,blockh,boneS01,127224,6715152,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,2323,1,0.762056,3.280483e-04,0.438090,0.408688,0.311366,0.204502,0.288334,0.135476,0.013421,0.012242,9.959e-09,2323,4647,rcm
+RESULT,blockh,boneS01,127224,6715152,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,2322,1,0.749469,3.227689e-04,0.435838,0.407515,0.308215,0.203974,0.277068,0.124697,0.012764,0.012139,9.967e-09,2322,4645,rcm
+VERIFY,blockh,boneS01,127224,1,8,6,none,classic,2322,1.0e-08,9.967e-09,9.967e-09,5.129e-07,6.253e-06,2.847271e-03,4.847564e+04,1.7025e+07,1.697e-01,1,OK,0.0017
+### 14:00:14 blockh boneS01 b=2 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=boneS01,field=real,symmetry=symmetric,entries=3421188,lower=3293964,upper=0,diag=127224,n=127224,nnz=6715152
+SETUP,blockh,boneS01,127224,6715152,2,8,1,8,6,blocks,fixed,trim,0.222216,0.051514,0.015705,0.074093,0.008288,0.004188,2131706,6133412,1.2698,3.6535,221.312,81.600,64,43,23831,4462,2,1.75,381.296,1.0001,5.033e-16,309.5,rcm,0.081486,1861,2955
+RESULT,blockh,boneS01,127224,6715152,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,2322,1,0.566984,2.441793e-04,0.290911,0.275320,0.215555,0.181023,0.161805,0.094508,0.022260,0.014932,9.820e-09,2322,4645,rcm
+RESULT,blockh,boneS01,127224,6715152,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,2323,1,0.505420,2.175721e-04,0.266091,0.258761,0.200709,0.173909,0.115803,0.059010,0.012904,0.012529,9.973e-09,2323,4647,rcm
+RESULT,blockh,boneS01,127224,6715152,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,2321,1,0.501943,2.162616e-04,0.264626,0.258386,0.199789,0.173012,0.123727,0.056801,0.012925,0.012544,9.971e-09,2321,4643,rcm
+VERIFY,blockh,boneS01,127224,2,8,6,none,classic,2321,1.0e-08,9.971e-09,9.971e-09,5.253e-07,6.402e-06,2.847271e-03,4.847564e+04,1.7025e+07,1.698e-01,1,OK,0.0016
+### 14:00:17 blockh boneS01 b=3 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=boneS01,field=real,symmetry=symmetric,entries=3421188,lower=3293964,upper=0,diag=127224,n=127224,nnz=6715152
+SETUP,blockh,boneS01,127224,6715152,3,8,1,8,6,blocks,fixed,trim,0.227257,0.052248,0.010478,0.076637,0.007938,0.005636,746128,1907344,1.0000,2.5563,145.297,81.600,27,19,19668,4106,2,1.75,472.032,1.0001,5.145e-16,309.7,rcm,0.069263,1240,2749
+RESULT,blockh,boneS01,127224,6715152,3,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,2323,1,0.479939,2.066031e-04,0.196228,0.180455,0.250764,0.162136,0.254802,0.122959,0.016458,0.013245,9.902e-09,2323,4647,rcm
+RESULT,blockh,boneS01,127224,6715152,3,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,2322,1,0.469553,2.022191e-04,0.185697,0.173881,0.250220,0.161816,0.254556,0.120163,0.013768,0.012567,9.945e-09,2322,4645,rcm
+RESULT,blockh,boneS01,127224,6715152,3,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,2322,1,0.471977,2.032633e-04,0.187695,0.174911,0.251473,0.162684,0.252895,0.120813,0.012992,0.012426,9.847e-09,2322,4645,rcm
+VERIFY,blockh,boneS01,127224,3,8,6,none,classic,2322,1.0e-08,9.847e-09,9.847e-09,5.119e-07,6.240e-06,2.847271e-03,4.847564e+04,1.7025e+07,1.676e-01,1,OK,0.0016
+### 14:00:20 blockh boneS01 b=6 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=boneS01,field=real,symmetry=symmetric,entries=3421188,lower=3293964,upper=0,diag=127224,n=127224,nnz=6715152
+SETUP,blockh,boneS01,127224,6715152,6,8,1,8,6,blocks,fixed,trim,0.222395,0.051715,0.012231,0.075092,0.011073,0.002404,350100,866920,1.8769,4.6476,253.310,81.600,28,17,8503,1578,2,1.75,408.144,1.0002,5.394e-16,309.5,rcm,0.065413,620,1085
+RESULT,blockh,boneS01,127224,6715152,6,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,2324,1,0.484202,2.083485e-04,0.259438,0.245922,0.185621,0.154753,0.138291,0.069189,0.013294,0.013128,9.879e-09,2324,4649,rcm
+RESULT,blockh,boneS01,127224,6715152,6,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,2324,1,0.480752,2.068642e-04,0.255293,0.244559,0.185707,0.158725,0.126672,0.063366,0.013619,0.012903,9.685e-09,2324,4649,rcm
+RESULT,blockh,boneS01,127224,6715152,6,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,2324,1,0.481296,2.070981e-04,0.248628,0.241970,0.192733,0.157293,0.139773,0.067987,0.013367,0.012778,9.593e-09,2324,4649,rcm
+VERIFY,blockh,boneS01,127224,6,8,6,none,classic,2324,1.0e-08,9.593e-09,9.593e-09,4.949e-07,6.030e-06,2.847271e-03,4.847564e+04,1.7025e+07,1.633e-01,1,OK,0.0016
+### 14:00:22 blockh thermal2 b=1 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=thermal2,field=real,symmetry=symmetric,entries=4904179,lower=3676134,upper=0,diag=1228045,n=1228045,nnz=8580313
+SETUP,blockh,thermal2,1228045,8580313,1,8,1,8,6,blocks,fixed,trim,0.534887,0.071842,0.014843,0.064590,0.016626,0.002118,8580313,19187685,1.0000,2.2362,240.077,112.788,11,6,8588,1369,2,1.75,68.704,1.0000,1.397e-17,417.7,rcm,0.327762,1226000,925
+RESULT,blockh,thermal2,1228045,8580313,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,3418,1,1.307774,3.826137e-04,1.069955,1.055147,0.048607,0.036244,0.130016,0.102727,0.114586,0.112327,9.977e-09,3418,6837,rcm
+RESULT,blockh,thermal2,1228045,8580313,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,3417,1,1.256906,3.678390e-04,1.026431,1.014237,0.048482,0.035408,0.107074,0.092348,0.116619,0.113608,9.993e-09,3417,6835,rcm
+RESULT,blockh,thermal2,1228045,8580313,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,3417,1,1.214699,3.554870e-04,1.006361,0.991281,0.048308,0.035328,0.086571,0.072866,0.116735,0.113855,9.997e-09,3417,6835,rcm
+VERIFY,blockh,thermal2,1228045,1,8,6,none,classic,3417,1.0e-08,9.997e-09,9.997e-09,3.658e-05,4.852e-05,1.607914e-06,7.805626e+00,4.8545e+06,4.853e-02,1,OK,0.0030
+### 14:00:28 blockh thermal2 b=2 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=thermal2,field=real,symmetry=symmetric,entries=4904179,lower=3676134,upper=0,diag=1228045,n=1228045,nnz=8580313
+SETUP,blockh,thermal2,1228045,8580313,2,8,1,8,6,blocks,fixed,trim,0.531443,0.072959,0.039024,0.066847,0.020471,0.012214,6221657,18195412,2.9004,8.4824,659.947,112.788,18,14,545837,93591,3,2.00,8733.392,1.0000,1.911e-16,416.8,rcm,0.244454,613000,216672
+RESULT,blockh,thermal2,1228045,8580313,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,3417,1,11.380314,3.330499e-03,5.619120,5.027927,5.487676,4.427463,5.584124,1.682592,0.251871,0.240283,9.950e-09,3417,6835,rcm
+RESULT,blockh,thermal2,1228045,8580313,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,3418,1,11.373597,3.327559e-03,5.608828,5.025272,5.462210,4.400411,5.612093,1.682881,0.278214,0.263001,9.848e-09,3418,6837,rcm
+RESULT,blockh,thermal2,1228045,8580313,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,3417,1,11.447921,3.350284e-03,5.614152,5.029793,5.463091,4.391744,5.665091,1.752095,0.290426,0.272242,9.980e-09,3417,6835,rcm
+VERIFY,blockh,thermal2,1228045,2,8,6,none,classic,3417,1.0e-08,9.980e-09,9.980e-09,3.658e-05,4.852e-05,1.607914e-06,7.805626e+00,4.8545e+06,4.845e-02,1,OK,0.0060
+### 14:01:04 blockh thermal2 b=4 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=thermal2,field=real,symmetry=symmetric,entries=4904179,lower=3676134,upper=0,diag=1228045,n=1228045,nnz=8580313
+SETUP,blockh,thermal2,1228045,8580313,4,8,1,8,6,blocks,fixed,trim,0.541308,0.071304,0.046224,0.095478,0.035389,0.016956,4268218,14756558,7.9591,27.5171,1950.322,112.788,30,27,434638,78233,4,3.00,13908.416,1.0000,2.301e-16,417.3,rcm,0.208832,306500,101644
+RESULT,blockh,thermal2,1228045,8580313,4,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,3417,1,22.281785,6.520862e-03,14.541660,12.664872,8.886325,7.301014,5.690968,1.980656,0.405953,0.332842,9.949e-09,3417,6835,rcm
+RESULT,blockh,thermal2,1228045,8580313,4,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,3418,1,22.346321,6.537835e-03,14.454411,12.714149,8.836278,7.284665,5.694158,2.011942,0.404042,0.333149,9.886e-09,3418,6837,rcm
+RESULT,blockh,thermal2,1228045,8580313,4,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,3418,1,22.345905,6.537714e-03,14.483879,12.741577,8.895670,7.287823,5.638970,1.984892,0.406668,0.329208,9.893e-09,3418,6837,rcm
+VERIFY,blockh,thermal2,1228045,4,8,6,none,classic,3418,1.0e-08,9.893e-09,9.893e-09,3.646e-05,4.843e-05,1.607914e-06,7.805626e+00,4.8545e+06,4.803e-02,1,OK,0.0093
+### 14:02:13 blockh gen:elast3d:64 b=1 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=elast3d-64,field=gerada,symmetry=general,entries=16293888,lower=0,upper=0,diag=0,n=786432,nnz=16293888
+SETUP,blockh,elast3d-64,786432,16293888,1,8,1,8,6,blocks,fixed,trim,0.036898,0.082506,0.026952,0.077233,0.014803,0.011626,16293888,24280692,1.0000,1.4902,297.660,201.818,21,11,105747,18105,2,1.75,845.976,1.0000,1.544e-16,580.7,rcm,0.222413,12290,9314
+RESULT,blockh,elast3d-64,786432,16293888,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,238,1,0.143465,6.027954e-04,0.088630,0.086744,0.043586,0.033948,0.036298,0.014757,0.008366,0.007855,8.917e-09,238,477,rcm
+RESULT,blockh,elast3d-64,786432,16293888,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,238,1,0.130780,5.494938e-04,0.076289,0.074629,0.045101,0.033791,0.037634,0.015985,0.006638,0.006229,8.917e-09,238,477,rcm
+RESULT,blockh,elast3d-64,786432,16293888,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,238,1,0.133451,5.607186e-04,0.079108,0.077327,0.045504,0.033545,0.037861,0.016736,0.006020,0.005688,8.917e-09,238,477,rcm
+VERIFY,blockh,elast3d-64,786432,1,8,6,none,classic,238,1.0e-08,8.917e-09,8.917e-09,5.326e-08,2.807e-07,1.971570e-02,6.819385e+01,3.4589e+03,3.084e-05,1,OK,0.0010
+### 14:02:15 blockh gen:elast3d:64 b=2 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=elast3d-64,field=gerada,symmetry=general,entries=16293888,lower=0,upper=0,diag=0,n=786432,nnz=16293888
+SETUP,blockh,elast3d-64,786432,16293888,2,8,1,8,6,blocks,fixed,trim,0.037347,0.082670,0.025884,0.076656,0.014850,0.011423,5808128,10912025,1.4258,2.6788,395.979,201.818,19,9,60572,10503,2,1.75,969.152,1.0000,3.766e-16,580.8,rcm,0.150673,6145,5430
+RESULT,blockh,elast3d-64,786432,16293888,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,238,1,0.153655,6.456077e-04,0.100259,0.096000,0.041660,0.032271,0.043297,0.018410,0.007224,0.006809,8.917e-09,238,477,rcm
+RESULT,blockh,elast3d-64,786432,16293888,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,238,1,0.138972,5.839146e-04,0.088572,0.082717,0.042305,0.031831,0.044962,0.018405,0.006213,0.005852,8.917e-09,238,477,rcm
+RESULT,blockh,elast3d-64,786432,16293888,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,238,1,0.139641,5.867280e-04,0.088469,0.082541,0.041993,0.031376,0.046421,0.019643,0.006246,0.005901,8.917e-09,238,477,rcm
+VERIFY,blockh,elast3d-64,786432,2,8,6,none,classic,238,1.0e-08,8.917e-09,8.917e-09,5.326e-08,2.807e-07,1.971570e-02,6.819385e+01,3.4589e+03,3.084e-05,1,OK,0.0011
+### 14:02:16 blockh gen:elast3d:64 b=3 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=elast3d-64,field=gerada,symmetry=general,entries=16293888,lower=0,upper=0,diag=0,n=786432,nnz=16293888
+SETUP,blockh,elast3d-64,786432,16293888,3,8,1,8,6,blocks,fixed,trim,0.037340,0.086496,0.025612,0.077973,0.013220,0.007790,1810432,2621440,1.0000,1.4480,201.327,201.818,7,3,35246,6035,2,1.75,845.904,1.0000,4.259e-16,581.5,rcm,0.131632,4096,3104
+RESULT,blockh,elast3d-64,786432,16293888,3,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,238,1,0.099372,4.175298e-04,0.054758,0.053362,0.034439,0.026729,0.027787,0.011708,0.007875,0.007426,8.917e-09,238,477,rcm
+RESULT,blockh,elast3d-64,786432,16293888,3,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,238,1,0.078346,3.291838e-04,0.034998,0.033576,0.035329,0.025732,0.031447,0.013275,0.005891,0.005627,8.917e-09,238,477,rcm
+RESULT,blockh,elast3d-64,786432,16293888,3,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,238,1,0.076133,3.198880e-04,0.032871,0.032002,0.034658,0.025839,0.028052,0.012541,0.005892,0.005610,8.917e-09,238,477,rcm
+VERIFY,blockh,elast3d-64,786432,3,8,6,none,classic,238,1.0e-08,8.917e-09,8.917e-09,5.326e-08,2.807e-07,1.971570e-02,6.819385e+01,3.4589e+03,3.084e-05,1,OK,0.0008
+### 14:02:18 blockh gen:elast3d:64 b=6 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=elast3d-64,field=gerada,symmetry=general,entries=16293888,lower=0,upper=0,diag=0,n=786432,nnz=16293888
+SETUP,blockh,elast3d-64,786432,16293888,6,8,1,8,6,blocks,fixed,trim,0.037201,0.082953,0.025411,0.083168,0.014657,0.001464,901120,1310720,1.9910,2.8959,383.779,201.818,7,3,20102,3500,2,1.75,964.896,1.0000,4.600e-16,580.5,rcm,0.117996,2048,1808
+RESULT,blockh,elast3d-64,786432,16293888,6,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,238,1,0.146546,6.157390e-04,0.100471,0.095516,0.036173,0.028051,0.037200,0.016018,0.007173,0.006793,8.917e-09,238,477,rcm
+RESULT,blockh,elast3d-64,786432,16293888,6,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,238,1,0.133558,5.611670e-04,0.088742,0.083523,0.035020,0.026634,0.038291,0.017234,0.006273,0.006010,8.917e-09,238,477,rcm
+RESULT,blockh,elast3d-64,786432,16293888,6,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,238,1,0.131657,5.531816e-04,0.088396,0.082874,0.034966,0.026650,0.037524,0.016072,0.006251,0.005905,8.917e-09,238,477,rcm
+VERIFY,blockh,elast3d-64,786432,6,8,6,none,classic,238,1.0e-08,8.917e-09,8.917e-09,5.326e-08,2.807e-07,1.971570e-02,6.819385e+01,3.4589e+03,3.084e-05,1,OK,0.0010
+### 14:02:20 blockh gen:poisson3d:128 b=1 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=poisson3d-128,field=gerada,symmetry=general,entries=14581760,lower=0,upper=0,diag=0,n=2097152,nnz=14581760
+SETUP,blockh,poisson3d-128,2097152,14581760,1,8,1,8,6,blocks,fixed,trim,0.066342,0.081750,0.024784,0.080862,0.014543,0.011138,14581760,20971520,1.0000,1.4382,268.435,191.758,7,3,140378,24139,2,1.75,1123.024,1.0000,7.979e-17,564.8,rcm,0.330446,16384,12352
+RESULT,blockh,poisson3d-128,2097152,14581760,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,284,1,0.219117,7.715403e-04,0.114556,0.113514,0.068239,0.051619,0.048548,0.022580,0.032973,0.031221,9.585e-09,284,569,rcm
+RESULT,blockh,poisson3d-128,2097152,14581760,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,284,1,0.206884,7.284665e-04,0.108190,0.106002,0.070013,0.052068,0.055396,0.025197,0.026552,0.023444,9.585e-09,284,569,rcm
+RESULT,blockh,poisson3d-128,2097152,14581760,1,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,284,1,0.212970,7.498937e-04,0.116300,0.114227,0.068567,0.051611,0.055314,0.023874,0.025632,0.023054,9.585e-09,284,569,rcm
+VERIFY,blockh,poisson3d-128,2097152,1,8,6,none,classic,284,1.0e-08,9.585e-09,9.585e-09,4.108e-08,3.351e-07,1.779181e-03,1.199513e+01,6.7419e+03,6.462e-05,1,OK,0.0019
+### 14:02:22 blockh gen:poisson3d:128 b=2 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=poisson3d-128,field=gerada,symmetry=general,entries=14581760,lower=0,upper=0,diag=0,n=2097152,nnz=14581760
+SETUP,blockh,poisson3d-128,2097152,14581760,2,8,1,8,6,blocks,fixed,trim,0.066162,0.081294,0.023733,0.084204,0.014535,0.011487,7274496,10485760,1.9955,2.8764,385.876,191.758,7,3,80188,13990,2,1.75,1283.008,1.0000,4.009e-16,565.3,rcm,0.209023,8192,7200
+RESULT,blockh,poisson3d-128,2097152,14581760,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,284,1,0.239475,8.432215e-04,0.142005,0.137747,0.062771,0.047022,0.056300,0.025721,0.033158,0.028781,9.585e-09,284,569,rcm
+RESULT,blockh,poisson3d-128,2097152,14581760,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,284,1,0.230189,8.105233e-04,0.136008,0.130066,0.061447,0.046745,0.062547,0.027671,0.032541,0.025480,9.585e-09,284,569,rcm
+RESULT,blockh,poisson3d-128,2097152,14581760,2,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,284,1,0.228312,8.039155e-04,0.135405,0.129885,0.061442,0.047126,0.060405,0.026619,0.030744,0.024437,9.585e-09,284,569,rcm
+VERIFY,blockh,poisson3d-128,2097152,2,8,6,none,classic,284,1.0e-08,9.585e-09,9.585e-09,4.108e-08,3.351e-07,1.779181e-03,1.199513e+01,6.7419e+03,6.462e-05,1,OK,0.0019
+### 14:02:24 blockh gen:poisson3d:128 b=4 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=poisson3d-128,field=gerada,symmetry=general,entries=14581760,lower=0,upper=0,diag=0,n=2097152,nnz=14581760
+SETUP,blockh,poisson3d-128,2097152,14581760,4,8,1,8,6,blocks,fixed,trim,0.065933,0.080438,0.023140,0.085080,0.016297,0.008644,3620864,5242880,3.9730,5.7528,696.254,191.758,7,3,41508,7362,2,1.75,1328.256,1.0000,4.558e-16,564.8,rcm,0.154719,4096,3856
+RESULT,blockh,poisson3d-128,2097152,14581760,4,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,284,1,0.464102,1.634163e-03,0.361788,0.353543,0.061749,0.048351,0.064682,0.026857,0.039445,0.035146,9.585e-09,284,569,rcm
+RESULT,blockh,poisson3d-128,2097152,14581760,4,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,284,1,0.457618,1.611331e-03,0.359305,0.350747,0.061307,0.047907,0.065911,0.026754,0.037863,0.032017,9.585e-09,284,569,rcm
+RESULT,blockh,poisson3d-128,2097152,14581760,4,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,284,1,0.462096,1.627098e-03,0.360541,0.351285,0.063162,0.048863,0.070926,0.029851,0.037727,0.031854,9.585e-09,284,569,rcm
+VERIFY,blockh,poisson3d-128,2097152,4,8,6,none,classic,284,1.0e-08,9.585e-09,9.585e-09,4.108e-08,3.351e-07,1.779181e-03,1.199513e+01,6.7419e+03,6.462e-05,1,OK,0.0037
+### 14:02:27 blockh gen:poisson3d:128 b=8 nodes=1 ppn=8 np=8 threads=6 bind=core:6 
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=poisson3d-128,field=gerada,symmetry=general,entries=14581760,lower=0,upper=0,diag=0,n=2097152,nnz=14581760
+SETUP,blockh,poisson3d-128,2097152,14581760,8,8,1,8,6,blocks,fixed,trim,0.065687,0.081857,0.022802,0.083646,0.022426,0.001575,1794048,2621440,7.8742,11.5056,1354.760,191.758,7,3,20952,3749,2,1.75,1340.928,1.0000,4.811e-16,564.7,rcm,0.135186,2048,1992
+RESULT,blockh,poisson3d-128,2097152,14581760,8,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,0,284,1,0.911761,3.210426e-03,0.814306,0.795251,0.060717,0.047214,0.066321,0.030329,0.039287,0.038749,9.585e-09,284,569,rcm
+RESULT,blockh,poisson3d-128,2097152,14581760,8,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,1,284,1,0.905957,3.189991e-03,0.815078,0.793902,0.058807,0.045431,0.069487,0.029568,0.037566,0.036778,9.585e-09,284,569,rcm
+RESULT,blockh,poisson3d-128,2097152,14581760,8,8,1,8,6,blocks,halo,1,none,classic,fixed,trim,2,284,1,0.908527,3.199038e-03,0.813843,0.793892,0.058257,0.044995,0.071183,0.032443,0.037816,0.036919,9.585e-09,284,569,rcm
+VERIFY,blockh,poisson3d-128,2097152,8,8,6,none,classic,284,1.0e-08,9.585e-09,9.585e-09,4.108e-08,3.351e-07,1.779181e-03,1.199513e+01,6.7419e+03,6.462e-05,1,OK,0.0052
+### 14:02:31 kernel consph b=3 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --kernel generic
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,kernel,consph,83334,6010480,3,48,1,48,1,blocks,generic,trim,0.314086,0.155298,0.009392,0.234726,0.004319,0.003788,705686,916979,1.0567,1.3731,69.913,72.792,27,25,62468,1515,8,5.29,1499.232,1.0015,1.104e-15,306.7,rcm,0.219716,14674,1908
+RESULT,kernel,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,generic,trim,0,9849,1,3.268092,3.318196e-04,0.900146,0.801968,2.192189,1.795976,2.374710,0.636041,0.038283,0.029080,9.936e-09,9849,19699,rcm
+RESULT,kernel,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,generic,trim,1,9849,1,3.241181,3.290873e-04,0.872575,0.790625,2.185596,1.791343,2.361602,0.625628,0.038078,0.028729,9.936e-09,9849,19699,rcm
+RESULT,kernel,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,generic,trim,2,9849,1,3.246543,3.296317e-04,0.874002,0.790970,2.185991,1.791109,2.366243,0.630892,0.037965,0.028719,9.936e-09,9849,19699,rcm
+VERIFY,kernel,consph,83334,3,48,1,none,classic,9849,1.0e-08,9.936e-09,9.936e-09,1.961e-05,1.444e-04,1.981254e-02,7.259266e+04,3.6640e+06,3.641e-02,1,OK,0.0058
+### 14:02:45 kernel consph b=3 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --kernel blas
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,kernel,consph,83334,6010480,3,48,1,48,1,blocks,blas,trim,0.313992,0.153797,0.009392,0.234399,0.004243,0.003982,705686,916979,1.0567,1.3731,69.913,72.792,27,25,62468,1515,8,5.29,1499.232,1.0015,1.107e-15,307.1,rcm,0.220559,14674,1908
+RESULT,kernel,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,blas,trim,0,9866,1,9.267370,9.393239e-04,6.907315,6.761215,2.210593,1.621138,2.355546,0.842039,0.049181,0.037554,9.951e-09,9866,19733,rcm
+RESULT,kernel,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,blas,trim,1,9866,1,9.338506,9.465341e-04,6.897388,6.754075,2.206718,1.623505,2.447604,0.918274,0.048996,0.037352,9.951e-09,9866,19733,rcm
+RESULT,kernel,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,blas,trim,2,9866,1,9.273110,9.399057e-04,6.874350,6.742825,2.202543,1.620236,2.421451,0.867408,0.048636,0.037335,9.951e-09,9866,19733,rcm
+VERIFY,kernel,consph,83334,3,48,1,none,classic,9866,1.0e-08,9.951e-09,9.951e-09,1.925e-05,1.415e-04,1.980581e-02,7.259266e+04,3.6652e+06,3.647e-02,1,OK,0.0064
+### 14:03:18 kernel consph b=6 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --kernel generic
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,kernel,consph,83334,6010480,6,48,1,48,1,blocks,generic,trim,0.312777,0.154057,0.010599,0.229164,0.005855,0.003539,314491,608835,1.8837,3.6466,177.891,72.792,32,35,46076,1309,10,6.54,2211.648,1.0032,1.654e-15,306.6,rcm,0.218225,7337,1355
+RESULT,kernel,consph,83334,6010480,6,48,1,48,1,blocks,halo,1,none,classic,generic,trim,0,9867,1,3.416514,3.462566e-04,1.152262,1.096398,1.978501,1.623764,2.216892,0.664674,0.030314,0.027639,9.910e-09,9867,19735,rcm
+RESULT,kernel,consph,83334,6010480,6,48,1,48,1,blocks,halo,1,none,classic,generic,trim,1,9867,1,3.398753,3.444566e-04,1.150604,1.091161,1.975238,1.630178,2.200391,0.646109,0.030127,0.027407,9.910e-09,9867,19735,rcm
+RESULT,kernel,consph,83334,6010480,6,48,1,48,1,blocks,halo,1,none,classic,generic,trim,2,9867,1,3.407368,3.453297e-04,1.149865,1.093535,1.978244,1.631936,2.203667,0.650560,0.030235,0.027416,9.910e-09,9867,19735,rcm
+VERIFY,kernel,consph,83334,6,48,1,none,classic,9867,1.0e-08,9.910e-09,9.910e-09,1.927e-05,1.417e-04,1.980611e-02,7.259266e+04,3.6652e+06,3.632e-02,1,OK,0.0058
+### 14:03:32 kernel consph b=6 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --kernel blas
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,kernel,consph,83334,6010480,6,48,1,48,1,blocks,blas,trim,0.313045,0.154822,0.010601,0.228059,0.006014,0.003699,314491,608835,1.8837,3.6466,177.891,72.792,32,35,46076,1309,10,6.54,2211.648,1.0032,1.729e-15,307.6,rcm,0.222315,7337,1355
+RESULT,kernel,consph,83334,6010480,6,48,1,48,1,blocks,halo,1,none,classic,blas,trim,0,9871,1,6.492634,6.577483e-04,4.440728,4.187032,1.915225,1.452161,2.119697,0.809134,0.049832,0.039409,9.880e-09,9871,19743,rcm
+RESULT,kernel,consph,83334,6010480,6,48,1,48,1,blocks,halo,1,none,classic,blas,trim,1,9871,1,6.377441,6.460785e-04,4.435121,4.186637,1.860858,1.421336,2.064590,0.724558,0.049619,0.040125,9.880e-09,9871,19743,rcm
+RESULT,kernel,consph,83334,6010480,6,48,1,48,1,blocks,halo,1,none,classic,blas,trim,2,9871,1,6.369139,6.452374e-04,4.431137,4.183433,1.865598,1.422151,2.060247,0.718576,0.049685,0.040179,9.880e-09,9871,19743,rcm
+VERIFY,kernel,consph,83334,6,48,1,none,classic,9871,1.0e-08,9.880e-09,9.880e-09,1.916e-05,1.408e-04,1.980397e-02,7.259266e+04,3.6656e+06,3.622e-02,1,OK,0.0062
+### 14:03:57 kernel boneS01 b=3 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --kernel generic
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=boneS01,field=real,symmetry=symmetric,entries=3421188,lower=3293964,upper=0,diag=127224,n=127224,nnz=6715152
+SETUP,kernel,boneS01,127224,6715152,3,48,1,48,1,blocks,generic,trim,0.223460,0.153141,0.010451,0.247397,0.004968,0.003979,746128,1664476,1.0000,2.2308,126.839,81.600,27,25,73704,1864,6,4.46,1768.896,1.0016,5.552e-16,315.1,rcm,0.238295,1240,2749
+RESULT,kernel,boneS01,127224,6715152,3,48,1,48,1,blocks,halo,1,none,classic,generic,trim,0,2322,1,1.057687,4.555069e-04,0.306410,0.284256,0.699481,0.538610,0.791270,0.223859,0.011393,0.009721,9.897e-09,2322,4645,rcm
+RESULT,kernel,boneS01,127224,6715152,3,48,1,48,1,blocks,halo,1,none,classic,generic,trim,1,2322,1,1.104151,4.755172e-04,0.274773,0.256610,0.693133,0.511820,0.858167,0.325702,0.010404,0.009010,9.897e-09,2322,4645,rcm
+RESULT,kernel,boneS01,127224,6715152,3,48,1,48,1,blocks,halo,1,none,classic,generic,trim,2,2322,1,1.018908,4.388063e-04,0.275078,0.256462,0.688241,0.501731,0.773979,0.250782,0.010251,0.008942,9.897e-09,2322,4645,rcm
+VERIFY,kernel,boneS01,127224,3,48,1,none,classic,2322,1.0e-08,9.897e-09,9.897e-09,5.153e-07,6.281e-06,2.847271e-03,4.847564e+04,1.7025e+07,1.685e-01,1,OK,0.0015
+### 14:04:04 kernel boneS01 b=3 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --kernel blas
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=boneS01,field=real,symmetry=symmetric,entries=3421188,lower=3293964,upper=0,diag=127224,n=127224,nnz=6715152
+SETUP,kernel,boneS01,127224,6715152,3,48,1,48,1,blocks,blas,trim,0.222250,0.153893,0.010446,0.245521,0.005205,0.003766,746128,1664476,1.0000,2.2308,126.839,81.600,27,25,73704,1864,6,4.46,1768.896,1.0016,5.593e-16,314.5,rcm,0.238707,1240,2749
+RESULT,kernel,boneS01,127224,6715152,3,48,1,48,1,blocks,halo,1,none,classic,blas,trim,0,2322,1,2.560659,1.102782e-03,1.909169,1.713906,0.675969,0.482861,0.857552,0.347705,0.017973,0.014819,9.813e-09,2322,4645,rcm
+RESULT,kernel,boneS01,127224,6715152,3,48,1,48,1,blocks,halo,1,none,classic,blas,trim,1,2322,1,2.561475,1.103133e-03,1.911904,1.713935,0.673830,0.483995,0.859127,0.347628,0.017831,0.014723,9.813e-09,2322,4645,rcm
+RESULT,kernel,boneS01,127224,6715152,3,48,1,48,1,blocks,halo,1,none,classic,blas,trim,2,2322,1,2.588342,1.114704e-03,1.908903,1.713510,0.681479,0.487012,0.885831,0.371852,0.017835,0.014756,9.813e-09,2322,4645,rcm
+VERIFY,kernel,boneS01,127224,3,48,1,none,classic,2322,1.0e-08,9.813e-09,9.813e-09,5.127e-07,6.249e-06,2.847271e-03,4.847564e+04,1.7025e+07,1.671e-01,1,OK,0.0022
+### 14:04:16 kernel boneS01 b=6 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --kernel generic
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=boneS01,field=real,symmetry=symmetric,entries=3421188,lower=3293964,upper=0,diag=127224,n=127224,nnz=6715152
+SETUP,kernel,boneS01,127224,6715152,6,48,1,48,1,blocks,generic,trim,0.223669,0.152744,0.012207,0.232729,0.006423,0.003442,350100,703951,1.8769,3.7739,205.723,81.600,28,22,43592,1234,6,4.00,2092.416,1.0024,5.570e-16,315.3,rcm,0.220253,620,1085
+RESULT,kernel,boneS01,127224,6715152,6,48,1,48,1,blocks,halo,1,none,classic,generic,trim,0,2322,1,1.416386,6.099854e-04,0.352219,0.334407,0.957802,0.863050,0.413905,0.208505,0.011473,0.009320,9.876e-09,2322,4645,rcm
+RESULT,kernel,boneS01,127224,6715152,6,48,1,48,1,blocks,halo,1,none,classic,generic,trim,1,2322,1,1.383015,5.956137e-04,0.332657,0.317480,0.961738,0.875218,0.397580,0.180513,0.010767,0.008918,9.876e-09,2322,4645,rcm
+RESULT,kernel,boneS01,127224,6715152,6,48,1,48,1,blocks,halo,1,none,classic,generic,trim,2,2322,1,1.387346,5.974791e-04,0.333255,0.318970,0.959755,0.876086,0.378062,0.182474,0.010811,0.008925,9.876e-09,2322,4645,rcm
+VERIFY,kernel,boneS01,127224,6,48,1,none,classic,2322,1.0e-08,9.876e-09,9.876e-09,5.114e-07,6.234e-06,2.847271e-03,4.847564e+04,1.7025e+07,1.681e-01,1,OK,0.0017
+### 14:04:25 kernel boneS01 b=6 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --kernel blas
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=boneS01,field=real,symmetry=symmetric,entries=3421188,lower=3293964,upper=0,diag=127224,n=127224,nnz=6715152
+SETUP,kernel,boneS01,127224,6715152,6,48,1,48,1,blocks,blas,trim,0.222584,0.153873,0.012213,0.234582,0.006960,0.003537,350100,703951,1.8769,3.7739,205.723,81.600,28,22,43592,1234,6,4.00,2092.416,1.0024,5.805e-16,315.3,rcm,0.221013,620,1085
+RESULT,kernel,boneS01,127224,6715152,6,48,1,48,1,blocks,halo,1,none,classic,blas,trim,0,2325,1,2.182071,9.385250e-04,1.122231,1.103371,0.958599,0.849218,0.531583,0.212889,0.019091,0.015259,9.590e-09,2325,4651,rcm
+RESULT,kernel,boneS01,127224,6715152,6,48,1,48,1,blocks,halo,1,none,classic,blas,trim,1,2325,1,2.190276,9.420543e-04,1.122031,1.101719,0.957398,0.847771,0.542604,0.224475,0.018967,0.015121,9.590e-09,2325,4651,rcm
+RESULT,kernel,boneS01,127224,6715152,6,48,1,48,1,blocks,halo,1,none,classic,blas,trim,2,2325,1,2.191446,9.425572e-04,1.121942,1.102100,0.957058,0.848706,0.543234,0.224267,0.018989,0.015188,9.590e-09,2325,4651,rcm
+VERIFY,kernel,boneS01,127224,6,48,1,none,classic,2325,1.0e-08,9.590e-09,9.590e-09,4.762e-07,5.796e-06,2.847270e-03,4.847564e+04,1.7025e+07,1.633e-01,1,OK,0.0020
+### 14:04:36 kernel gen:elast3d:64 b=3 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --kernel generic
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=elast3d-64,field=gerada,symmetry=general,entries=16293888,lower=0,upper=0,diag=0,n=786432,nnz=16293888
+SETUP,kernel,elast3d-64,786432,16293888,3,48,1,48,1,blocks,generic,trim,0.037125,0.093006,0.025393,0.305815,0.009902,0.035425,1810432,2621440,1.0000,1.4480,201.327,201.818,7,6,217860,6172,2,1.96,5228.640,1.0002,4.318e-16,585.8,rcm,0.293888,4096,3104
+RESULT,kernel,elast3d-64,786432,16293888,3,48,1,48,1,blocks,halo,1,none,classic,generic,trim,0,238,1,0.277595,1.166367e-03,0.084441,0.077228,0.176419,0.140514,0.097392,0.049369,0.010946,0.010159,8.917e-09,238,477,rcm
+RESULT,kernel,elast3d-64,786432,16293888,3,48,1,48,1,blocks,halo,1,none,classic,generic,trim,1,238,1,0.263856,1.108638e-03,0.069153,0.066112,0.176004,0.145425,0.093777,0.043965,0.009111,0.008212,8.917e-09,238,477,rcm
+RESULT,kernel,elast3d-64,786432,16293888,3,48,1,48,1,blocks,halo,1,none,classic,generic,trim,2,238,1,0.261674,1.099470e-03,0.067331,0.064131,0.174850,0.149182,0.094976,0.040859,0.008203,0.007370,8.917e-09,238,477,rcm
+VERIFY,kernel,elast3d-64,786432,3,48,1,none,classic,238,1.0e-08,8.917e-09,8.917e-09,5.326e-08,2.807e-07,1.971570e-02,6.819385e+01,3.4589e+03,3.084e-05,1,OK,0.0011
+### 14:04:42 kernel gen:elast3d:64 b=3 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --kernel blas
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=elast3d-64,field=gerada,symmetry=general,entries=16293888,lower=0,upper=0,diag=0,n=786432,nnz=16293888
+SETUP,kernel,elast3d-64,786432,16293888,3,48,1,48,1,blocks,blas,trim,0.037179,0.091972,0.025387,0.307818,0.010043,0.027686,1810432,2621440,1.0000,1.4480,201.327,201.818,7,6,217860,6172,2,1.96,5228.640,1.0002,4.400e-16,587.2,rcm,0.293596,4096,3104
+RESULT,kernel,elast3d-64,786432,16293888,3,48,1,48,1,blocks,halo,1,none,classic,blas,trim,0,238,1,0.594804,2.499176e-03,0.446862,0.424801,0.146882,0.098383,0.144427,0.057951,0.014178,0.013368,8.917e-09,238,477,rcm
+RESULT,kernel,elast3d-64,786432,16293888,3,48,1,48,1,blocks,halo,1,none,classic,blas,trim,1,238,1,0.596107,2.504651e-03,0.445776,0.423937,0.144761,0.097833,0.146893,0.060713,0.014240,0.013464,8.917e-09,238,477,rcm
+RESULT,kernel,elast3d-64,786432,16293888,3,48,1,48,1,blocks,halo,1,none,classic,blas,trim,2,238,1,0.593294,2.492832e-03,0.446026,0.424084,0.144525,0.097531,0.143844,0.058084,0.014195,0.013430,8.917e-09,238,477,rcm
+VERIFY,kernel,elast3d-64,786432,3,48,1,none,classic,238,1.0e-08,8.917e-09,8.917e-09,5.326e-08,2.807e-07,1.971570e-02,6.819385e+01,3.4589e+03,3.084e-05,1,OK,0.0024
+### 14:04:48 kernel gen:elast3d:64 b=6 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --kernel generic
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=elast3d-64,field=gerada,symmetry=general,entries=16293888,lower=0,upper=0,diag=0,n=786432,nnz=16293888
+SETUP,kernel,elast3d-64,786432,16293888,6,48,1,48,1,blocks,generic,trim,0.036607,0.092749,0.025377,0.320809,0.011487,0.003717,901120,1305271,1.9910,2.8839,382.188,201.818,7,6,124654,3594,2,1.96,5983.392,1.0004,4.494e-16,586.2,rcm,0.267539,2048,1808
+RESULT,kernel,elast3d-64,786432,16293888,6,48,1,48,1,blocks,halo,1,none,classic,generic,trim,0,238,1,0.361924,1.520689e-03,0.158400,0.140928,0.209787,0.150994,0.125077,0.060128,0.010703,0.009528,8.917e-09,238,477,rcm
+RESULT,kernel,elast3d-64,786432,16293888,6,48,1,48,1,blocks,halo,1,none,classic,generic,trim,1,238,1,0.358192,1.505010e-03,0.155065,0.132726,0.208307,0.154447,0.141445,0.062607,0.009147,0.008251,8.917e-09,238,477,rcm
+RESULT,kernel,elast3d-64,786432,16293888,6,48,1,48,1,blocks,halo,1,none,classic,generic,trim,2,238,1,0.361936,1.520738e-03,0.156873,0.133805,0.207662,0.152464,0.146190,0.067392,0.009106,0.008111,8.917e-09,238,477,rcm
+VERIFY,kernel,elast3d-64,786432,6,48,1,none,classic,238,1.0e-08,8.917e-09,8.917e-09,5.326e-08,2.807e-07,1.971570e-02,6.819385e+01,3.4589e+03,3.084e-05,1,OK,0.0015
+### 14:04:54 kernel gen:elast3d:64 b=6 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --kernel blas
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=elast3d-64,field=gerada,symmetry=general,entries=16293888,lower=0,upper=0,diag=0,n=786432,nnz=16293888
+SETUP,kernel,elast3d-64,786432,16293888,6,48,1,48,1,blocks,blas,trim,0.037282,0.092515,0.025374,0.319751,0.011469,0.003579,901120,1305271,1.9910,2.8839,382.188,201.818,7,6,124654,3594,2,1.96,5983.392,1.0004,4.488e-16,586.4,rcm,0.270110,2048,1808
+RESULT,kernel,elast3d-64,786432,16293888,6,48,1,48,1,blocks,halo,1,none,classic,blas,trim,0,238,1,0.506295,2.127288e-03,0.319123,0.305374,0.174588,0.121972,0.134480,0.065089,0.013995,0.013514,8.917e-09,238,477,rcm
+RESULT,kernel,elast3d-64,786432,16293888,6,48,1,48,1,blocks,halo,1,none,classic,blas,trim,1,238,1,0.508760,2.137648e-03,0.318356,0.304824,0.174289,0.122230,0.137476,0.067826,0.014262,0.013695,8.917e-09,238,477,rcm
+RESULT,kernel,elast3d-64,786432,16293888,6,48,1,48,1,blocks,halo,1,none,classic,blas,trim,2,238,1,0.502613,2.111820e-03,0.318435,0.304832,0.174377,0.121593,0.131239,0.062367,0.014174,0.013637,8.917e-09,238,477,rcm
+VERIFY,kernel,elast3d-64,786432,6,48,1,none,classic,238,1.0e-08,8.917e-09,8.917e-09,5.326e-08,2.807e-07,1.971570e-02,6.819385e+01,3.4589e+03,3.084e-05,1,OK,0.0021
+### 14:05:00 ellfull consph b=3 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --ell full
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,ellfull,consph,83334,6010480,3,48,1,48,1,blocks,fixed,full,0.313964,0.155272,0.009395,0.234896,0.004375,0.004036,705686,916979,1.0567,1.3731,69.913,72.792,27,25,62468,1515,8,5.29,1499.232,1.4809,1.108e-15,306.6,rcm,0.219702,14674,1908
+RESULT,ellfull,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,fixed,full,0,9860,1,2.984477,3.026853e-04,0.629485,0.496029,2.214824,1.795751,2.293670,0.660117,0.036490,0.027467,9.574e-09,9860,19721,rcm
+RESULT,ellfull,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,fixed,full,1,9860,1,2.918970,2.960416e-04,0.618312,0.474326,2.200970,1.789363,2.241023,0.623471,0.035734,0.027000,9.574e-09,9860,19721,rcm
+RESULT,ellfull,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,fixed,full,2,9860,1,2.915345,2.956739e-04,0.618934,0.474637,2.203714,1.791471,2.236479,0.617392,0.035758,0.027024,9.574e-09,9860,19721,rcm
+VERIFY,ellfull,consph,83334,3,48,1,none,classic,9860,1.0e-08,9.574e-09,9.574e-09,1.937e-05,1.425e-04,1.980812e-02,7.259266e+04,3.6648e+06,3.509e-02,1,OK,0.0057
+### 14:05:14 norcm consph b=3 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --reorder none
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,norcm,consph,83334,6010480,3,48,1,48,1,blocks,fixed,trim,0.315185,0.155207,0.009517,0.233544,0.004233,0.004160,705686,1003909,1.0567,1.5032,76.519,72.792,27,23,49225,1370,11,6.38,1181.400,1.0015,1.973e-15,306.8,none,0.011022,14674,14674
+RESULT,norcm,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,0,9844,1,1.097949,1.115348e-04,0.554692,0.461085,0.399830,0.215843,0.502178,0.388647,0.036616,0.027909,9.999e-09,9844,19689,none
+RESULT,norcm,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,1,9844,1,1.048060,1.064669e-04,0.521804,0.433937,0.394292,0.208484,0.486193,0.373999,0.036768,0.027549,9.999e-09,9844,19689,none
+RESULT,norcm,consph,83334,6010480,3,48,1,48,1,blocks,halo,1,none,classic,fixed,trim,2,9844,1,1.062540,1.079378e-04,0.529193,0.436177,0.393501,0.208233,0.502102,0.386445,0.037112,0.027591,9.999e-09,9844,19689,none
+VERIFY,norcm,consph,83334,3,48,1,none,classic,9844,1.0e-08,9.999e-09,9.999e-09,1.968e-05,1.449e-04,1.981383e-02,7.259266e+04,3.6637e+06,3.663e-02,1,OK,0.0058
+### 14:05:21 allgath consph b=3 nodes=1 ppn=48 np=48 threads=1 bind=core:1 --comm allgather
+HSETUP,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,kernel,ell,t_read,t_csr,t_part,t_scatter,t_bell,t_halo,nblocks,slots,fill_block,fill_ell,bell_mb,csr_mb,wd_max,wo_max,ghost_sum,ghost_max,neigh_max,neigh_avg,halo_kb,work_imb,spmv_err,rss_mb,reorder,t_reorder,bw0,bw1
+HRESULT,tag,matrix,n,nnz,b,np,nodes,ppn,threads,part,comm,overlap,prec,cg,kernel,ell,rep,iters,converged,t_solve,t_iter,spmv_max,spmv_avg,halo_max,halo_avg,red_max,red_avg,vec_max,vec_avg,res_rec,nspmv,nred,reorder
+HVERIFY,tag,matrix,n,b,np,threads,prec,cg,iters,tol,res_rec,res_true,err_rel,err_inf,lmin,lmax,kappa,bound,within_bound,status,t_verify
+INFO,matrix=consph,field=real,symmetry=symmetric,entries=3046907,lower=2963573,upper=0,diag=83334,n=83334,nnz=6010480
+SETUP,allgath,consph,83334,6010480,3,48,1,48,1,blocks,fixed,trim,0.313540,0.156662,0.009391,0.233603,0.004304,0.003934,705686,916979,1.0567,1.3731,69.913,72.792,27,25,62468,1515,8,5.29,1499.232,1.0015,1.108e-15,307.2,rcm,0.222117,14674,1908
+RESULT,allgath,consph,83334,6010480,3,48,1,48,1,blocks,allgather,1,none,classic,fixed,trim,0,9860,1,25.895297,2.626298e-03,1.501990,1.279064,24.097404,23.950549,0.888594,0.622437,0.052434,0.038637,9.574e-09,9860,19721,rcm
+RESULT,allgath,consph,83334,6010480,3,48,1,48,1,blocks,allgather,1,none,classic,fixed,trim,1,9860,1,25.886845,2.625441e-03,1.483711,1.275502,24.102273,23.973662,0.870392,0.594650,0.053374,0.038636,9.574e-09,9860,19721,rcm
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   PID 4125446 RUNNING AT adano78
+=   EXIT CODE: 15
+=   CLEANING UP REMAINING PROCESSES
+=   YOU CAN IGNORE THE BELOW CLEANUP MESSAGES
+===================================================================================
+YOUR APPLICATION TERMINATED WITH THE EXIT STRING: Terminated (signal 15)
+This typically refers to a problem with your application.
+Please see the FAQ page for debugging suggestions

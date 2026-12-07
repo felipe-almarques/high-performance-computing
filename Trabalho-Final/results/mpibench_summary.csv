@@ -1,0 +1,267 @@
+queue,np,cfg,kind,bytes,us
+paralela,2,padrão,allreduce,16,3.99
+paralela,2,padrão,halo,1024,4.66
+paralela,2,padrão,halo,4096,6.64
+paralela,2,padrão,halo,16384,13.07
+paralela,2,padrão,halo,65536,24.41
+paralela,2,padrão,halo,262144,65.92
+paralela,2,padrão,halo,1048576,233.36
+paralela,2,"self,sm,rc_x (1 via)",allreduce,16,3.97
+paralela,2,"self,sm,rc_x (1 via)",halo,1024,4.6
+paralela,2,"self,sm,rc_x (1 via)",halo,4096,6.68
+paralela,2,"self,sm,rc_x (1 via)",halo,16384,12.82
+paralela,2,"self,sm,rc_x (1 via)",halo,65536,21.76
+paralela,2,"self,sm,rc_x (1 via)",halo,262144,60.07
+paralela,2,"self,sm,rc_x (1 via)",halo,1048576,215.3
+paralela,2,"self,sm,rc_x (rndv 1m)",allreduce,16,3.91
+paralela,2,"self,sm,rc_x (rndv 1m)",halo,1024,4.73
+paralela,2,"self,sm,rc_x (rndv 1m)",halo,4096,6.55
+paralela,2,"self,sm,rc_x (rndv 1m)",halo,16384,12.97
+paralela,2,"self,sm,rc_x (rndv 1m)",halo,65536,31.57
+paralela,2,"self,sm,rc_x (rndv 1m)",halo,262144,128.36
+paralela,2,"self,sm,rc_x (rndv 1m)",halo,1048576,214.13
+paralela,2,"self,sm,rc_x (rndv inf)",allreduce,16,4.07
+paralela,2,"self,sm,rc_x (rndv inf)",halo,1024,4.65
+paralela,2,"self,sm,rc_x (rndv inf)",halo,4096,6.72
+paralela,2,"self,sm,rc_x (rndv inf)",halo,16384,12.56
+paralela,2,"self,sm,rc_x (rndv inf)",halo,65536,32.39
+paralela,2,"self,sm,rc_x (rndv inf)",halo,262144,128.57
+paralela,2,"self,sm,rc_x (rndv inf)",halo,1048576,480.23
+paralela,2,"self,sm,ud_x",allreduce,16,4.39
+paralela,2,"self,sm,ud_x",halo,1024,6.8
+paralela,2,"self,sm,ud_x",halo,4096,8.57
+paralela,2,"self,sm,ud_x",halo,16384,13.17
+paralela,2,"self,sm,ud_x",halo,65536,32.4
+paralela,2,"self,sm,ud_x",halo,262144,107.78
+paralela,2,"self,sm,ud_x",halo,1048576,417.89
+paralela,32,padrão,allreduce,16,5.89
+paralela,32,padrão,halo,1024,5.44
+paralela,32,padrão,halo,4096,7.77
+paralela,32,padrão,halo,16384,43.33
+paralela,32,padrão,halo,65536,83.84
+paralela,32,padrão,halo,262144,351.2
+paralela,32,padrão,halo,1048576,1492.49
+paralela,32,"self,sm,rc_x (1 via)",allreduce,16,5.97
+paralela,32,"self,sm,rc_x (1 via)",halo,1024,5.46
+paralela,32,"self,sm,rc_x (1 via)",halo,4096,7.23
+paralela,32,"self,sm,rc_x (1 via)",halo,16384,10.6
+paralela,32,"self,sm,rc_x (1 via)",halo,65536,25.02
+paralela,32,"self,sm,rc_x (1 via)",halo,262144,252.46
+paralela,32,"self,sm,rc_x (1 via)",halo,1048576,1048.74
+paralela,32,"self,sm,rc_x (rndv 1m)",allreduce,16,5.99
+paralela,32,"self,sm,rc_x (rndv 1m)",halo,1024,5.47
+paralela,32,"self,sm,rc_x (rndv 1m)",halo,4096,7.9
+paralela,32,"self,sm,rc_x (rndv 1m)",halo,16384,12.5
+paralela,32,"self,sm,rc_x (rndv 1m)",halo,65536,43.61
+paralela,32,"self,sm,rc_x (rndv 1m)",halo,262144,216.68
+paralela,32,"self,sm,rc_x (rndv 1m)",halo,1048576,1661.36
+paralela,32,"self,sm,rc_x (rndv inf)",allreduce,16,6.13
+paralela,32,"self,sm,rc_x (rndv inf)",halo,1024,5.51
+paralela,32,"self,sm,rc_x (rndv inf)",halo,4096,7.79
+paralela,32,"self,sm,rc_x (rndv inf)",halo,16384,13.66
+paralela,32,"self,sm,rc_x (rndv inf)",halo,65536,43.79
+paralela,32,"self,sm,rc_x (rndv inf)",halo,262144,219.21
+paralela,32,"self,sm,rc_x (rndv inf)",halo,1048576,3747.94
+paralela,32,"self,sm,ud_x",allreduce,16,7.07
+paralela,32,"self,sm,ud_x",halo,1024,7.22
+paralela,32,"self,sm,ud_x",halo,4096,9.71
+paralela,32,"self,sm,ud_x",halo,16384,12.46
+paralela,32,"self,sm,ud_x",halo,65536,37.32
+paralela,32,"self,sm,ud_x",halo,262144,240.49
+paralela,32,"self,sm,ud_x",halo,1048576,986.59
+paralela,128,padrão,allreduce,16,8.53
+paralela,128,padrão,halo,1024,5.79
+paralela,128,padrão,halo,4096,7.02
+paralela,128,padrão,halo,16384,229.24
+paralela,128,padrão,halo,65536,466.52
+paralela,128,padrão,halo,262144,1775.48
+paralela,128,padrão,halo,1048576,6986.37
+paralela,128,"self,sm,rc_x (1 via)",allreduce,16,8.38
+paralela,128,"self,sm,rc_x (1 via)",halo,1024,7.55
+paralela,128,"self,sm,rc_x (1 via)",halo,4096,8.83
+paralela,128,"self,sm,rc_x (1 via)",halo,16384,11.01
+paralela,128,"self,sm,rc_x (1 via)",halo,65536,27.33
+paralela,128,"self,sm,rc_x (1 via)",halo,262144,280.44
+paralela,128,"self,sm,rc_x (1 via)",halo,1048576,930.72
+paralela,128,"self,sm,rc_x (rndv 1m)",allreduce,16,8.78
+paralela,128,"self,sm,rc_x (rndv 1m)",halo,1024,6.22
+paralela,128,"self,sm,rc_x (rndv 1m)",halo,4096,9.28
+paralela,128,"self,sm,rc_x (rndv 1m)",halo,16384,18.23
+paralela,128,"self,sm,rc_x (rndv 1m)",halo,65536,60.38
+paralela,128,"self,sm,rc_x (rndv 1m)",halo,262144,296.98
+paralela,128,"self,sm,rc_x (rndv 1m)",halo,1048576,7713.94
+paralela,128,"self,sm,rc_x (rndv inf)",allreduce,16,8.72
+paralela,128,"self,sm,rc_x (rndv inf)",halo,1024,6.02
+paralela,128,"self,sm,rc_x (rndv inf)",halo,4096,9.67
+paralela,128,"self,sm,rc_x (rndv inf)",halo,16384,18.91
+paralela,128,"self,sm,rc_x (rndv inf)",halo,65536,59.65
+paralela,128,"self,sm,rc_x (rndv inf)",halo,262144,314.68
+paralela,128,"self,sm,rc_x (rndv inf)",halo,1048576,3917.85
+paralela,128,"self,sm,ud_x",allreduce,16,8.18
+paralela,128,"self,sm,ud_x",halo,1024,6.07
+paralela,128,"self,sm,ud_x",halo,4096,6.51
+paralela,128,"self,sm,ud_x",halo,16384,9.75
+paralela,128,"self,sm,ud_x",halo,65536,23.47
+paralela,128,"self,sm,ud_x",halo,262144,222.45
+paralela,128,"self,sm,ud_x",halo,1048576,959.07
+paralela,256,padrão,allreduce,16,29.0
+paralela,256,padrão,halo,1024,44.97
+paralela,256,padrão,halo,4096,15.57
+paralela,256,padrão,halo,16384,253.62
+paralela,256,padrão,halo,65536,484.11
+paralela,256,padrão,halo,262144,1792.02
+paralela,256,padrão,halo,1048576,7018.11
+paralela,256,"self,sm,rc_x (1 via)",allreduce,16,22.93
+paralela,256,"self,sm,rc_x (1 via)",halo,1024,8.42
+paralela,256,"self,sm,rc_x (1 via)",halo,4096,9.55
+paralela,256,"self,sm,rc_x (1 via)",halo,16384,11.78
+paralela,256,"self,sm,rc_x (1 via)",halo,65536,27.26
+paralela,256,"self,sm,rc_x (1 via)",halo,262144,246.2
+paralela,256,"self,sm,rc_x (1 via)",halo,1048576,1033.33
+paralela,256,"self,sm,rc_x (rndv 1m)",allreduce,16,24.16
+paralela,256,"self,sm,rc_x (rndv 1m)",halo,1024,7.14
+paralela,256,"self,sm,rc_x (rndv 1m)",halo,4096,9.89
+paralela,256,"self,sm,rc_x (rndv 1m)",halo,16384,19.62
+paralela,256,"self,sm,rc_x (rndv 1m)",halo,65536,58.93
+paralela,256,"self,sm,rc_x (rndv 1m)",halo,262144,293.3
+paralela,256,"self,sm,rc_x (rndv 1m)",halo,1048576,7550.09
+paralela,256,"self,sm,rc_x (rndv inf)",allreduce,16,24.73
+paralela,256,"self,sm,rc_x (rndv inf)",halo,1024,6.72
+paralela,256,"self,sm,rc_x (rndv inf)",halo,4096,9.81
+paralela,256,"self,sm,rc_x (rndv inf)",halo,16384,19.28
+paralela,256,"self,sm,rc_x (rndv inf)",halo,65536,59.11
+paralela,256,"self,sm,rc_x (rndv inf)",halo,262144,308.21
+paralela,256,"self,sm,rc_x (rndv inf)",halo,1048576,3923.26
+paralela,256,"self,sm,ud_x",allreduce,16,40.74
+paralela,256,"self,sm,ud_x",halo,1024,31.47
+paralela,256,"self,sm,ud_x",halo,4096,22.02
+paralela,256,"self,sm,ud_x",halo,16384,13.36
+paralela,256,"self,sm,ud_x",halo,65536,77.96
+paralela,256,"self,sm,ud_x",halo,262144,268.42
+paralela,256,"self,sm,ud_x",halo,1048576,1052.54
+parexp,2,padrão,allreduce,16,2.2
+parexp,2,padrão,halo,1024,3.26
+parexp,2,padrão,halo,4096,3.86
+parexp,2,padrão,halo,16384,32.85
+parexp,2,padrão,halo,65536,22.51
+parexp,2,padrão,halo,262144,72.45
+parexp,2,padrão,halo,1048576,193.49
+parexp,2,"self,posix,sysv",allreduce,16,2.16
+parexp,2,"self,posix,sysv",halo,1024,3.09
+parexp,2,"self,posix,sysv",halo,4096,3.78
+parexp,2,"self,posix,sysv",halo,16384,3.64
+parexp,2,"self,posix,sysv",halo,65536,11.51
+parexp,2,"self,posix,sysv",halo,262144,35.47
+parexp,2,"self,posix,sysv",halo,1048576,142.6
+parexp,2,"self,sm",allreduce,16,2.12
+parexp,2,"self,sm",halo,1024,3.08
+parexp,2,"self,sm",halo,4096,3.75
+parexp,2,"self,sm",halo,16384,7.46
+parexp,2,"self,sm",halo,65536,14.16
+parexp,2,"self,sm",halo,262144,51.77
+parexp,2,"self,sm",halo,1048576,151.66
+parexp,2,"self,sm,dc_x",allreduce,16,8.27
+parexp,2,"self,sm,dc_x",halo,1024,11.41
+parexp,2,"self,sm,dc_x",halo,4096,12.9
+parexp,2,"self,sm,dc_x",halo,16384,29.42
+parexp,2,"self,sm,dc_x",halo,65536,109.34
+parexp,2,"self,sm,dc_x",halo,262144,322.89
+parexp,2,"self,sm,dc_x",halo,1048576,381.06
+parexp,2,"self,sm,rc_x",allreduce,16,2.1
+parexp,2,"self,sm,rc_x",halo,1024,3.21
+parexp,2,"self,sm,rc_x",halo,4096,3.85
+parexp,2,"self,sm,rc_x",halo,16384,32.47
+parexp,2,"self,sm,rc_x",halo,65536,22.57
+parexp,2,"self,sm,rc_x",halo,262144,72.63
+parexp,2,"self,sm,rc_x",halo,1048576,184.8
+parexp,2,"self,sm,rc_x (1 via)",allreduce,16,4.2
+parexp,2,"self,sm,rc_x (1 via)",halo,1024,5.905
+parexp,2,"self,sm,rc_x (1 via)",halo,4096,11.094999999999999
+parexp,2,"self,sm,rc_x (1 via)",halo,16384,28.395
+parexp,2,"self,sm,rc_x (1 via)",halo,65536,81.495
+parexp,2,"self,sm,rc_x (1 via)",halo,262144,314.33500000000004
+parexp,2,"self,sm,rc_x (1 via)",halo,1048576,417.15
+parexp,2,"self,sm,ud_x",allreduce,16,4.59
+parexp,2,"self,sm,ud_x",halo,1024,7.63
+parexp,2,"self,sm,ud_x",halo,4096,12.8
+parexp,2,"self,sm,ud_x",halo,16384,28.88
+parexp,2,"self,sm,ud_x",halo,65536,93.55
+parexp,2,"self,sm,ud_x",halo,262144,387.14
+parexp,2,"self,sm,ud_x",halo,1048576,1481.56
+parexp,48,padrão,allreduce,16,9.36
+parexp,48,padrão,halo,1024,8.83
+parexp,48,padrão,halo,4096,12.78
+parexp,48,padrão,halo,16384,134.32
+parexp,48,padrão,halo,65536,264.64
+parexp,48,padrão,halo,262144,981.53
+parexp,48,padrão,halo,1048576,3889.27
+parexp,48,"self,posix,sysv",allreduce,16,9.44
+parexp,48,"self,posix,sysv",halo,1024,7.94
+parexp,48,"self,posix,sysv",halo,4096,14.07
+parexp,48,"self,posix,sysv",halo,16384,19.63
+parexp,48,"self,posix,sysv",halo,65536,48.48
+parexp,48,"self,posix,sysv",halo,262144,168.92
+parexp,48,"self,posix,sysv",halo,1048576,753.14
+parexp,48,"self,sm",allreduce,16,9.48
+parexp,48,"self,sm",halo,1024,7.68
+parexp,48,"self,sm",halo,4096,12.98
+parexp,48,"self,sm",halo,16384,11.42
+parexp,48,"self,sm",halo,65536,28.5
+parexp,48,"self,sm",halo,262144,130.01
+parexp,48,"self,sm",halo,1048576,359.89
+parexp,48,"self,sm,dc_x",allreduce,16,9.38
+parexp,48,"self,sm,dc_x",halo,1024,7.45
+parexp,48,"self,sm,dc_x",halo,4096,12.85
+parexp,48,"self,sm,dc_x",halo,16384,134.33
+parexp,48,"self,sm,dc_x",halo,65536,256.22
+parexp,48,"self,sm,dc_x",halo,262144,959.6
+parexp,48,"self,sm,dc_x",halo,1048576,3804.19
+parexp,48,"self,sm,rc_x",allreduce,16,9.34
+parexp,48,"self,sm,rc_x",halo,1024,7.86
+parexp,48,"self,sm,rc_x",halo,4096,12.9
+parexp,48,"self,sm,rc_x",halo,16384,133.56
+parexp,48,"self,sm,rc_x",halo,65536,263.62
+parexp,48,"self,sm,rc_x",halo,262144,975.09
+parexp,48,"self,sm,rc_x",halo,1048576,3836.51
+parexp,48,"self,sm,rc_x (1 via)",allreduce,16,9.39
+parexp,48,"self,sm,rc_x (1 via)",halo,1024,8.425
+parexp,48,"self,sm,rc_x (1 via)",halo,4096,13.195
+parexp,48,"self,sm,rc_x (1 via)",halo,16384,138.845
+parexp,48,"self,sm,rc_x (1 via)",halo,65536,490.23
+parexp,48,"self,sm,rc_x (1 via)",halo,262144,1906.53
+parexp,48,"self,sm,rc_x (1 via)",halo,1048576,7596.67
+parexp,48,"self,sm,ud_x",allreduce,16,9.47
+parexp,48,"self,sm,ud_x",halo,1024,7.52
+parexp,48,"self,sm,ud_x",halo,4096,13.16
+parexp,48,"self,sm,ud_x",halo,16384,11.78
+parexp,48,"self,sm,ud_x",halo,65536,26.5
+parexp,48,"self,sm,ud_x",halo,262144,127.48
+parexp,48,"self,sm,ud_x",halo,1048576,353.35
+parexp,96,padrão,allreduce,16,21.58
+parexp,96,padrão,halo,1024,24.8
+parexp,96,padrão,halo,4096,19.32
+parexp,96,padrão,halo,16384,151.45
+parexp,96,padrão,halo,65536,283.56
+parexp,96,padrão,halo,262144,974.83
+parexp,96,padrão,halo,1048576,3834.13
+parexp,96,"self,sm,dc_x",allreduce,16,21.28
+parexp,96,"self,sm,dc_x",halo,1024,23.18
+parexp,96,"self,sm,dc_x",halo,4096,24.97
+parexp,96,"self,sm,dc_x",halo,16384,148.47
+parexp,96,"self,sm,dc_x",halo,65536,269.01
+parexp,96,"self,sm,dc_x",halo,262144,974.07
+parexp,96,"self,sm,dc_x",halo,1048576,3823.6
+parexp,96,"self,sm,rc_x (1 via)",allreduce,16,12.735
+parexp,96,"self,sm,rc_x (1 via)",halo,1024,8.55
+parexp,96,"self,sm,rc_x (1 via)",halo,4096,12.04
+parexp,96,"self,sm,rc_x (1 via)",halo,16384,143.425
+parexp,96,"self,sm,rc_x (1 via)",halo,65536,487.57500000000005
+parexp,96,"self,sm,rc_x (1 via)",halo,262144,1906.2800000000002
+parexp,96,"self,sm,rc_x (1 via)",halo,1048576,7605.6849999999995
+parexp,96,"self,sm,ud_x",allreduce,16,16.28
+parexp,96,"self,sm,ud_x",halo,1024,10.6
+parexp,96,"self,sm,ud_x",halo,4096,14.12
+parexp,96,"self,sm,ud_x",halo,16384,18.05
+parexp,96,"self,sm,ud_x",halo,65536,57.01
+parexp,96,"self,sm,ud_x",halo,262144,250.15
+parexp,96,"self,sm,ud_x",halo,1048576,901.8

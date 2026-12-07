@@ -1,0 +1,19 @@
+# Matrizes da SuiteSparse Matrix Collection (https://sparse.tamu.edu), filtros
+# "Symmetric" e "Positive Definite: Yes", baixadas em Matrix Market por
+# scripts/get_matrices.sh. Formato: Grupo/Nome.
+#
+# Candidatas avaliadas na calibração (plans/calib.txt); as usadas nos
+# experimentos estão listadas no README.md.
+JGD_Trefethen/Trefethen_20000
+Botonakis/thermomech_dM
+Williams/consph
+Oberwolfach/boneS01
+GHS_psdef/bmwcra_1
+Rothberg/cfd2
+UTEP/Dubcova3
+Wissgott/parabolic_fem
+GHS_psdef/apache2
+McRae/ecology2
+Schmid/thermal2
+AMD/G3_circuit
+GHS_psdef/audikw_1

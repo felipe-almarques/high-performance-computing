@@ -1,0 +1,144 @@
+ptrace_scope=0 numa_balancing=1
+dev_shm: tmpfs            63G   49M   63G   1% /dev/shm
+MPICH configure:    --prefix=/home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/mpich-5.0.2-mk5w3i7irnooqgqj5izigqp2qqbhocld --disable-maintainer-mode --disable-silent-rules --enable-shared --with-pm=hydra --enable-romio --without-ibverbs --enable-wrapper-rpath=yes --with-yaksa=embedded --without-ze --with-hwloc=/home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/hwloc-2.16.0-mkkfpoduesnrbz4mqkpd7db4i4iptoam --disable-fortran --disable-mpi-abi --with-slurm=no --without-cuda --without-hip --with-device=ch4:ucx --with-ucx=/home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/ucx-1.23.0-le33nh5actmm5dis3ikkm5m6oeb5lzqh --enable-libxml2 --with-datatype-engine=auto
+=== np=2 UCX_NET_DEVICES=mlx5_0:1
+BENCH,halo,1024,3.21,637.2
+BENCH,halo,4096,3.86,2122.8
+BENCH,halo,16384,32.85,997.4
+BENCH,halo,65536,13.85,9463.9
+BENCH,halo,262144,41.21,12721.0
+BENCH,halo,1048576,138.78,15111.4
+BENCH,allreduce,16,2.14,0
+=== np=48 UCX_NET_DEVICES=mlx5_0:1
+BENCH,halo,1024,9.04,226.6
+BENCH,halo,4096,12.75,642.5
+BENCH,halo,16384,132.14,248.0
+BENCH,halo,65536,268.10,488.9
+BENCH,halo,262144,981.53,534.2
+BENCH,halo,1048576,3883.71,540.0
+BENCH,allreduce,16,9.37,0
+=== np=2 UCX_NET_DEVICES=mlx5_0:1 UCX_TLS=self,sm
+BENCH,halo,1024,3.08,665.3
+BENCH,halo,4096,3.75,2187.1
+BENCH,halo,16384,7.46,4393.5
+BENCH,halo,65536,14.16,9257.4
+BENCH,halo,262144,51.77,10127.4
+BENCH,halo,1048576,151.66,13827.9
+BENCH,allreduce,16,2.12,0
+=== np=48 UCX_NET_DEVICES=mlx5_0:1 UCX_TLS=self,sm
+BENCH,halo,1024,7.68,266.8
+BENCH,halo,4096,12.98,631.2
+BENCH,halo,16384,11.42,2868.6
+BENCH,halo,65536,28.50,4598.4
+BENCH,halo,262144,130.01,4032.7
+BENCH,halo,1048576,359.89,5827.3
+BENCH,allreduce,16,9.48,0
+=== np=2 UCX_NET_DEVICES=mlx5_0:1 UCX_TLS=self,sm,rc_x
+BENCH,halo,1024,3.21,638.3
+BENCH,halo,4096,3.85,2125.5
+BENCH,halo,16384,32.47,1009.1
+BENCH,halo,65536,22.57,5806.9
+BENCH,halo,262144,72.63,7218.9
+BENCH,halo,1048576,184.80,11348.1
+BENCH,allreduce,16,2.10,0
+=== np=48 UCX_NET_DEVICES=mlx5_0:1 UCX_TLS=self,sm,rc_x
+BENCH,halo,1024,7.86,260.6
+BENCH,halo,4096,12.90,634.9
+BENCH,halo,16384,133.56,245.4
+BENCH,halo,65536,263.62,497.2
+BENCH,halo,262144,975.09,537.7
+BENCH,halo,1048576,3836.51,546.6
+BENCH,allreduce,16,9.34,0
+=== np=2 UCX_NET_DEVICES=all
+BENCH,halo,1024,3.26,628.8
+BENCH,halo,4096,3.74,2190.5
+BENCH,halo,16384,33.95,965.2
+BENCH,halo,65536,22.51,5823.7
+BENCH,halo,262144,72.45,7236.8
+BENCH,halo,1048576,193.49,10838.8
+BENCH,allreduce,16,2.20,0
+=== np=48 UCX_NET_DEVICES=all
+BENCH,halo,1024,8.83,232.0
+BENCH,halo,4096,12.79,640.3
+BENCH,halo,16384,134.32,244.0
+BENCH,halo,65536,264.20,496.1
+BENCH,halo,262144,977.89,536.1
+BENCH,halo,1048576,3890.62,539.0
+BENCH,allreduce,16,9.36,0
+=== np=2 UCX_NET_DEVICES=mlx5_0:1 UCX_TLS=self,posix,sysv
+BENCH,halo,1024,3.09,662.0
+BENCH,halo,4096,3.78,2169.3
+BENCH,halo,16384,3.64,8992.8
+BENCH,halo,65536,11.51,11390.4
+BENCH,halo,262144,35.47,14782.1
+BENCH,halo,1048576,142.60,14706.6
+BENCH,allreduce,16,2.16,0
+=== np=48 UCX_NET_DEVICES=mlx5_0:1 UCX_TLS=self,posix,sysv
+BENCH,halo,1024,7.94,258.0
+BENCH,halo,4096,14.07,582.3
+BENCH,halo,16384,19.63,1669.6
+BENCH,halo,65536,48.48,2703.5
+BENCH,halo,262144,168.92,3103.7
+BENCH,halo,1048576,753.14,2784.5
+BENCH,allreduce,16,9.44,0
+=== protocolos UCX (np=2, padrão)
+[1796663028.382148] [adano79:768674:0]   | ucp_context_0 intra-node cfg#1                           |
+[1796663028.382148] [adano79:768674:0]   | remote memory write by ucp_put* from host memory to host |
+[1796663028.382148] [adano79:768674:0]   |   Range   | Description |             Config             |
+[1796663028.382148] [adano79:768674:0]   |     0..2K | short       | rc_mlx5/mlx5_0:1               |
+[1796663028.382148] [adano79:768674:0]   | 2049..inf | zero-copy   | rc_mlx5/mlx5_0:1               |
+[1796663028.382219] [adano79:768674:0]   | ucp_context_0 intra-node cfg#1                                            |
+[1796663028.382219] [adano79:768674:0]   | remote memory write by ucp_put*(fast-completion) from host memory to host |
+[1796663028.382219] [adano79:768674:0]   |    Range    | Description |                    Config                     |
+[1796663028.382219] [adano79:768674:0]   |       0..2K | short       | rc_mlx5/mlx5_0:1                              |
+[1796663028.382219] [adano79:768674:0]   | 2049..19989 | copy-in     | rc_mlx5/mlx5_0:1                              |
+[1796663028.382219] [adano79:768674:0]   |  19990..inf | zero-copy   | rc_mlx5/mlx5_0:1                              |
+[1796663028.382277] [adano79:768674:0]   | ucp_context_0 intra-node cfg#1                                  |
+[1796663028.382277] [adano79:768674:0]   | remote memory write by ucp_put*(multi) from host memory to host |
+[1796663028.382277] [adano79:768674:0]   |  Range   | Description |                 Config                 |
+[1796663028.382277] [adano79:768674:0]   |   0..587 | short       | rc_mlx5/mlx5_0:1                       |
+[1796663028.382277] [adano79:768674:0]   | 588..inf | zero-copy   | rc_mlx5/mlx5_0:1                       |
+[1796663028.382445] [adano79:768674:0]   | ucp_context_0 intra-node cfg#1                                                                          |
+[1796663028.382445] [adano79:768674:0]   | tagged message by ucp_tag_send* from host memory                                                        |
+[1796663028.382445] [adano79:768674:0]   |    Range    |                Description                |                    Config                     |
+[1796663028.382445] [adano79:768674:0]   |       0..92 | eager short                               | sysv/memory                                   |
+[1796663028.382445] [adano79:768674:0]   |    93..8248 | eager copy-in copy-out                    | sysv/memory                                   |
+[1796663028.382445] [adano79:768674:0]   | 8249..10170 | multi-frag eager copy-in copy-out         | sysv/memory                                   |
+[1796663028.382445] [adano79:768674:0]   |  10171..inf | (?) rendezvous zero-copy read from remote | 52% on rc_mlx5/mlx5_0:1 and 48% on cma/memory |
+[1796663028.382522] [adano79:768674:0]   | ucp_context_0 intra-node cfg#1                                                                           |
+[1796663028.382522] [adano79:768674:0]   | tagged message by ucp_tag_send*(fast-completion) from host memory                                        |
+[1796663028.382522] [adano79:768674:0]   |    Range     |                Description                |                    Config                     |
+[1796663028.382522] [adano79:768674:0]   |        0..92 | eager short                               | sysv/memory                                   |
+[1796663028.382522] [adano79:768674:0]   |     93..8248 | eager copy-in copy-out                    | sysv/memory                                   |
+[1796663028.382522] [adano79:768674:0]   | 8249..262143 | multi-frag eager copy-in copy-out         | sysv/memory                                   |
+[1796663028.382522] [adano79:768674:0]   |    256K..inf | (?) rendezvous zero-copy read from remote | 52% on rc_mlx5/mlx5_0:1 and 48% on cma/memory |
+[1796663028.382715] [adano79:768674:0]   | ucp_context_0 intra-node cfg#1                                                                        |
+[1796663028.382715] [adano79:768674:0]   | tagged message by ucp_tag_send*(multi) from host memory                                               |
+[1796663028.382715] [adano79:768674:0]   |   Range   |                Description                |                    Config                     |
+[1796663028.382715] [adano79:768674:0]   |     0..92 | eager short                               | sysv/memory                                   |
+[1796663028.382715] [adano79:768674:0]   |  93..7120 | eager copy-in copy-out                    | sysv/memory                                   |
+[1796663028.382715] [adano79:768674:0]   | 7121..inf | (?) rendezvous zero-copy read from remote | 52% on rc_mlx5/mlx5_0:1 and 48% on cma/memory |
+[1796663028.382808] [adano79:768674:0]   | ucp_context_0 intra-node cfg#1                                                                          |
+[1796663028.382808] [adano79:768674:0]   | active message by ucp_am_send* from host memory                                                         |
+[1796663028.382808] [adano79:768674:0]   |    Range    |                Description                |                    Config                     |
+[1796663028.382808] [adano79:768674:0]   |       0..92 | short                                     | sysv/memory                                   |
+[1796663028.382808] [adano79:768674:0]   |    93..8248 | copy-in                                   | sysv/memory                                   |
+[1796663028.382808] [adano79:768674:0]   | 8249..10138 | multi-frag copy-in                        | sysv/memory                                   |
+[1796663028.382808] [adano79:768674:0]   |  10139..inf | (?) rendezvous zero-copy read from remote | 52% on rc_mlx5/mlx5_0:1 and 48% on cma/memory |
+[1796663028.382888] [adano79:768674:0]   | ucp_context_0 intra-node cfg#1                                                                           |
+[1796663028.382888] [adano79:768674:0]   | active message by ucp_am_send*(fast-completion) from host memory                                         |
+[1796663028.382888] [adano79:768674:0]   |    Range     |                Description                |                    Config                     |
+[1796663028.382888] [adano79:768674:0]   |        0..92 | short                                     | sysv/memory                                   |
+[1796663028.382888] [adano79:768674:0]   |     93..8248 | copy-in                                   | sysv/memory                                   |
+[1796663028.382888] [adano79:768674:0]   | 8249..262143 | multi-frag copy-in                        | sysv/memory                                   |
+[1796663028.382888] [adano79:768674:0]   |    256K..inf | (?) rendezvous zero-copy read from remote | 52% on rc_mlx5/mlx5_0:1 and 48% on cma/memory |
+[1796663028.382979] [adano79:768674:0]   | ucp_context_0 intra-node cfg#1                                                                        |
+[1796663028.382979] [adano79:768674:0]   | active message by ucp_am_send*(multi) from host memory                                                |
+[1796663028.382979] [adano79:768674:0]   |   Range   |                Description                |                    Config                     |
+[1796663028.382979] [adano79:768674:0]   |     0..92 | short                                     | sysv/memory                                   |
+[1796663028.382979] [adano79:768674:0]   |  93..7120 | copy-in                                   | sysv/memory                                   |
+[1796663028.382979] [adano79:768674:0]   | 7121..inf | (?) rendezvous zero-copy read from remote | 52% on rc_mlx5/mlx5_0:1 and 48% on cma/memory |
+[1796663028.383065] [adano79:768674:0]   | ucp_context_0 intra-node cfg#1                                                                          |
+[1796663028.383065] [adano79:768674:0]   | active message by ucp_am_send* with reply flag from host memory                                         |
+[1796663028.383065] [adano79:768674:0]   |    Range    |                Description                |                    Config                     |
+[1796663028.383065] [adano79:768674:0]   |       0..84 | short                                     | sysv/memory                                   |

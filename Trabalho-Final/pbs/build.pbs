@@ -1,0 +1,35 @@
+#!/bin/bash
+# -----------------------------------------------------------------------------
+# Cria a view do ambiente Spack (os pacotes já estão instalados: Atividade 2),
+# compila com CMake, roda os testes de corretude (ctest, até 4 processos MPI)
+# e faz uma calibração rápida, em um nó de computação.
+#   qsub pbs/build.pbs
+# -----------------------------------------------------------------------------
+#PBS -N tf-build
+#PBS -q testes
+#PBS -l select=1:ncpus=4:mpiprocs=4
+#PBS -l walltime=00:30:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+source ./env.sh
+tf_activate
+spack install --fail-fast 2>&1 | tail -3     # nada a compilar: só a view do ambiente
+export OMP_NUM_THREADS=1
+
+mkdir -p results
+LOG="results/build_${PBS_JOBID%%.*}.log"
+{
+  echo "Nó: $(hostname)  $(lscpu | grep 'Model name')"
+  gcc --version | head -1; mpichversion | head -2; cmake --version | head -1
+  rm -rf "$BUILD_DIR"
+  cmake -S "$TF_DIR" -B "$BUILD_DIR" -DCMAKE_BUILD_TYPE=Release
+  cmake --build "$BUILD_DIR" -j 4
+  ctest --test-dir "$BUILD_DIR" --output-on-failure
+  echo "=== calibração ==="
+  mpiexec -n 4 -bind-to core "$CG_BIN" -m gen:poisson3d:40 -b 1 -r 1 | grep -E 'SETUP|RESULT|VERIFY'
+  mpiexec -n 4 -bind-to core "$CG_BIN" -m gen:elast3d:16 -b 3 -r 1 | grep -E 'SETUP|RESULT|VERIFY'
+  mpiexec -n 2 -bind-to core:2 "$CG_BIN" -m gen:elast3d:16 -b 3 -r 1 -t 2 --affinity \
+    | grep -E 'AFF|RESULT|VERIFY'
+} 2>&1 | tee "$LOG"

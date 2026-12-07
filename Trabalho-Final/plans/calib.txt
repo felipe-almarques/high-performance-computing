@@ -1,0 +1,49 @@
+# Calibração (1 nó, 48 processos): convergência (sem e com Jacobi), simetria
+# e preenchimento por tamanho de bloco das matrizes candidatas.
+# tag  matriz  bloco  nós  ppn  threads  reps  [opções]
+aff     gen:elast3d:16    3  1  8  6  1  --affinity --maxit 50 --tol 1e-3
+aff     gen:elast3d:16    3  1  48 1  1  --affinity --maxit 50 --tol 1e-3
+calib   Trefethen_20000   1  1  48 1  1  --check-sym
+calib   Trefethen_20000   1  1  48 1  1  --prec jacobi
+calib   thermomech_dM     1  1  48 1  1  --check-sym
+calib   thermomech_dM     1  1  48 1  1  --prec jacobi
+calib   consph            1  1  48 1  1  --check-sym
+calib   consph            1  1  48 1  1  --prec jacobi
+calib   boneS01           1  1  48 1  1  --check-sym
+calib   boneS01           1  1  48 1  1  --prec jacobi
+calib   bmwcra_1          1  1  48 1  1  --check-sym
+calib   bmwcra_1          1  1  48 1  1  --prec jacobi
+calib   cfd2              1  1  48 1  1  --check-sym
+calib   cfd2              1  1  48 1  1  --prec jacobi
+calib   Dubcova3          1  1  48 1  1  --check-sym
+calib   Dubcova3          1  1  48 1  1  --prec jacobi
+calib   parabolic_fem     1  1  48 1  1  --check-sym
+calib   parabolic_fem     1  1  48 1  1  --prec jacobi
+calib   apache2           1  1  48 1  1  --check-sym
+calib   apache2           1  1  48 1  1  --prec jacobi
+calib   ecology2          1  1  48 1  1  --check-sym
+calib   ecology2          1  1  48 1  1  --prec jacobi
+calib   thermal2          1  1  48 1  1  --check-sym
+calib   thermal2          1  1  48 1  1  --prec jacobi
+calib   G3_circuit        1  1  48 1  1  --check-sym
+calib   G3_circuit        1  1  48 1  1  --prec jacobi
+calib   audikw_1          1  1  48 1  1  --check-sym
+calib   audikw_1          1  1  48 1  1  --prec jacobi
+calib   gen:poisson3d:128 1  1  48 1  1
+calib   gen:elast3d:64    3  1  48 1  1
+fill    consph            2  1  48 1  1  --setup-only
+fill    consph            3  1  48 1  1  --setup-only
+fill    consph            4  1  48 1  1  --setup-only
+fill    consph            6  1  48 1  1  --setup-only
+fill    boneS01           3  1  48 1  1  --setup-only
+fill    boneS01           6  1  48 1  1  --setup-only
+fill    bmwcra_1          3  1  48 1  1  --setup-only
+fill    bmwcra_1          6  1  48 1  1  --setup-only
+fill    audikw_1          3  1  48 1  1  --setup-only
+fill    audikw_1          6  1  48 1  1  --setup-only
+fill    thermal2          2  1  48 1  1  --setup-only
+fill    thermal2          4  1  48 1  1  --setup-only
+fill    G3_circuit        2  1  48 1  1  --setup-only
+fill    G3_circuit        4  1  48 1  1  --setup-only
+fill    Trefethen_20000   2  1  48 1  1  --setup-only
+fill    Trefethen_20000   4  1  48 1  1  --setup-only

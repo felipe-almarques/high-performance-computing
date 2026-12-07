@@ -1,0 +1,40 @@
+#!/bin/bash
+# -----------------------------------------------------------------------------
+# Diagnóstico da comunicação MPI em 2 nós da fila paralela (128 núcleos/nó):
+# seleções do UCX que combinam memória compartilhada dentro do nó com RC
+# (InfiniBand confiável) entre nós.
+#   qsub -q paralela pbs/mpibench3.pbs
+# -----------------------------------------------------------------------------
+#PBS -N tf-bench3
+#PBS -q paralela
+#PBS -l select=2:ncpus=128:mpiprocs=128
+#PBS -l place=scatter:excl
+#PBS -l walltime=00:15:00
+#PBS -j oe
+
+cd "$PBS_O_WORKDIR"
+source ./env.sh
+tf_activate
+unset UCX_TLS
+mkdir -p results
+OUT="results/mpibench3_${PBS_JOBID%%.*}.txt"
+mapfile -t NODES < <(sort -u "$PBS_NODEFILE")
+H="${NODES[0]},${NODES[1]}"
+LAUNCH=(mpiexec -launcher rsh -launcher-exec "$TF_DIR/pbs/pbs_tmrsh_shell.sh")
+{
+  echo "nodes=$H"
+  for cfg in "UCX_NET_DEVICES=mlx5_0:1" \
+             "UCX_NET_DEVICES=mlx5_0:1 UCX_TLS=self,sm,ud_x" \
+             "UCX_NET_DEVICES=mlx5_0:1 UCX_TLS=self,sm,rc_x UCX_RNDV_THRESH=inf" \
+             "UCX_NET_DEVICES=mlx5_0:1 UCX_TLS=self,sm,rc_x UCX_RNDV_THRESH=1m" \
+             "UCX_NET_DEVICES=mlx5_0:1 UCX_TLS=self,sm,rc_x UCX_MAX_RNDV_LANES=1 UCX_CMA_BW=100000MBs"; do
+    for np in 2 32 256; do
+      echo "=== np=$np $cfg"
+      env $cfg "${LAUNCH[@]}" -n $np -ppn $((np / 2)) -hosts "$H" -bind-to core \
+        "$BUILD_DIR/mpibench" 2>&1 | grep -E "BENCH,|rror" | grep -v kind
+    done
+    echo "=== np=128 (1 nó) $cfg"
+    env $cfg "${LAUNCH[@]}" -n 128 -ppn 128 -hosts "${NODES[0]}" -bind-to core \
+      "$BUILD_DIR/mpibench" 2>&1 | grep -E "BENCH,|rror" | grep -v kind
+  done
+} > "$OUT" 2>&1
