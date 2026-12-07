@@ -1,0 +1,17 @@
+### native: port_xmit_data (unidades de 4 bytes) antes
+[0] adano64 213459332024210
+[mpiexec@adano64] ui_cmd_cb (mpiexec/pmiserv_pmci.c:51): Launch proxy failed.
+[mpiexec@adano64] HYDT_dmxu_poll_wait_for_event (lib/tools/demux/demux_poll.c:76): callback returned error status
+[mpiexec@adano64] HYD_pmci_wait_for_completion (mpiexec/pmiserv_pmci.c:180): error waiting for event
+[mpiexec@adano64] main (mpiexec/mpiexec.c:270): process manager error waiting for completion
+[mpiexec@adano64] ui_cmd_cb (mpiexec/pmiserv_pmci.c:51): Launch proxy failed.
+[mpiexec@adano64] HYDT_dmxu_poll_wait_for_event (lib/tools/demux/demux_poll.c:76): callback returned error status
+[mpiexec@adano64] HYD_pmci_wait_for_completion (mpiexec/pmiserv_pmci.c:180): error waiting for event
+[mpiexec@adano64] main (mpiexec/mpiexec.c:270): process manager error waiting for completion
+### native: port_xmit_data depois
+[0] adano64 213459332026136
+[mpiexec@adano64] ui_cmd_cb (mpiexec/pmiserv_pmci.c:51): Launch proxy failed.
+[mpiexec@adano64] HYDT_dmxu_poll_wait_for_event (lib/tools/demux/demux_poll.c:76): callback returned error status
+[mpiexec@adano64] HYD_pmci_wait_for_completion (mpiexec/pmiserv_pmci.c:180): error waiting for event
+[mpiexec@adano64] main (mpiexec/mpiexec.c:270): process manager error waiting for completion
+### dados esperados: 110 iterações x 64 msgs x 4 MiB = 29527900160 bytes

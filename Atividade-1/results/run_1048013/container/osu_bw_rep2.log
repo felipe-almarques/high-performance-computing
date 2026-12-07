@@ -1,0 +1,36 @@
+## job=1048013.ada scenario=container test=osu_bw rep=2 hosts=adano64,adano65
+## date=2026-12-07T08:34:19-03:00 UCX_NET_DEVICES=mlx5_0:1 args=-m 1:4194304 -x 50 -i 500 -W 64
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+[1796643260.523868] [adano64:4015194:0]          parser.c:2578 UCX  WARN  unused environment variable: UCX_VERSION
+[1796643260.523868] [adano64:4015194:0]          parser.c:2578 UCX  WARN  (set UCX_WARN_UNUSED_ENV_VARS=n to suppress this warning)
+[1796643260.739919] [adano65:3203874:0]          parser.c:2578 UCX  WARN  unused environment variable: UCX_VERSION
+[1796643260.739919] [adano65:3203874:0]          parser.c:2578 UCX  WARN  (set UCX_WARN_UNUSED_ENV_VARS=n to suppress this warning)
+
+# OSU MPI Bandwidth Test v7.5.3
+# Datatype: MPI_CHAR.
+# Size      Bandwidth (MB/s)
+1                       1.77
+2                       3.43
+4                       6.87
+8                      13.73
+16                     27.52
+32                     56.68
+64                    107.68
+128                   203.97
+256                   255.96
+512                   504.91
+1024                  984.64
+2048                 1989.73
+4096                 2010.25
+8192                 7369.80
+16384                8243.91
+32768                8611.31
+65536               11456.30
+131072              11104.92
+262144              11153.22
+524288              11195.73
+1048576             11220.30
+2097152             11241.84
+4194304             11226.08
+## exit=0

@@ -1,0 +1,124 @@
+job=1048013.ada queue=parexp hosts=adano64,adano65 reps=5
+--- host
+MPICH Version:      5.0.2
+MPICH Release date: Fri Sep 25 20:45:26 UTC 2026
+MPICH ABI:          18:2:6
+MPICH Device:       ch4:ucx
+MPICH configure:    --prefix=/home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/mpich-5.0.2-mk5w3i7irnooqgqj5izigqp2qqbhocld --disable-maintainer-mode --disable-silent-rules --enable-shared --with-pm=hydra --enable-romio --without-ibverbs --enable-wrapper-rpath=yes --with-yaksa=embedded --without-ze --with-hwloc=/home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/hwloc-2.16.0-mkkfpoduesnrbz4mqkpd7db4i4iptoam --disable-fortran --disable-mpi-abi --with-slurm=no --without-cuda --without-hip --with-device=ch4:ucx --with-ucx=/home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/ucx-1.23.0-le33nh5actmm5dis3ikkm5m6oeb5lzqh --enable-libxml2 --with-datatype-engine=auto
+MPICH CC:           /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/compiler-wrapper-1.1.0-73xttspn7ldvum7wknaevx5jagzi3pbb/libexec/spack/gcc/gcc   
+MPICH CXX:          /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/compiler-wrapper-1.1.0-73xttspn7ldvum7wknaevx5jagzi3pbb/libexec/spack/gcc/g++   
+MPICH F77:             
+MPICH FC:              
+MPICH features:     threadcomm
+
+# Library version: 1.23.0
+# Library path: /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/ucx-1.23.0-le33nh5actmm5dis3ikkm5m6oeb5lzqh/lib/libucs.so.0
+# API headers version: 1.23.0
+# Git branch '<unknown>', revision 79ecdbd
+# Configured with: --disable-logging --disable-debug --disable-assertions --disable-params-check --prefix=/home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/ucx-1.23.0-le33nh5actmm5dis3ikkm5m6oeb5lzqh --without-go --disable-doxygen-doc --disable-assertions --enable-compiler-opt=3 --without-java --enable-shared --enable-static --disable-logging --disable-stats --disable-mt --with-openmp --enable-optimizations --disable-params-check --disable-gtest --with-pic --without-cuda --enable-cma --with-dc --with-dm --without-gdrcopy --with-ib-hw-tm --without-knem --with-rc --with-ud --without-ze --without-xpmem --with-mlx5 --without-fuse3 --without-bfd --with-rdmacm=/home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/rdma-core-48.0-vtzr22w6gripwb4itxnqgplwr7ofmzuy --with-verbs=/home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/rdma-core-48.0-vtzr22w6gripwb4itxnqgplwr7ofmzuy --with-avx --without-rocm
+==> In environment /home/lovelace/proj/proj1164/f236106/hpc-ativ1/spack (3 root specs)
+[+] mk5w3i7 mpich@5.0.2~cuda~fortran+hydra~rocm+romio~slurm~verbs~xpmem device=ch4 netmod=ucx pmi=default
+[+] euxztd2 osu-micro-benchmarks@7.5.3~cuda~rocm
+[+] le33nh5 ucx@1.23.0~assertions+cma~cuda+dc~debug+dm~gdrcopy+ib_hw_tm~knem~logging+mlx5_dv+optimizations~parameter_checking+rc+rdmacm~thread_multiple+ud+verbs~xpmem
+
+-- linux-almalinux8-zen / %c,cxx=gcc@8.5.0 ----------------------
+mk5w3i7 mpich@5.0.2~argobots~cuda~fortran~hcoll+hwloc+hydra~level_zero+libxml2~mpi5-abi+pci~rocm+romio~slurm~vci~verbs+wrapperrpath~xpmem build_system=autotools datatype-engine=auto device=ch4 netmod=ucx pmi=default
+euxztd2 osu-micro-benchmarks@7.5.3~cuda~graphing~papi~rocm build_system=autotools
+le33nh5 ucx@1.23.0~assertions~backtrace_detail+cma~cuda+dc~debug+dm+examples~gdrcopy~gtest+ib_hw_tm~java~knem~logging+mlx5_dv+openmp+optimizations~parameter_checking+pic+rc+rdmacm~rocm~stats~thread_multiple~ucg+ud+verbs~vfs~xpmem~ze build_system=autotools libs:=shared,static opt=3 simd:=auto
+--- contêiner (/home/lovelace/proj/proj1164/f236106/containers/osu-mpich5.0.2-ucx1.23.0.sif)
+e6d3e121fc4c1bcefec1197ee9165eeb2b62005272ca2cbf8ad439fcaf78ab87  /home/lovelace/proj/proj1164/f236106/containers/osu-mpich5.0.2-ucx1.23.0.sif
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+MPICH Version:      5.0.2
+MPICH Release date: Fri Sep 25 20:45:26 UTC 2026
+MPICH ABI:          18:2:6
+MPICH Device:       ch4:ucx
+MPICH configure:    --prefix=/usr/local/mpich --disable-fortran --enable-fast=O2 --enable-romio --with-device=ch4:ucx --with-pm=hydra --with-ucx=/usr/local/ucx
+MPICH CC:           gcc   
+MPICH CXX:          g++   
+MPICH F77:             
+MPICH FC:              
+MPICH features:     threadcomm
+
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+# Library version: 1.23.0
+# Library path: /usr/local/ucx/lib/libucs.so.0
+# API headers version: 1.23.0
+# Git branch '<unknown>', revision 0000000
+# Configured with: --prefix=/usr/local/ucx --disable-assertions --disable-debug --disable-doxygen-doc --disable-logging --disable-params-check --enable-cma --enable-optimizations --with-dc --with-dm --with-ib-hw-tm --with-mlx5-dv --with-rc --with-rdmacm=/usr/local/rdma-core --with-ud --with-verbs=/usr/local/rdma-core --without-cuda --without-gdrcopy --without-knem --without-xpmem
+--- bibliotecas: nativo
+	linux-vdso.so.1 (0x00007fffe7faa000)
+	librt.so.1 => /lib64/librt.so.1 (0x00001481c62f1000)
+	libpthread.so.0 => /lib64/libpthread.so.0 (0x00001481c60d1000)
+	libmpicxx.so.12 => /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/mpich-5.0.2-mk5w3i7irnooqgqj5izigqp2qqbhocld/lib/libmpicxx.so.12 (0x00001481c5eb0000)
+	libmpi.so.12 => /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/mpich-5.0.2-mk5w3i7irnooqgqj5izigqp2qqbhocld/lib/libmpi.so.12 (0x00001481c522a000)
+	libstdc++.so.6 => /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/gcc-runtime-8.5.0-35vk2jaz6plexybr52j5g4rk4jdnuhij/lib/libstdc++.so.6 (0x00001481c4e95000)
+	libm.so.6 => /lib64/libm.so.6 (0x00001481c4b13000)
+	libgcc_s.so.1 => /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/gcc-runtime-8.5.0-35vk2jaz6plexybr52j5g4rk4jdnuhij/lib/libgcc_s.so.1 (0x00001481c48fb000)
+	libc.so.6 => /lib64/libc.so.6 (0x00001481c4525000)
+	/lib64/ld-linux-x86-64.so.2 (0x00001481c64f9000)
+	libhwloc.so.15 => /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/hwloc-2.16.0-mkkfpoduesnrbz4mqkpd7db4i4iptoam/lib/libhwloc.so.15 (0x00001481c42c2000)
+	libucp.so.0 => /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/ucx-1.23.0-le33nh5actmm5dis3ikkm5m6oeb5lzqh/lib/libucp.so.0 (0x00001481c3f92000)
+	libucs.so.0 => /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/ucx-1.23.0-le33nh5actmm5dis3ikkm5m6oeb5lzqh/lib/libucs.so.0 (0x00001481c3d01000)
+	libpciaccess.so.0 => /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/libpciaccess-0.17-6vketl7hs5zmdvr24f5brvux5jkk6zrp/lib/libpciaccess.so.0 (0x00001481c3af8000)
+	libxml2.so.16 => /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/libxml2-2.15.4-ynkapa3txgsol6xv5nbri46qvhdmixfg/lib/libxml2.so.16 (0x00001481c37c1000)
+	libuct.so.0 => /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/ucx-1.23.0-le33nh5actmm5dis3ikkm5m6oeb5lzqh/lib/libuct.so.0 (0x00001481c3580000)
+	libucm.so.0 => /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/ucx-1.23.0-le33nh5actmm5dis3ikkm5m6oeb5lzqh/lib/libucm.so.0 (0x00001481c3363000)
+	libdl.so.2 => /lib64/libdl.so.2 (0x00001481c315f000)
+	libiconv.so.2 => /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/libiconv-1.19.1-3bwcnhmjkrfwqi3c2pgpchimv3qgnpjh/lib/libiconv.so.2 (0x00001481c2e4f000)
+--- bibliotecas: contêiner
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+	linux-vdso.so.1 (0x00007fff961cc000)
+	libmpi.so.12 => /usr/local/mpich/lib/libmpi.so.12 (0x000014d051c8d000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x000014d051ba2000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x000014d05198f000)
+	libucp.so.0 => /usr/local/ucx/lib/libucp.so.0 (0x000014d051883000)
+	libucs.so.0 => /usr/local/ucx/lib/libucs.so.0 (0x000014d0517fd000)
+	libudev.so.1 => /lib/x86_64-linux-gnu/libudev.so.1 (0x000014d0517c8000)
+	/lib64/ld-linux-x86-64.so.2 (0x000014d0527b9000)
+	libuct.so.0 => /usr/local/ucx/lib/libuct.so.0 (0x000014d051787000)
+	libucm.so.0 => /usr/local/ucx/lib/libucm.so.0 (0x000014d05176a000)
+	libcap.so.2 => /lib/x86_64-linux-gnu/libcap.so.2 (0x000014d05175d000)
+--- nós
+[0] adano64
+[0] 4.18.0-553.150.1.el8_10.x86_64
+[0] Model name:          AMD EPYC 7443 24-Core Processor
+[0] 100 Gb/sec (2X HDR)
+[1] adano65
+[1] 4.18.0-553.150.1.el8_10.x86_64
+[1] Model name:          AMD EPYC 7443 24-Core Processor
+[1] 100 Gb/sec (2X HDR)
+--- dispositivos UCX visíveis dentro do contêiner
+[0] INFO:    gocryptfs not found, will not be able to use gocryptfs
+[1] INFO:    gocryptfs not found, will not be able to use gocryptfs
+[0] #        [0]  Device: memory
+[0] #         Device: eno12399np0
+[0] #         Device: ib0
+[0] #         Device: lo
+[0] #         Device: memory
+[0] #         Device: mlx5_0:1
+[0] #      Transport: cma
+[0] #      Transport: dc_mlx5
+[0] #      Transport: posix
+[0] #      Transport: rc_mlx5
+[0] #      Transport: rc_verbs
+[0] #      Transport: self
+[0] #      Transport: sysv
+[0] #      Transport: tcp
+[0] #      Transport: ud_mlx5
+[0] #      Transport: ud_verbs
+[1] #        [1]  Device: memory
+[1] #         Device: eno12399np0
+[1] #         Device: ib0
+[1] #         Device: lo
+[1] #         Device: memory
+[1] #         Device: mlx5_0:1
+[1] #      Transport: cma
+[1] #      Transport: dc_mlx5
+[1] #      Transport: posix
+[1] #      Transport: rc_mlx5
+[1] #      Transport: rc_verbs
+[1] #      Transport: self
+[1] #      Transport: sysv
+[1] #      Transport: tcp
+[1] #      Transport: ud_mlx5
+[1] #      Transport: ud_verbs

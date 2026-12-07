@@ -1,0 +1,6 @@
+[native] transportes UCX escolhidos: rc_mlx5/mlx5_0:1
+[native] adano64: 29,702,069,892 bytes transmitidos (100.6% dos 29,527,900,160 esperados do emissor)
+[native] adano65: 2,895,696 bytes transmitidos (0.0% dos 29,527,900,160 esperados do emissor)
+[container] transportes UCX escolhidos: rc_mlx5/mlx5_0:1
+[container] adano64: 29,702,022,020 bytes transmitidos (100.6% dos 29,527,900,160 esperados do emissor)
+[container] adano65: 2,806,216 bytes transmitidos (0.0% dos 29,527,900,160 esperados do emissor)

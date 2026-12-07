@@ -1,0 +1,34 @@
+## job=1048013.ada scenario=native test=osu_latency rep=3 hosts=adano64,adano65
+## date=2026-12-07T08:35:15-03:00 UCX_NET_DEVICES=mlx5_0:1 args=-m 1:4194304 -x 1000 -i 10000
+[1796643315.881416] [adano64:4015283:0]          parser.c:2582 UCX  WARN  unused environment variable: UCX_VERSION
+[1796643315.881416] [adano64:4015283:0]          parser.c:2582 UCX  WARN  (set UCX_WARN_UNUSED_ENV_VARS=n to suppress this warning)
+[1796643316.115067] [adano65:3203951:0]          parser.c:2582 UCX  WARN  unused environment variable: UCX_VERSION
+[1796643316.115067] [adano65:3203951:0]          parser.c:2582 UCX  WARN  (set UCX_WARN_UNUSED_ENV_VARS=n to suppress this warning)
+
+# OSU MPI Latency Test v7.5.3
+# Datatype: MPI_CHAR.
+# Size       Avg Latency(us)
+1                       2.00
+2                       2.02
+4                       2.10
+8                       2.15
+16                      2.16
+32                      2.36
+64                      2.45
+128                     2.51
+256                     3.25
+512                     3.19
+1024                    3.84
+2048                    5.00
+4096                    6.83
+8192                    9.67
+16384                  13.83
+32768                  21.79
+65536                  40.50
+131072                 64.33
+262144                111.37
+524288                 59.44
+1048576               110.63
+2097152               209.69
+4194304               406.81
+## exit=0

@@ -1,0 +1,909 @@
+Nó: adagp02  Início: 2026-12-06T17:34:29-03:00
+[e] idabrsw glibc@2.28 /usr (0s)
+[e] ccducu6 gcc@8.5.0 /usr (0s)
+[ ] i5wrbkm ca-certificates-mozilla@2026-10-20 staging (0s)
+[ ] 35vk2ja gcc-runtime@8.5.0 staging (0s)
+[ ] 73xttsp compiler-wrapper@1.1.0 staging (0s)
+[ ] 35vk2ja gcc-runtime@8.5.0 install (1s)
+[+] 35vk2ja gcc-runtime@8.5.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/gcc-runtime-8.5.0-35vk2jaz6plexybr52j5g4rk4jdnuhij (1s)
+[ ] 73xttsp compiler-wrapper@1.1.0 install (1s)
+[+] 73xttsp compiler-wrapper@1.1.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/compiler-wrapper-1.1.0-73xttspn7ldvum7wknaevx5jagzi3pbb (2s)
+[ ] lzzi35a gmake@4.4.1 staging (0s)
+[ ] i5wrbkm ca-certificates-mozilla@2026-10-20 install (2s)
+[+] i5wrbkm ca-certificates-mozilla@2026-10-20 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/ca-certificates-mozilla-2026-10-20-i5wrbkmmxvrqoogwagrur5sceamlfgxd (2s)
+[ ] lzzi35a gmake@4.4.1 install (1s)
+[+] lzzi35a gmake@4.4.1 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/gmake-4.4.1-lzzi35arfvpkoiafjvjteaoinswd35uc (15s)
+[ ] 4rcojo3 util-macros@1.20.2 staging (0s)
+[ ] 3fyetlz libmd@1.3.0 staging (0s)
+[ ] siwgl4k zlib-ng@2.3.3 staging (0s)
+[ ] q6qfzjo pkgconf@3.0.10 staging (0s)
+[ ] vzzjgsk libsigsegv@2.16 staging (0s)
+[ ] 3bwcnhm libiconv@1.19.1 staging (0s)
+[ ] mi3ddjp zstd@1.6.0 staging (0s)
+[ ] 33cjysd libffi@3.8.2 staging (0s)
+[ ] e3fhmbx mpdecimal@2.5.1 staging (0s)
+[ ] efxoi2z xz@5.8.4 staging (0s)
+[ ] ojucdjw berkeley-db@18.1.40 staging (0s)
+[ ] 4rcojo3 util-macros@1.20.2 autoreconf (1s)
+[ ] 4rcojo3 util-macros@1.20.2 configure (1s)
+[ ] vzzjgsk libsigsegv@2.16 autoreconf (2s)
+[ ] vzzjgsk libsigsegv@2.16 configure (2s)
+[ ] q6qfzjo pkgconf@3.0.10 autoreconf (2s)
+[ ] q6qfzjo pkgconf@3.0.10 configure (2s)
+[ ] 3fyetlz libmd@1.3.0 autoreconf (2s)
+[ ] 3fyetlz libmd@1.3.0 configure (2s)
+[ ] 33cjysd libffi@3.8.2 autoreconf (2s)
+[ ] 33cjysd libffi@3.8.2 configure (2s)
+[ ] siwgl4k zlib-ng@2.3.3 autoreconf (2s)
+[ ] siwgl4k zlib-ng@2.3.3 configure (2s)
+[ ] 3bwcnhm libiconv@1.19.1 autoreconf (2s)
+[ ] 3bwcnhm libiconv@1.19.1 configure (2s)
+[ ] efxoi2z xz@5.8.4 autoreconf (2s)
+[ ] efxoi2z xz@5.8.4 configure (2s)
+[ ] mi3ddjp zstd@1.6.0 edit (2s)
+[ ] mi3ddjp zstd@1.6.0 build (2s)
+[ ] mi3ddjp zstd@1.6.0 install (2s)
+[ ] e3fhmbx mpdecimal@2.5.1 autoreconf (2s)
+[ ] e3fhmbx mpdecimal@2.5.1 configure (2s)
+[ ] 4rcojo3 util-macros@1.20.2 build (3s)
+[ ] 4rcojo3 util-macros@1.20.2 install (3s)
+[+] 4rcojo3 util-macros@1.20.2 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/util-macros-1.20.2-4rcojo3sopnmqt2z7hvfe4umjjbjmfza (3s)
+[ ] ojucdjw berkeley-db@18.1.40 autoreconf (4s)
+[ ] ojucdjw berkeley-db@18.1.40 configure (4s)
+[ ] e3fhmbx mpdecimal@2.5.1 build (6s)
+[ ] q6qfzjo pkgconf@3.0.10 build (7s)
+[ ] 3fyetlz libmd@1.3.0 build (8s)
+[ ] vzzjgsk libsigsegv@2.16 build (9s)
+[ ] siwgl4k zlib-ng@2.3.3 build (9s)
+[ ] vzzjgsk libsigsegv@2.16 install (10s)
+[+] vzzjgsk libsigsegv@2.16 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/libsigsegv-2.16-vzzjgsksbahbefw3yag6zrvgdcakott5 (10s)
+[ ] 33cjysd libffi@3.8.2 build (10s)
+[ ] 3fyetlz libmd@1.3.0 install (11s)
+[ ] e3fhmbx mpdecimal@2.5.1 install (12s)
+[+] 3fyetlz libmd@1.3.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/libmd-1.3.0-3fyetlzhcrhxxedny3wxzwdhmoitdtdf (12s)
+[+] e3fhmbx mpdecimal@2.5.1 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/mpdecimal-2.5.1-e3fhmbx4rxoy7j6f7snvwpz6u3cx2vp4 (12s)
+[ ] 33cjysd libffi@3.8.2 install (13s)
+[+] 33cjysd libffi@3.8.2 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/libffi-3.8.2-33cjysd65xpai6zcwvpqegtpk5l72d7t (13s)
+[ ] q6qfzjo pkgconf@3.0.10 install (14s)
+[+] q6qfzjo pkgconf@3.0.10 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/pkgconf-3.0.10-q6qfzjokv7ybtmrx4xnfaoxkxcg36bce (14s)
+[ ] efxoi2z xz@5.8.4 build (15s)
+[ ] siwgl4k zlib-ng@2.3.3 install (15s)
+[ ] kfo5utn libbsd@0.12.2 staging (0s)
+[ ] kfo5utn libbsd@0.12.2 autoreconf (0s)
+[ ] kfo5utn libbsd@0.12.2 configure (0s)
+[ ] izdrb6n util-linux-uuid@2.42.4 staging (0s)
+[ ] 6vketl7 libpciaccess@0.17 staging (0s)
+[ ] jymzd55 ncurses@6.6 staging (0s)
+[+] mi3ddjp zstd@1.6.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/zstd-1.6.0-mi3ddjpdvtkawjsdwaju3dywo7eyefl5 (18s)
+[ ] 6vketl7 libpciaccess@0.17 autoreconf (1s)
+[ ] 6vketl7 libpciaccess@0.17 configure (1s)
+[ ] efxoi2z xz@5.8.4 install (20s)
+[ ] jymzd55 ncurses@6.6 autoreconf (2s)
+[ ] jymzd55 ncurses@6.6 configure (2s)
+[ ] ojucdjw berkeley-db@18.1.40 build (21s)
+[ ] izdrb6n util-linux-uuid@2.42.4 autoreconf (4s)
+[ ] izdrb6n util-linux-uuid@2.42.4 configure (4s)
+[+] efxoi2z xz@5.8.4 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/xz-5.8.4-efxoi2zyv2myxxxzdm4jodpeb6zys3qe (23s)
+[ ] 3bwcnhm libiconv@1.19.1 build (23s)
+[ ] 6vketl7 libpciaccess@0.17 build (6s)
+[ ] 6vketl7 libpciaccess@0.17 install (8s)
+[+] 6vketl7 libpciaccess@0.17 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/libpciaccess-0.17-6vketl7hs5zmdvr24f5brvux5jkk6zrp (9s)
+[+] siwgl4k zlib-ng@2.3.3 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/zlib-ng-2.3.3-siwgl4kr7rjqktvegfskq77t6234uwiu (27s)
+[ ] yj43pt6 pigz@2.8 staging (0s)
+[ ] yj43pt6 pigz@2.8 edit (0s)
+[ ] yj43pt6 pigz@2.8 build (0s)
+[ ] kfo5utn libbsd@0.12.2 build (13s)
+[ ] ojucdjw berkeley-db@18.1.40 install (29s)
+[ ] yj43pt6 pigz@2.8 install (1s)
+[+] yj43pt6 pigz@2.8 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/pigz-2.8-yj43pt6pjbdiej4fyodcrjkio2bmdzbk (1s)
+[ ] kfo5utn libbsd@0.12.2 install (15s)
+[+] ojucdjw berkeley-db@18.1.40 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/berkeley-db-18.1.40-ojucdjw7mbtldmnv7fakxjavwzkilmxy (30s)
+[+] kfo5utn libbsd@0.12.2 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/libbsd-0.12.2-kfo5utnbc34mc34szt53bgqdzwgrqryo (16s)
+[ ] 3ftiqbn expat@2.11.0 staging (0s)
+[ ] 3ftiqbn expat@2.11.0 autoreconf (1s)
+[ ] 3ftiqbn expat@2.11.0 configure (1s)
+[ ] 3bwcnhm libiconv@1.19.1 install (33s)
+[+] 3bwcnhm libiconv@1.19.1 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/libiconv-1.19.1-3bwcnhmjkrfwqi3c2pgpchimv3qgnpjh (34s)
+[ ] cihqex3 diffutils@3.12 staging (1s)
+[ ] ynkapa3 libxml2@2.15.4 staging (1s)
+[ ] cihqex3 diffutils@3.12 autoreconf (2s)
+[ ] cihqex3 diffutils@3.12 configure (2s)
+[ ] ynkapa3 libxml2@2.15.4 autoreconf (3s)
+[ ] ynkapa3 libxml2@2.15.4 configure (3s)
+[ ] 3ftiqbn expat@2.11.0 build (7s)
+[ ] ynkapa3 libxml2@2.15.4 build (6s)
+[ ] izdrb6n util-linux-uuid@2.42.4 build (26s)
+[ ] 3ftiqbn expat@2.11.0 install (14s)
+[ ] izdrb6n util-linux-uuid@2.42.4 install (27s)
+[+] 3ftiqbn expat@2.11.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/expat-2.11.0-3ftiqbnazkrjioccz5vi6lzh72x52swx (14s)
+[+] izdrb6n util-linux-uuid@2.42.4 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/util-linux-uuid-2.42.4-izdrb6npxltdhtn7zyj5ky3yth6d2yxd (27s)
+[ ] ynkapa3 libxml2@2.15.4 install (12s)
+[+] ynkapa3 libxml2@2.15.4 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/libxml2-2.15.4-ynkapa3txgsol6xv5nbri46qvhdmixfg (13s)
+[ ] jymzd55 ncurses@6.6 build (40s)
+[ ] cihqex3 diffutils@3.12 build (39s)
+[ ] jymzd55 ncurses@6.6 install (55s)
+[ ] cihqex3 diffutils@3.12 install (42s)
+[+] cihqex3 diffutils@3.12 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/diffutils-3.12-cihqex3xw2kvwh4tzevgaocjgvylxmid (43s)
+[ ] rzt7v3y bzip2@1.0.8 staging (0s)
+[ ] hnhbaz2 nghttp2@1.71.0 staging (0s)
+[ ] xue4sxi m4@1.4.21 staging (0s)
+[ ] rzt7v3y bzip2@1.0.8 install (2s)
+[ ] xue4sxi m4@1.4.21 autoreconf (2s)
+[ ] xue4sxi m4@1.4.21 configure (2s)
+[+] rzt7v3y bzip2@1.0.8 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/bzip2-1.0.8-rzt7v3you5fbwu66ma7ycsi42ebk27bw (4s)
+[ ] sdcppmt tar@1.35 staging (0s)
+[ ] sdcppmt tar@1.35 autoreconf (1s)
+[ ] sdcppmt tar@1.35 configure (1s)
+[+] jymzd55 ncurses@6.6 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/ncurses-6.6-jymzd55ggddnnkodhg6ygfusdojoz7mt (1m04s)
+[ ] dqb2rnz less@710 staging (0s)
+[ ] mkkfpod hwloc@2.16.0 staging (0s)
+[ ] rvwl3kz readline@8.3 staging (0s)
+[ ] dqb2rnz less@710 autoreconf (1s)
+[ ] dqb2rnz less@710 configure (1s)
+[ ] hnhbaz2 nghttp2@1.71.0 autoreconf (7s)
+[ ] hnhbaz2 nghttp2@1.71.0 configure (7s)
+[ ] mkkfpod hwloc@2.16.0 autoreconf (2s)
+[ ] mkkfpod hwloc@2.16.0 configure (2s)
+[ ] rvwl3kz readline@8.3 autoreconf (3s)
+[ ] rvwl3kz readline@8.3 configure (3s)
+[ ] dqb2rnz less@710 build (5s)
+[ ] dqb2rnz less@710 install (6s)
+[+] dqb2rnz less@710 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/less-710-dqb2rnzhljvwg4ochxu4wruimcx4ej2c (6s)
+[ ] rvwl3kz readline@8.3 build (9s)
+[ ] rvwl3kz readline@8.3 install (11s)
+[+] rvwl3kz readline@8.3 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/readline-8.3-rvwl3kzfvfqvziddcqlslhktvcpwrtbc (11s)
+[ ] m4uiw22 sqlite@3.54.1 staging (0s)
+[ ] zszdr7j gdbm@1.26 staging (0s)
+[ ] zszdr7j gdbm@1.26 autoreconf (0s)
+[ ] zszdr7j gdbm@1.26 configure (0s)
+[ ] hnhbaz2 nghttp2@1.71.0 build (17s)
+[ ] m4uiw22 sqlite@3.54.1 autoreconf (2s)
+[ ] m4uiw22 sqlite@3.54.1 configure (2s)
+[ ] hnhbaz2 nghttp2@1.71.0 install (19s)
+[ ] m4uiw22 sqlite@3.54.1 build (4s)
+[+] hnhbaz2 nghttp2@1.71.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/nghttp2-1.71.0-hnhbaz2zztz37txvn666zmj2lab3jjj6 (20s)
+[ ] mkkfpod hwloc@2.16.0 build (15s)
+[ ] zszdr7j gdbm@1.26 build (5s)
+[ ] zszdr7j gdbm@1.26 install (8s)
+[+] zszdr7j gdbm@1.26 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/gdbm-1.26-zszdr7jmbwj4og6bgukcfu3uku77rux4 (9s)
+[ ] ywcwk25 perl@5.44.0 staging (0s)
+[ ] mkkfpod hwloc@2.16.0 install (22s)
+[+] mkkfpod hwloc@2.16.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/hwloc-2.16.0-mkkfpoduesnrbz4mqkpd7db4i4iptoam (23s)
+[ ] ywcwk25 perl@5.44.0 configure (4s)
+[ ] sdcppmt tar@1.35 build (31s)
+[ ] sdcppmt tar@1.35 install (35s)
+[+] sdcppmt tar@1.35 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/tar-1.35-sdcppmtazzmxvmjsavimrfrf5ybs6dtc (35s)
+[ ] pxgm76h gettext@1.0 staging (0s)
+[ ] xue4sxi m4@1.4.21 build (41s)
+[ ] pxgm76h gettext@1.0 autoreconf (4s)
+[ ] pxgm76h gettext@1.0 configure (4s)
+[ ] xue4sxi m4@1.4.21 install (45s)
+[+] xue4sxi m4@1.4.21 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/m4-1.4.21-xue4sxi67sfel3tlx6x3tr4x5f55uphl (46s)
+[ ] u6sl5qh bison@3.8.2 staging (0s)
+[ ] u6sl5qh bison@3.8.2 autoreconf (2s)
+[ ] u6sl5qh bison@3.8.2 configure (2s)
+[ ] m4uiw22 sqlite@3.54.1 install (45s)
+[+] m4uiw22 sqlite@3.54.1 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/sqlite-3.54.1-m4uiw22iuywum5f3xm6fs2mag7upfx4z (46s)
+[ ] u6sl5qh bison@3.8.2 build (26s)
+[ ] u6sl5qh bison@3.8.2 install (28s)
+[+] u6sl5qh bison@3.8.2 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/bison-3.8.2-u6sl5qh4efoneskd5gtu6zpa7krhq3hs (30s)
+[ ] ywcwk25 perl@5.44.0 build (54s)
+[ ] ywcwk25 perl@5.44.0 install (1m34s)
+[+] ywcwk25 perl@5.44.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/perl-5.44.0-ywcwk255gxtqiy3g3hpt5iuwwzddmef6 (2m03s)
+[ ] 4ihoblv openssl@4.1.0 staging (0s)
+[ ] 4ihoblv openssl@4.1.0 install (3s)
+[ ] pxgm76h gettext@1.0 build (2m29s)
+[+] 4ihoblv openssl@4.1.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/openssl-4.1.0-4ihoblvyxdbxz6imaslw5ycjqury3au4 (1m01s)
+[ ] fqxedrj curl@8.23.0 staging (0s)
+[ ] fqxedrj curl@8.23.0 autoreconf (3s)
+[ ] fqxedrj curl@8.23.0 configure (3s)
+[ ] fqxedrj curl@8.23.0 build (22s)
+[ ] fqxedrj curl@8.23.0 install (1m06s)
+[+] fqxedrj curl@8.23.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/curl-8.23.0-fqxedrjdldyrfpzoxdtg2kbi3kqv3ksa (1m07s)
+[ ] bgydubj cmake@3.31.12 staging (0s)
+[ ] bgydubj cmake@3.31.12 bootstrap (2s)
+[ ] pxgm76h gettext@1.0 install (5m00s)
+[ ] bgydubj cmake@3.31.12 build (1m12s)
+[+] pxgm76h gettext@1.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/gettext-1.0-pxgm76h7kj5w6jgwbep7kt736s2zarfw (5m40s)
+[ ] r4tgk2r findutils@4.11.0 staging (0s)
+[ ] r4tgk2r findutils@4.11.0 autoreconf (1s)
+[ ] r4tgk2r findutils@4.11.0 configure (1s)
+[ ] fjlenoe python@3.15.2 staging (0s)
+[ ] fjlenoe python@3.15.2 configure (4s)
+[ ] r4tgk2r findutils@4.11.0 build (52s)
+[ ] r4tgk2r findutils@4.11.0 install (1m00s)
+[+] r4tgk2r findutils@4.11.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/findutils-4.11.0-r4tgk2rbvilv5jprb3ueiynzm57t6n3b (1m04s)
+[ ] qj7pr6v flex@2.7.11 staging (0s)
+[ ] qj7pr6v flex@2.7.11 autoreconf (2s)
+[ ] qj7pr6v flex@2.7.11 configure (2s)
+[ ] qj7pr6v flex@2.7.11 build (11s)
+[ ] qj7pr6v flex@2.7.11 install (13s)
+[+] qj7pr6v flex@2.7.11 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/flex-2.7.11-qj7pr6v3c43kii2qdfdigfct4i5lun65 (13s)
+[ ] k6nenjj libnl@3.3.0 staging (0s)
+[ ] k6nenjj libnl@3.3.0 autoreconf (2s)
+[ ] k6nenjj libnl@3.3.0 configure (2s)
+[ ] bgydubj cmake@3.31.12 install (3m10s)
+[ ] k6nenjj libnl@3.3.0 build (5s)
+[ ] k6nenjj libnl@3.3.0 install (12s)
+[+] bgydubj cmake@3.31.12 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/cmake-3.31.12-bgydubjw34qgq3lkgd442quwqztiy5ce (3m21s)
+[+] k6nenjj libnl@3.3.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/libnl-3.3.0-k6nenjjvhy2uiigszlgs57muyysf6rms (15s)
+[ ] vtzr22w rdma-core@48.0 staging (0s)
+[ ] vtzr22w rdma-core@48.0 cmake (1s)
+[ ] vtzr22w rdma-core@48.0 build (7s)
+[ ] fjlenoe python@3.15.2 build (59s)
+[ ] vtzr22w rdma-core@48.0 install (16s)
+[+] vtzr22w rdma-core@48.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/rdma-core-48.0-vtzr22w6gripwb4itxnqgplwr7ofmzuy (20s)
+[ ] le33nh5 ucx@1.23.0 staging (0s)
+[ ] le33nh5 ucx@1.23.0 autoreconf (2s)
+[ ] le33nh5 ucx@1.23.0 configure (2s)
+[ ] fjlenoe python@3.15.2 install (1m20s)
+[+] fjlenoe python@3.15.2 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/python-3.15.2-fjlenoe4kkmnzlf7thaxyaknpemhfjpb (1m28s)
+[ ] le33nh5 ucx@1.23.0 build (19s)
+[ ] le33nh5 ucx@1.23.0 install (1m21s)
+[+] le33nh5 ucx@1.23.0 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/ucx-1.23.0-le33nh5actmm5dis3ikkm5m6oeb5lzqh (1m25s)
+[ ] mk5w3i7 mpich@5.0.2 staging (1s)
+[ ] mk5w3i7 mpich@5.0.2 autoreconf (5s)
+[ ] mk5w3i7 mpich@5.0.2 configure (5s)
+[ ] mk5w3i7 mpich@5.0.2 build (1m27s)
+[ ] mk5w3i7 mpich@5.0.2 install (3m17s)
+[+] mk5w3i7 mpich@5.0.2 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/mpich-5.0.2-mk5w3i7irnooqgqj5izigqp2qqbhocld (3m28s)
+[ ] euxztd2 osu-micro-benchmarks@7.5.3 staging (0s)
+[ ] euxztd2 osu-micro-benchmarks@7.5.3 autoreconf (2s)
+[ ] euxztd2 osu-micro-benchmarks@7.5.3 configure (2s)
+[ ] euxztd2 osu-micro-benchmarks@7.5.3 build (9s)
+[ ] euxztd2 osu-micro-benchmarks@7.5.3 install (16s)
+[+] euxztd2 osu-micro-benchmarks@7.5.3 /home/lovelace/proj/proj1164/f236106/spack-v1.2.2/opt/spack/linux-zen/osu-micro-benchmarks-7.5.3-euxztd2ngn3znlwdv6emdp2xcyip3fci (17s)
+==> Updating view at /home/lovelace/proj/proj1164/f236106/hpc-ativ1/spack/.spack-env/view
+==> In environment /home/lovelace/proj/proj1164/f236106/hpc-ativ1/spack (3 root specs)
+[+] mk5w3i7 mpich@5.0.2~cuda~fortran+hydra~rocm+romio~slurm~verbs~xpmem device=ch4 netmod=ucx pmi=default
+     -  ------- gcc
+
+[+] euxztd2 osu-micro-benchmarks@7.5.3~cuda~rocm
+     -  ------- gcc
+
+[+] le33nh5 ucx@1.23.0~assertions+cma~cuda+dc~debug+dm~gdrcopy+ib_hw_tm~knem~logging+mlx5_dv+optimizations~parameter_checking+rc+rdmacm~thread_multiple+ud+verbs~xpmem
+     -  ------- gcc
+
+
+-- linux-almalinux8-zen / %c,cxx=gcc@8.5.0 ----------------------
+ojucdjw berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches:=26090f4,b231fcc
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+
+u6sl5qh bison@3.8.2~color build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+cihqex3     diffutils@3.12 build_system=autotools
+3bwcnhm         libiconv@1.19.1 build_system=autotools libs:=shared,static
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+xue4sxi     m4@1.4.21+sigsegv build_system=autotools
+vzzjgsk         libsigsegv@2.16 build_system=autotools
+
+bgydubj cmake@3.31.12~doc+ncurses+ownlibs~qtgui build_system=generic build_type=Release
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+fqxedrj     curl@8.23.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs:=shared,static tls:=openssl
+hnhbaz2         nghttp2@1.71.0 build_system=autotools
+cihqex3             diffutils@3.12 build_system=autotools
+3bwcnhm                 libiconv@1.19.1 build_system=autotools libs:=shared,static
+4ihoblv         openssl@4.1.0~docs+shared build_system=generic certs=mozilla
+i5wrbkm             ca-certificates-mozilla@2026-10-20 build_system=generic
+ywcwk25             perl@5.44.0+cpanm+opcode+open+shared+threads build_system=generic
+ojucdjw                 berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches:=26090f4,b231fcc
+rzt7v3y                 bzip2@1.0.8~debug~pic+shared build_system=generic
+zszdr7j                 gdbm@1.26 build_system=autotools
+rvwl3kz                     readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643
+dqb2rnz                 less@710 build_system=autotools
+q6qfzjo         pkgconf@3.0.10 build_system=autotools
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+jymzd55     ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+siwgl4k     zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+
+fqxedrj curl@8.23.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs:=shared,static tls:=openssl
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+hnhbaz2     nghttp2@1.71.0 build_system=autotools
+cihqex3         diffutils@3.12 build_system=autotools
+3bwcnhm             libiconv@1.19.1 build_system=autotools libs:=shared,static
+4ihoblv     openssl@4.1.0~docs+shared build_system=generic certs=mozilla
+i5wrbkm         ca-certificates-mozilla@2026-10-20 build_system=generic
+ywcwk25         perl@5.44.0+cpanm+opcode+open+shared+threads build_system=generic
+ojucdjw             berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches:=26090f4,b231fcc
+rzt7v3y             bzip2@1.0.8~debug~pic+shared build_system=generic
+zszdr7j             gdbm@1.26 build_system=autotools
+rvwl3kz                 readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643
+dqb2rnz             less@710 build_system=autotools
+jymzd55                 ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+q6qfzjo     pkgconf@3.0.10 build_system=autotools
+siwgl4k     zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+
+3ftiqbn expat@2.11.0+libbsd+pic build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+kfo5utn     libbsd@0.12.2 build_system=autotools
+3fyetlz         libmd@1.3.0 build_system=autotools
+
+qj7pr6v flex@2.7.11+lex~nls build_system=autotools
+u6sl5qh     bison@3.8.2~color build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+cihqex3     diffutils@3.12 build_system=autotools
+3bwcnhm         libiconv@1.19.1 build_system=autotools libs:=shared,static
+r4tgk2r     findutils@4.11.0 build_system=autotools patches:=440b954
+pxgm76h         gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools
+rzt7v3y             bzip2@1.0.8~debug~pic+shared build_system=generic
+ynkapa3             libxml2@2.15.4+pic~python+shared build_system=autotools
+q6qfzjo                 pkgconf@3.0.10 build_system=autotools
+siwgl4k                 zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+jymzd55             ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+sdcppmt             tar@1.35 build_system=autotools patches:=85cb6b4 zip=pigz
+yj43pt6                 pigz@2.8 build_system=makefile
+mi3ddjp                 zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static
+efxoi2z             xz@5.8.4~pic build_system=autotools libs:=shared,static
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+xue4sxi     m4@1.4.21+sigsegv build_system=autotools
+vzzjgsk         libsigsegv@2.16 build_system=autotools
+
+pxgm76h gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools
+rzt7v3y     bzip2@1.0.8~debug~pic+shared build_system=generic
+cihqex3         diffutils@3.12 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+3bwcnhm     libiconv@1.19.1 build_system=autotools libs:=shared,static
+ynkapa3     libxml2@2.15.4+pic~python+shared build_system=autotools
+q6qfzjo         pkgconf@3.0.10 build_system=autotools
+siwgl4k         zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+jymzd55     ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+sdcppmt     tar@1.35 build_system=autotools patches:=85cb6b4 zip=pigz
+yj43pt6         pigz@2.8 build_system=makefile
+mi3ddjp         zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static
+efxoi2z     xz@5.8.4~pic build_system=autotools libs:=shared,static
+
+mkkfpod hwloc@2.16.0~cairo~cuda~gl~level_zero~libudev+libxml2~nvml~opencl+pci~rocm build_system=autotools libs:=shared,static
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+6vketl7     libpciaccess@0.17 build_system=autotools
+4rcojo3         util-macros@1.20.2 build_system=autotools
+ynkapa3     libxml2@2.15.4+pic~python+shared build_system=autotools
+3bwcnhm         libiconv@1.19.1 build_system=autotools libs:=shared,static
+efxoi2z         xz@5.8.4~pic build_system=autotools libs:=shared,static
+siwgl4k         zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+jymzd55     ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+q6qfzjo     pkgconf@3.0.10 build_system=autotools
+
+33cjysd libffi@3.8.2 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+
+xue4sxi m4@1.4.21+sigsegv build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+cihqex3     diffutils@3.12 build_system=autotools
+3bwcnhm         libiconv@1.19.1 build_system=autotools libs:=shared,static
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+vzzjgsk     libsigsegv@2.16 build_system=autotools
+
+e3fhmbx mpdecimal@2.5.1 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+
+mk5w3i7 mpich@5.0.2~argobots~cuda~fortran~hcoll+hwloc+hydra~level_zero+libxml2~mpi5-abi+pci~rocm+romio~slurm~vci~verbs+wrapperrpath~xpmem build_system=autotools datatype-engine=auto device=ch4 netmod=ucx pmi=default
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+cihqex3     diffutils@3.12 build_system=autotools
+3bwcnhm         libiconv@1.19.1 build_system=autotools libs:=shared,static
+r4tgk2r     findutils@4.11.0 build_system=autotools patches:=440b954
+pxgm76h         gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools
+sdcppmt             tar@1.35 build_system=autotools patches:=85cb6b4 zip=pigz
+yj43pt6                 pigz@2.8 build_system=makefile
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+mkkfpod     hwloc@2.16.0~cairo~cuda~gl~level_zero~libudev+libxml2~nvml~opencl+pci~rocm build_system=autotools libs:=shared,static
+jymzd55         ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+6vketl7     libpciaccess@0.17 build_system=autotools
+4rcojo3         util-macros@1.20.2 build_system=autotools
+ynkapa3     libxml2@2.15.4+pic~python+shared build_system=autotools
+efxoi2z         xz@5.8.4~pic build_system=autotools libs:=shared,static
+siwgl4k         zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+ywcwk25     perl@5.44.0+cpanm+opcode+open+shared+threads build_system=generic
+ojucdjw         berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches:=26090f4,b231fcc
+rzt7v3y         bzip2@1.0.8~debug~pic+shared build_system=generic
+zszdr7j         gdbm@1.26 build_system=autotools
+dqb2rnz         less@710 build_system=autotools
+q6qfzjo     pkgconf@3.0.10 build_system=autotools
+fjlenoe     python@3.15.2+bz2+ctypes+curses+dbm~debug~freethreading+libxml2+lzma~optimizations+pic+pyexpat+pythoncmd+readline+shared+sqlite3+ssl~static~tests~tkinter+uuid+zlib+zstd build_system=generic
+3ftiqbn         expat@2.11.0+libbsd+pic build_system=autotools
+kfo5utn             libbsd@0.12.2 build_system=autotools
+3fyetlz                 libmd@1.3.0 build_system=autotools
+33cjysd         libffi@3.8.2 build_system=autotools
+e3fhmbx         mpdecimal@2.5.1 build_system=autotools
+4ihoblv         openssl@4.1.0~docs+shared build_system=generic certs=mozilla
+i5wrbkm             ca-certificates-mozilla@2026-10-20 build_system=generic
+rvwl3kz         readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643
+m4uiw22         sqlite@3.54.1+column_metadata+fts+rtree build_system=autotools
+izdrb6n         util-linux-uuid@2.42.4 build_system=autotools
+mi3ddjp         zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static
+le33nh5     ucx@1.23.0~assertions~backtrace_detail+cma~cuda+dc~debug+dm+examples~gdrcopy~gtest+ib_hw_tm~java~knem~logging+mlx5_dv+openmp+optimizations~parameter_checking+pic+rc+rdmacm~rocm~stats~thread_multiple~ucg+ud+verbs~vfs~xpmem~ze build_system=autotools libs:=shared,static opt=3 simd:=auto
+vtzr22w         rdma-core@48.0~ipo~man_pages~pyverbs~static build_system=cmake build_type=Release generator=make patches:=4dec4ad
+bgydubj             cmake@3.31.12~doc+ncurses+ownlibs~qtgui build_system=generic build_type=Release
+fqxedrj                 curl@8.23.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs:=shared,static tls:=openssl
+hnhbaz2                     nghttp2@1.71.0 build_system=autotools
+k6nenjj             libnl@3.3.0 build_system=autotools
+u6sl5qh                 bison@3.8.2~color build_system=autotools
+qj7pr6v                 flex@2.7.11+lex~nls build_system=autotools
+xue4sxi                 m4@1.4.21+sigsegv build_system=autotools
+vzzjgsk                     libsigsegv@2.16 build_system=autotools
+
+jymzd55 ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+q6qfzjo     pkgconf@3.0.10 build_system=autotools
+
+hnhbaz2 nghttp2@1.71.0 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+cihqex3     diffutils@3.12 build_system=autotools
+3bwcnhm         libiconv@1.19.1 build_system=autotools libs:=shared,static
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+q6qfzjo     pkgconf@3.0.10 build_system=autotools
+
+4ihoblv openssl@4.1.0~docs+shared build_system=generic certs=mozilla
+i5wrbkm     ca-certificates-mozilla@2026-10-20 build_system=generic
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+ywcwk25     perl@5.44.0+cpanm+opcode+open+shared+threads build_system=generic
+ojucdjw         berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches:=26090f4,b231fcc
+rzt7v3y         bzip2@1.0.8~debug~pic+shared build_system=generic
+cihqex3             diffutils@3.12 build_system=autotools
+3bwcnhm                 libiconv@1.19.1 build_system=autotools libs:=shared,static
+zszdr7j         gdbm@1.26 build_system=autotools
+rvwl3kz             readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643
+dqb2rnz         less@710 build_system=autotools
+jymzd55             ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+q6qfzjo                 pkgconf@3.0.10 build_system=autotools
+siwgl4k     zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+
+euxztd2 osu-micro-benchmarks@7.5.3~cuda~graphing~papi~rocm build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+mk5w3i7     mpich@5.0.2~argobots~cuda~fortran~hcoll+hwloc+hydra~level_zero+libxml2~mpi5-abi+pci~rocm+romio~slurm~vci~verbs+wrapperrpath~xpmem build_system=autotools datatype-engine=auto device=ch4 netmod=ucx pmi=default
+cihqex3         diffutils@3.12 build_system=autotools
+3bwcnhm             libiconv@1.19.1 build_system=autotools libs:=shared,static
+r4tgk2r         findutils@4.11.0 build_system=autotools patches:=440b954
+pxgm76h             gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools
+sdcppmt                 tar@1.35 build_system=autotools patches:=85cb6b4 zip=pigz
+yj43pt6                     pigz@2.8 build_system=makefile
+mkkfpod         hwloc@2.16.0~cairo~cuda~gl~level_zero~libudev+libxml2~nvml~opencl+pci~rocm build_system=autotools libs:=shared,static
+jymzd55             ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+6vketl7         libpciaccess@0.17 build_system=autotools
+4rcojo3             util-macros@1.20.2 build_system=autotools
+ynkapa3         libxml2@2.15.4+pic~python+shared build_system=autotools
+efxoi2z             xz@5.8.4~pic build_system=autotools libs:=shared,static
+siwgl4k             zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+ywcwk25         perl@5.44.0+cpanm+opcode+open+shared+threads build_system=generic
+ojucdjw             berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches:=26090f4,b231fcc
+rzt7v3y             bzip2@1.0.8~debug~pic+shared build_system=generic
+zszdr7j             gdbm@1.26 build_system=autotools
+dqb2rnz             less@710 build_system=autotools
+q6qfzjo         pkgconf@3.0.10 build_system=autotools
+fjlenoe         python@3.15.2+bz2+ctypes+curses+dbm~debug~freethreading+libxml2+lzma~optimizations+pic+pyexpat+pythoncmd+readline+shared+sqlite3+ssl~static~tests~tkinter+uuid+zlib+zstd build_system=generic
+3ftiqbn             expat@2.11.0+libbsd+pic build_system=autotools
+kfo5utn                 libbsd@0.12.2 build_system=autotools
+3fyetlz                     libmd@1.3.0 build_system=autotools
+33cjysd             libffi@3.8.2 build_system=autotools
+e3fhmbx             mpdecimal@2.5.1 build_system=autotools
+4ihoblv             openssl@4.1.0~docs+shared build_system=generic certs=mozilla
+i5wrbkm                 ca-certificates-mozilla@2026-10-20 build_system=generic
+rvwl3kz             readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643
+m4uiw22             sqlite@3.54.1+column_metadata+fts+rtree build_system=autotools
+izdrb6n             util-linux-uuid@2.42.4 build_system=autotools
+mi3ddjp             zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static
+le33nh5         ucx@1.23.0~assertions~backtrace_detail+cma~cuda+dc~debug+dm+examples~gdrcopy~gtest+ib_hw_tm~java~knem~logging+mlx5_dv+openmp+optimizations~parameter_checking+pic+rc+rdmacm~rocm~stats~thread_multiple~ucg+ud+verbs~vfs~xpmem~ze build_system=autotools libs:=shared,static opt=3 simd:=auto
+vtzr22w             rdma-core@48.0~ipo~man_pages~pyverbs~static build_system=cmake build_type=Release generator=make patches:=4dec4ad
+bgydubj                 cmake@3.31.12~doc+ncurses+ownlibs~qtgui build_system=generic build_type=Release
+fqxedrj                     curl@8.23.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs:=shared,static tls:=openssl
+hnhbaz2                         nghttp2@1.71.0 build_system=autotools
+k6nenjj                 libnl@3.3.0 build_system=autotools
+u6sl5qh                     bison@3.8.2~color build_system=autotools
+qj7pr6v                     flex@2.7.11+lex~nls build_system=autotools
+xue4sxi                     m4@1.4.21+sigsegv build_system=autotools
+vzzjgsk                         libsigsegv@2.16 build_system=autotools
+
+fjlenoe python@3.15.2+bz2+ctypes+curses+dbm~debug~freethreading+libxml2+lzma~optimizations+pic+pyexpat+pythoncmd+readline+shared+sqlite3+ssl~static~tests~tkinter+uuid+zlib+zstd build_system=generic
+rzt7v3y     bzip2@1.0.8~debug~pic+shared build_system=generic
+cihqex3         diffutils@3.12 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+3ftiqbn     expat@2.11.0+libbsd+pic build_system=autotools
+kfo5utn         libbsd@0.12.2 build_system=autotools
+3fyetlz             libmd@1.3.0 build_system=autotools
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+zszdr7j     gdbm@1.26 build_system=autotools
+pxgm76h     gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools
+3bwcnhm         libiconv@1.19.1 build_system=autotools libs:=shared,static
+ynkapa3         libxml2@2.15.4+pic~python+shared build_system=autotools
+sdcppmt         tar@1.35 build_system=autotools patches:=85cb6b4 zip=pigz
+yj43pt6             pigz@2.8 build_system=makefile
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+33cjysd     libffi@3.8.2 build_system=autotools
+e3fhmbx     mpdecimal@2.5.1 build_system=autotools
+jymzd55     ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+4ihoblv     openssl@4.1.0~docs+shared build_system=generic certs=mozilla
+i5wrbkm         ca-certificates-mozilla@2026-10-20 build_system=generic
+ywcwk25         perl@5.44.0+cpanm+opcode+open+shared+threads build_system=generic
+ojucdjw             berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches:=26090f4,b231fcc
+dqb2rnz             less@710 build_system=autotools
+q6qfzjo     pkgconf@3.0.10 build_system=autotools
+rvwl3kz     readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643
+m4uiw22     sqlite@3.54.1+column_metadata+fts+rtree build_system=autotools
+izdrb6n     util-linux-uuid@2.42.4 build_system=autotools
+efxoi2z     xz@5.8.4~pic build_system=autotools libs:=shared,static
+siwgl4k     zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+mi3ddjp     zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static
+
+le33nh5 ucx@1.23.0~assertions~backtrace_detail+cma~cuda+dc~debug+dm+examples~gdrcopy~gtest+ib_hw_tm~java~knem~logging+mlx5_dv+openmp+optimizations~parameter_checking+pic+rc+rdmacm~rocm~stats~thread_multiple~ucg+ud+verbs~vfs~xpmem~ze build_system=autotools libs:=shared,static opt=3 simd:=auto
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+r4tgk2r     findutils@4.11.0 build_system=autotools patches:=440b954
+pxgm76h         gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools
+rzt7v3y             bzip2@1.0.8~debug~pic+shared build_system=generic
+cihqex3                 diffutils@3.12 build_system=autotools
+3bwcnhm             libiconv@1.19.1 build_system=autotools libs:=shared,static
+ynkapa3             libxml2@2.15.4+pic~python+shared build_system=autotools
+jymzd55             ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+sdcppmt             tar@1.35 build_system=autotools patches:=85cb6b4 zip=pigz
+yj43pt6                 pigz@2.8 build_system=makefile
+mi3ddjp                 zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static
+efxoi2z             xz@5.8.4~pic build_system=autotools libs:=shared,static
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+q6qfzjo     pkgconf@3.0.10 build_system=autotools
+vtzr22w     rdma-core@48.0~ipo~man_pages~pyverbs~static build_system=cmake build_type=Release generator=make patches:=4dec4ad
+bgydubj         cmake@3.31.12~doc+ncurses+ownlibs~qtgui build_system=generic build_type=Release
+fqxedrj             curl@8.23.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs:=shared,static tls:=openssl
+hnhbaz2                 nghttp2@1.71.0 build_system=autotools
+4ihoblv                 openssl@4.1.0~docs+shared build_system=generic certs=mozilla
+i5wrbkm                     ca-certificates-mozilla@2026-10-20 build_system=generic
+ywcwk25                     perl@5.44.0+cpanm+opcode+open+shared+threads build_system=generic
+ojucdjw                         berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches:=26090f4,b231fcc
+zszdr7j                         gdbm@1.26 build_system=autotools
+rvwl3kz                             readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643
+dqb2rnz                         less@710 build_system=autotools
+siwgl4k             zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+k6nenjj         libnl@3.3.0 build_system=autotools
+u6sl5qh             bison@3.8.2~color build_system=autotools
+qj7pr6v             flex@2.7.11+lex~nls build_system=autotools
+xue4sxi             m4@1.4.21+sigsegv build_system=autotools
+vzzjgsk                 libsigsegv@2.16 build_system=autotools
+
+siwgl4k zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+
+
+-- linux-almalinux8-zen / %c=gcc@8.5.0 --------------------------
+rzt7v3y bzip2@1.0.8~debug~pic+shared build_system=generic
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+cihqex3     diffutils@3.12 build_system=autotools
+3bwcnhm         libiconv@1.19.1 build_system=autotools libs:=shared,static
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+
+cihqex3 diffutils@3.12 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+3bwcnhm     libiconv@1.19.1 build_system=autotools libs:=shared,static
+
+r4tgk2r findutils@4.11.0 build_system=autotools patches:=440b954
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+pxgm76h     gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools
+rzt7v3y         bzip2@1.0.8~debug~pic+shared build_system=generic
+cihqex3             diffutils@3.12 build_system=autotools
+3bwcnhm         libiconv@1.19.1 build_system=autotools libs:=shared,static
+ynkapa3         libxml2@2.15.4+pic~python+shared build_system=autotools
+q6qfzjo             pkgconf@3.0.10 build_system=autotools
+siwgl4k             zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+jymzd55         ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+sdcppmt         tar@1.35 build_system=autotools patches:=85cb6b4 zip=pigz
+yj43pt6             pigz@2.8 build_system=makefile
+mi3ddjp             zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static
+efxoi2z         xz@5.8.4~pic build_system=autotools libs:=shared,static
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+
+zszdr7j gdbm@1.26 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+rvwl3kz     readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643
+jymzd55         ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+q6qfzjo             pkgconf@3.0.10 build_system=autotools
+
+lzzi35a gmake@4.4.1~guile build_system=generic
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+
+dqb2rnz less@710 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+jymzd55     ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+q6qfzjo         pkgconf@3.0.10 build_system=autotools
+
+kfo5utn libbsd@0.12.2 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+3fyetlz     libmd@1.3.0 build_system=autotools
+
+3bwcnhm libiconv@1.19.1 build_system=autotools libs:=shared,static
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+
+3fyetlz libmd@1.3.0 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+
+k6nenjj libnl@3.3.0 build_system=autotools
+u6sl5qh     bison@3.8.2~color build_system=autotools
+cihqex3         diffutils@3.12 build_system=autotools
+3bwcnhm             libiconv@1.19.1 build_system=autotools libs:=shared,static
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+qj7pr6v     flex@2.7.11+lex~nls build_system=autotools
+r4tgk2r         findutils@4.11.0 build_system=autotools patches:=440b954
+pxgm76h             gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools
+rzt7v3y                 bzip2@1.0.8~debug~pic+shared build_system=generic
+ynkapa3                 libxml2@2.15.4+pic~python+shared build_system=autotools
+q6qfzjo                     pkgconf@3.0.10 build_system=autotools
+siwgl4k                     zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+jymzd55                 ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+sdcppmt                 tar@1.35 build_system=autotools patches:=85cb6b4 zip=pigz
+yj43pt6                     pigz@2.8 build_system=makefile
+mi3ddjp                     zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static
+efxoi2z                 xz@5.8.4~pic build_system=autotools libs:=shared,static
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+xue4sxi     m4@1.4.21+sigsegv build_system=autotools
+vzzjgsk         libsigsegv@2.16 build_system=autotools
+
+6vketl7 libpciaccess@0.17 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+q6qfzjo     pkgconf@3.0.10 build_system=autotools
+4rcojo3     util-macros@1.20.2 build_system=autotools
+
+vzzjgsk libsigsegv@2.16 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+
+ynkapa3 libxml2@2.15.4+pic~python+shared build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+3bwcnhm     libiconv@1.19.1 build_system=autotools libs:=shared,static
+q6qfzjo     pkgconf@3.0.10 build_system=autotools
+efxoi2z     xz@5.8.4~pic build_system=autotools libs:=shared,static
+siwgl4k     zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+
+ywcwk25 perl@5.44.0+cpanm+opcode+open+shared+threads build_system=generic
+ojucdjw     berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches:=26090f4,b231fcc
+rzt7v3y     bzip2@1.0.8~debug~pic+shared build_system=generic
+cihqex3         diffutils@3.12 build_system=autotools
+3bwcnhm             libiconv@1.19.1 build_system=autotools libs:=shared,static
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+zszdr7j     gdbm@1.26 build_system=autotools
+rvwl3kz         readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+dqb2rnz     less@710 build_system=autotools
+jymzd55         ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+q6qfzjo             pkgconf@3.0.10 build_system=autotools
+siwgl4k     zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+
+yj43pt6 pigz@2.8 build_system=makefile
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+siwgl4k     zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+
+q6qfzjo pkgconf@3.0.10 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+
+vtzr22w rdma-core@48.0~ipo~man_pages~pyverbs~static build_system=cmake build_type=Release generator=make patches:=4dec4ad
+bgydubj     cmake@3.31.12~doc+ncurses+ownlibs~qtgui build_system=generic build_type=Release
+fqxedrj         curl@8.23.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs:=shared,static tls:=openssl
+hnhbaz2             nghttp2@1.71.0 build_system=autotools
+4ihoblv             openssl@4.1.0~docs+shared build_system=generic certs=mozilla
+i5wrbkm                 ca-certificates-mozilla@2026-10-20 build_system=generic
+ywcwk25                 perl@5.44.0+cpanm+opcode+open+shared+threads build_system=generic
+ojucdjw                     berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches:=26090f4,b231fcc
+rzt7v3y                     bzip2@1.0.8~debug~pic+shared build_system=generic
+zszdr7j                     gdbm@1.26 build_system=autotools
+rvwl3kz                         readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643
+dqb2rnz                     less@710 build_system=autotools
+jymzd55         ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+siwgl4k         zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+k6nenjj     libnl@3.3.0 build_system=autotools
+u6sl5qh         bison@3.8.2~color build_system=autotools
+cihqex3             diffutils@3.12 build_system=autotools
+3bwcnhm                 libiconv@1.19.1 build_system=autotools libs:=shared,static
+qj7pr6v         flex@2.7.11+lex~nls build_system=autotools
+r4tgk2r             findutils@4.11.0 build_system=autotools patches:=440b954
+pxgm76h                 gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools
+ynkapa3                     libxml2@2.15.4+pic~python+shared build_system=autotools
+sdcppmt                     tar@1.35 build_system=autotools patches:=85cb6b4 zip=pigz
+yj43pt6                         pigz@2.8 build_system=makefile
+mi3ddjp                         zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static
+efxoi2z                     xz@5.8.4~pic build_system=autotools libs:=shared,static
+xue4sxi         m4@1.4.21+sigsegv build_system=autotools
+vzzjgsk             libsigsegv@2.16 build_system=autotools
+q6qfzjo     pkgconf@3.0.10 build_system=autotools
+
+rvwl3kz readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+jymzd55     ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+q6qfzjo         pkgconf@3.0.10 build_system=autotools
+
+m4uiw22 sqlite@3.54.1+column_metadata+fts+rtree build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+rvwl3kz     readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643
+jymzd55         ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc
+q6qfzjo             pkgconf@3.0.10 build_system=autotools
+siwgl4k     zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+
+sdcppmt tar@1.35 build_system=autotools patches:=85cb6b4 zip=pigz
+rzt7v3y     bzip2@1.0.8~debug~pic+shared build_system=generic
+cihqex3         diffutils@3.12 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+3bwcnhm     libiconv@1.19.1 build_system=autotools libs:=shared,static
+yj43pt6     pigz@2.8 build_system=makefile
+siwgl4k         zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+efxoi2z     xz@5.8.4~pic build_system=autotools libs:=shared,static
+mi3ddjp     zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static
+
+izdrb6n util-linux-uuid@2.42.4 build_system=autotools
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+q6qfzjo     pkgconf@3.0.10 build_system=autotools
+
+efxoi2z xz@5.8.4~pic build_system=autotools libs:=shared,static
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+
+mi3ddjp zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static
+73xttsp     compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja     gcc-runtime@8.5.0 build_system=generic
+idabrsw     glibc@2.28 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+
+
+-- linux-almalinux8-zen / no compilers --------------------------
+i5wrbkm ca-certificates-mozilla@2026-10-20 build_system=generic
+
+73xttsp compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+
+ccducu6 gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+
+35vk2ja gcc-runtime@8.5.0 build_system=generic
+ccducu6     gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+idabrsw     glibc@2.28 build_system=autotools
+
+idabrsw glibc@2.28 build_system=autotools
+
+4rcojo3 util-macros@1.20.2 build_system=autotools
+lzzi35a     gmake@4.4.1~guile build_system=generic
+73xttsp         compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5
+ccducu6         gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+35vk2ja         gcc-runtime@8.5.0 build_system=generic
+idabrsw         glibc@2.28 build_system=autotools
+
+Fim: 2026-12-06T17:49:42-03:00

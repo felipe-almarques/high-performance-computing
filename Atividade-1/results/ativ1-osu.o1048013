@@ -1,0 +1,23 @@
+[0] adano64
+[1] adano65
+08:31:52 rep=1 latency native -> ## exit=0
+08:32:20 rep=1 latency container -> ## exit=0
+08:32:48 rep=1 bw native -> ## exit=0
+08:33:16 rep=1 bw container -> ## exit=0
+08:33:51 rep=2 latency container -> ## exit=0
+08:34:19 rep=2 latency native -> ## exit=0
+08:34:47 rep=2 bw container -> ## exit=0
+08:35:15 rep=2 bw native -> ## exit=0
+08:35:40 rep=3 latency native -> ## exit=0
+08:36:15 rep=3 latency container -> ## exit=0
+08:36:42 rep=3 bw native -> ## exit=0
+08:37:10 rep=3 bw container -> ## exit=0
+08:37:36 rep=4 latency container -> ## exit=0
+08:38:04 rep=4 latency native -> ## exit=0
+08:38:32 rep=4 bw container -> ## exit=0
+08:39:00 rep=4 bw native -> ## exit=0
+08:39:28 rep=5 latency native -> ## exit=0
+08:39:54 rep=5 latency container -> ## exit=0
+08:40:21 rep=5 bw native -> ## exit=0
+08:40:49 rep=5 bw container -> ## exit=0
+Resultados em /home/lovelace/proj/proj1164/f236106/hpc-ativ1/results/run_1048013

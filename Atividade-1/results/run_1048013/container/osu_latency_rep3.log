@@ -1,0 +1,36 @@
+## job=1048013.ada scenario=container test=osu_latency rep=3 hosts=adano64,adano65
+## date=2026-12-07T08:35:40-03:00 UCX_NET_DEVICES=mlx5_0:1 args=-m 1:4194304 -x 1000 -i 10000
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+[1796643341.208624] [adano64:4015319:0]          parser.c:2578 UCX  WARN  unused environment variable: UCX_VERSION
+[1796643341.208624] [adano64:4015319:0]          parser.c:2578 UCX  WARN  (set UCX_WARN_UNUSED_ENV_VARS=n to suppress this warning)
+[1796643341.448542] [adano65:3203975:0]          parser.c:2578 UCX  WARN  unused environment variable: UCX_VERSION
+[1796643341.448542] [adano65:3203975:0]          parser.c:2578 UCX  WARN  (set UCX_WARN_UNUSED_ENV_VARS=n to suppress this warning)
+
+# OSU MPI Latency Test v7.5.3
+# Datatype: MPI_CHAR.
+# Size       Avg Latency(us)
+1                       1.99
+2                       1.99
+4                       2.22
+8                       2.20
+16                      2.20
+32                      2.28
+64                      2.47
+128                     2.50
+256                     3.23
+512                     3.19
+1024                    3.81
+2048                    4.87
+4096                    6.66
+8192                    9.47
+16384                  13.23
+32768                  23.44
+65536                  40.40
+131072                 64.25
+262144                111.14
+524288                206.10
+1048576               394.20
+2097152               208.45
+4194304               405.11
+## exit=0

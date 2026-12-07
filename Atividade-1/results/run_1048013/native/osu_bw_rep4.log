@@ -1,0 +1,34 @@
+## job=1048013.ada scenario=native test=osu_bw rep=4 hosts=adano64,adano65
+## date=2026-12-07T08:38:32-03:00 UCX_NET_DEVICES=mlx5_0:1 args=-m 1:4194304 -x 50 -i 500 -W 64
+[1796643513.200906] [adano64:4015667:0]          parser.c:2582 UCX  WARN  unused environment variable: UCX_VERSION
+[1796643513.200906] [adano64:4015667:0]          parser.c:2582 UCX  WARN  (set UCX_WARN_UNUSED_ENV_VARS=n to suppress this warning)
+[1796643513.440874] [adano65:3204324:0]          parser.c:2582 UCX  WARN  unused environment variable: UCX_VERSION
+[1796643513.440874] [adano65:3204324:0]          parser.c:2582 UCX  WARN  (set UCX_WARN_UNUSED_ENV_VARS=n to suppress this warning)
+
+# OSU MPI Bandwidth Test v7.5.3
+# Datatype: MPI_CHAR.
+# Size      Bandwidth (MB/s)
+1                       1.82
+2                       3.64
+4                       7.25
+8                      14.65
+16                     29.55
+32                     57.71
+64                    109.12
+128                   205.74
+256                   254.47
+512                   509.16
+1024                 1000.43
+2048                 1491.00
+4096                 1932.15
+8192                 7101.48
+16384                8240.33
+32768                8729.26
+65536               10897.51
+131072              11047.75
+262144              11139.56
+524288              11176.86
+1048576             11248.26
+2097152             11224.20
+4194304             11228.19
+## exit=0

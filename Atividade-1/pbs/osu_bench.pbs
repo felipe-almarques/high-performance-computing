@@ -41,9 +41,16 @@ HOSTS="${NODES[0]},${NODES[1]}"
 
 export UCX_NET_DEVICES="$IB_DEV"       # força a HCA InfiniBand
 # Processos remotos iniciados via PBS TM (pbs_tmrsh), não por ssh: o PBS
-# contabiliza e limpa os processos ao final do job.
-MPIEXEC=(mpiexec -launcher rsh -launcher-exec /opt/pbs/bin/pbs_tmrsh
+# contabiliza e limpa os processos ao final do job. O pbs_tmrsh não passa o
+# comando por um shell, por isso é chamado através de pbs/pbs_tmrsh_shell.sh.
+MPIEXEC=(mpiexec -launcher rsh -launcher-exec "$ATIV1_DIR/pbs/pbs_tmrsh_shell.sh"
          -n 2 -ppn 1 -hosts "$HOSTS" -bind-to core)
+
+# Checagem rápida: se o lançamento nos 2 nós falhar, aborta antes de gastar o
+# tempo reservado dos nós.
+if ! timeout 60 "${MPIEXEC[@]}" -l hostname; then
+  echo "ERRO: mpiexec não conseguiu lançar processos nos 2 nós; abortando."; exit 2
+fi
 
 OSU_HOST_DIR="$SPACK_ENV_DIR/.spack-env/view/libexec/osu-micro-benchmarks/mpi/pt2pt"
 SIZES="1:4194304"
@@ -109,3 +116,6 @@ for r in $(seq 1 "$REPS"); do
 done
 
 echo "Resultados em $OUT"
+# O job só termina com sucesso se todas as execuções terminaram com exit=0.
+nfail=$(grep -L '^## exit=0$' "$OUT"/{native,container}/*.log | wc -l)
+if [ "$nfail" -ne 0 ]; then echo "ERRO: $nfail execução(ões) falharam"; exit 3; fi

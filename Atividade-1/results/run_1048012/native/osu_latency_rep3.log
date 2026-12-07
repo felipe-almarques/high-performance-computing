@@ -1,0 +1,7 @@
+## job=1048012.ada scenario=native test=osu_latency rep=3 hosts=adano64,adano65
+## date=2026-12-07T08:29:14-03:00 UCX_NET_DEVICES=mlx5_0:1 args=-m 1:4194304 -x 1000 -i 10000
+[mpiexec@adano64] ui_cmd_cb (mpiexec/pmiserv_pmci.c:51): Launch proxy failed.
+[mpiexec@adano64] HYDT_dmxu_poll_wait_for_event (lib/tools/demux/demux_poll.c:76): callback returned error status
+[mpiexec@adano64] HYD_pmci_wait_for_completion (mpiexec/pmiserv_pmci.c:180): error waiting for event
+[mpiexec@adano64] main (mpiexec/mpiexec.c:270): process manager error waiting for completion
+## exit=255
