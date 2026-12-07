@@ -1,0 +1,5 @@
+11:38:49 layout mpi n=2000 b=128 1x48x1 rc=0 full,1.192e-04
+11:38:52 layout mpi n=2000 b=128 2x24x1 rc=0 full,1.192e-04
+11:38:55 layout mpi n=2000 b=128 4x12x1 rc=0 full,1.192e-04
+11:39:00 layout blas n=2000 b=256 4x48x1 rc=0 full,1.192e-04
+Resultados em /home/lovelace/proj/proj1164/f236106/hpc-ativ2/results/layout_1048104 (0 falhas)

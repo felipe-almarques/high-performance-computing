@@ -1,0 +1,301 @@
+### 10:22:45 blocks serial n=2000 b=8 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=2000,block=8,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0142,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,2000,8,1,1,1,1,1,1,0,1.879710,8.512,1.879709,0.000000,1.879709,0.000000
+RESULT,blocks,serial,2000,8,1,1,1,1,1,1,1,1.878200,8.519,1.878200,0.000000,1.878200,0.000000
+RESULT,blocks,serial,2000,8,1,1,1,1,1,1,2,1.878409,8.518,1.878407,0.000000,1.878407,0.000000
+RESULT,blocks,serial,2000,8,1,1,1,1,1,1,3,1.877165,8.523,1.877165,0.000000,1.877165,0.000000
+RESULT,blocks,serial,2000,8,1,1,1,1,1,1,4,1.877849,8.520,1.877847,0.000000,1.877847,0.000000
+VERIFY,blocks,serial,2000,8,1,full,8.002e-07,1.450e-04,1.192e-04,OK,0.309
+### 10:22:57 blocks serial n=4000 b=8 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=4000,block=8,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=3,warmup=1,verify=full,gen_s=0.0551,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,4000,8,1,1,1,1,1,1,0,15.077317,8.490,15.077316,0.000000,15.077316,0.000000
+RESULT,blocks,serial,4000,8,1,1,1,1,1,1,1,15.074618,8.491,15.074617,0.000000,15.074617,0.000000
+RESULT,blocks,serial,4000,8,1,1,1,1,1,1,2,15.073820,8.492,15.073819,0.000000,15.073819,0.000000
+VERIFY,blocks,serial,4000,8,1,full,1.133e-06,3.782e-04,2.384e-04,OK,2.310
+### 10:24:00 blocks serial n=2000 b=16 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=2000,block=16,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0150,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,2000,16,1,1,1,1,1,1,0,1.062879,15.053,1.062878,0.000000,1.062878,0.000000
+RESULT,blocks,serial,2000,16,1,1,1,1,1,1,1,1.063255,15.048,1.063255,0.000000,1.063255,0.000000
+RESULT,blocks,serial,2000,16,1,1,1,1,1,1,2,1.062627,15.057,1.062626,0.000000,1.062626,0.000000
+RESULT,blocks,serial,2000,16,1,1,1,1,1,1,3,1.061999,15.066,1.061999,0.000000,1.061999,0.000000
+RESULT,blocks,serial,2000,16,1,1,1,1,1,1,4,1.062437,15.060,1.062436,0.000000,1.062436,0.000000
+VERIFY,blocks,serial,2000,16,1,full,8.002e-07,1.450e-04,1.192e-04,OK,0.309
+### 10:24:08 blocks serial n=4000 b=16 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=4000,block=16,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=3,warmup=1,verify=full,gen_s=0.0549,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,4000,16,1,1,1,1,1,1,0,8.812532,14.525,8.812531,0.000000,8.812531,0.000000
+RESULT,blocks,serial,4000,16,1,1,1,1,1,1,1,8.814305,14.522,8.814303,0.000000,8.814303,0.000000
+RESULT,blocks,serial,4000,16,1,1,1,1,1,1,2,8.815208,14.520,8.815207,0.000000,8.815207,0.000000
+VERIFY,blocks,serial,4000,16,1,full,1.133e-06,3.782e-04,2.384e-04,OK,2.310
+### 10:24:46 blocks serial n=2000 b=32 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=2000,block=32,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0144,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,2000,32,1,1,1,1,1,1,0,0.752084,21.274,0.752084,0.000000,0.752084,0.000000
+RESULT,blocks,serial,2000,32,1,1,1,1,1,1,1,0.755110,21.189,0.755108,0.000000,0.755108,0.000000
+RESULT,blocks,serial,2000,32,1,1,1,1,1,1,2,0.751670,21.286,0.751670,0.000000,0.751670,0.000000
+RESULT,blocks,serial,2000,32,1,1,1,1,1,1,3,0.751472,21.292,0.751470,0.000000,0.751470,0.000000
+RESULT,blocks,serial,2000,32,1,1,1,1,1,1,4,0.754553,21.205,0.754553,0.000000,0.754553,0.000000
+VERIFY,blocks,serial,2000,32,1,full,8.002e-07,1.450e-04,1.192e-04,OK,0.308
+### 10:24:51 blocks serial n=4000 b=32 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=4000,block=32,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=3,warmup=1,verify=full,gen_s=0.0548,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,4000,32,1,1,1,1,1,1,0,6.823642,18.758,6.823641,0.000000,6.823641,0.000000
+RESULT,blocks,serial,4000,32,1,1,1,1,1,1,1,6.823423,18.759,6.823422,0.000000,6.823422,0.000000
+RESULT,blocks,serial,4000,32,1,1,1,1,1,1,2,6.821863,18.763,6.821861,0.000000,6.821861,0.000000
+VERIFY,blocks,serial,4000,32,1,full,1.133e-06,3.782e-04,2.384e-04,OK,2.307
+### 10:25:22 blocks serial n=2000 b=64 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=2000,block=64,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0143,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,2000,64,1,1,1,1,1,1,0,0.518355,30.867,0.518355,0.000000,0.518355,0.000000
+RESULT,blocks,serial,2000,64,1,1,1,1,1,1,1,0.519719,30.786,0.519718,0.000000,0.519718,0.000000
+RESULT,blocks,serial,2000,64,1,1,1,1,1,1,2,0.518729,30.845,0.518729,0.000000,0.518729,0.000000
+RESULT,blocks,serial,2000,64,1,1,1,1,1,1,3,0.518708,30.846,0.518708,0.000000,0.518708,0.000000
+RESULT,blocks,serial,2000,64,1,1,1,1,1,1,4,0.518372,30.866,0.518371,0.000000,0.518371,0.000000
+VERIFY,blocks,serial,2000,64,1,full,8.002e-07,1.450e-04,1.192e-04,OK,0.309
+### 10:25:26 blocks serial n=4000 b=64 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=4000,block=64,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=3,warmup=1,verify=full,gen_s=0.0549,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,4000,64,1,1,1,1,1,1,0,4.220146,30.331,4.220145,0.000000,4.220145,0.000000
+RESULT,blocks,serial,4000,64,1,1,1,1,1,1,1,4.219274,30.337,4.219272,0.000000,4.219272,0.000000
+RESULT,blocks,serial,4000,64,1,1,1,1,1,1,2,4.220317,30.329,4.220316,0.000000,4.220316,0.000000
+VERIFY,blocks,serial,4000,64,1,full,1.133e-06,3.782e-04,2.384e-04,OK,2.310
+### 10:25:45 blocks serial n=2000 b=128 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=2000,block=128,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0144,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,2000,128,1,1,1,1,1,1,0,0.526541,30.387,0.526541,0.000000,0.526541,0.000000
+RESULT,blocks,serial,2000,128,1,1,1,1,1,1,1,0.527111,30.354,0.527110,0.000000,0.527110,0.000000
+RESULT,blocks,serial,2000,128,1,1,1,1,1,1,2,0.526679,30.379,0.526679,0.000000,0.526679,0.000000
+RESULT,blocks,serial,2000,128,1,1,1,1,1,1,3,0.526536,30.387,0.526536,0.000000,0.526536,0.000000
+RESULT,blocks,serial,2000,128,1,1,1,1,1,1,4,0.526554,30.386,0.526553,0.000000,0.526553,0.000000
+VERIFY,blocks,serial,2000,128,1,full,8.002e-07,1.450e-04,1.192e-04,OK,0.308
+### 10:25:50 blocks serial n=4000 b=128 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=4000,block=128,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=3,warmup=1,verify=full,gen_s=0.0551,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,4000,128,1,1,1,1,1,1,0,4.258087,30.060,4.258086,0.000000,4.258086,0.000000
+RESULT,blocks,serial,4000,128,1,1,1,1,1,1,1,4.254259,30.087,4.254258,0.000000,4.254258,0.000000
+RESULT,blocks,serial,4000,128,1,1,1,1,1,1,2,4.253830,30.091,4.253829,0.000000,4.253829,0.000000
+VERIFY,blocks,serial,4000,128,1,full,1.133e-06,3.782e-04,2.384e-04,OK,2.309
+### 10:26:10 blocks serial n=2000 b=256 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=2000,block=256,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0148,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,2000,256,1,1,1,1,1,1,0,0.497494,32.161,0.497494,0.000000,0.497494,0.000000
+RESULT,blocks,serial,2000,256,1,1,1,1,1,1,1,0.497412,32.167,0.497411,0.000000,0.497411,0.000000
+RESULT,blocks,serial,2000,256,1,1,1,1,1,1,2,0.499051,32.061,0.499050,0.000000,0.499050,0.000000
+RESULT,blocks,serial,2000,256,1,1,1,1,1,1,3,0.497581,32.156,0.497581,0.000000,0.497581,0.000000
+RESULT,blocks,serial,2000,256,1,1,1,1,1,1,4,0.497380,32.169,0.497380,0.000000,0.497380,0.000000
+VERIFY,blocks,serial,2000,256,1,full,8.002e-07,1.450e-04,1.192e-04,OK,0.309
+### 10:26:13 blocks serial n=4000 b=256 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=4000,block=256,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=3,warmup=1,verify=full,gen_s=0.0549,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,4000,256,1,1,1,1,1,1,0,3.906544,32.766,3.906543,0.000000,3.906543,0.000000
+RESULT,blocks,serial,4000,256,1,1,1,1,1,1,1,3.906119,32.769,3.906119,0.000000,3.906119,0.000000
+RESULT,blocks,serial,4000,256,1,1,1,1,1,1,2,3.905269,32.776,3.905269,0.000000,3.905269,0.000000
+VERIFY,blocks,serial,4000,256,1,full,1.133e-06,3.782e-04,2.384e-04,OK,2.308
+### 10:26:32 blocks serial n=2000 b=512 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=2000,block=512,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0143,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,2000,512,1,1,1,1,1,1,0,0.717910,22.287,0.717910,0.000000,0.717910,0.000000
+RESULT,blocks,serial,2000,512,1,1,1,1,1,1,1,0.719594,22.235,0.719592,0.000000,0.719592,0.000000
+RESULT,blocks,serial,2000,512,1,1,1,1,1,1,2,0.718203,22.278,0.718203,0.000000,0.718203,0.000000
+RESULT,blocks,serial,2000,512,1,1,1,1,1,1,3,0.718361,22.273,0.718360,0.000000,0.718360,0.000000
+RESULT,blocks,serial,2000,512,1,1,1,1,1,1,4,0.718752,22.261,0.718752,0.000000,0.718752,0.000000
+VERIFY,blocks,serial,2000,512,1,full,8.002e-07,1.450e-04,1.192e-04,OK,0.308
+### 10:26:37 blocks serial n=4000 b=512 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=serial,n=4000,block=512,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=3,warmup=1,verify=full,gen_s=0.0549,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,serial,4000,512,1,1,1,1,1,1,0,5.761983,22.215,5.761982,0.000000,5.761982,0.000000
+RESULT,blocks,serial,4000,512,1,1,1,1,1,1,1,5.769691,22.185,5.769690,0.000000,5.769690,0.000000
+RESULT,blocks,serial,4000,512,1,1,1,1,1,1,2,5.765077,22.203,5.765076,0.000000,5.765076,0.000000
+VERIFY,blocks,serial,4000,512,1,full,1.133e-06,3.782e-04,2.384e-04,OK,2.311
+### 10:27:03 blocks mpi n=4000 b=16 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=mpi,n=4000,block=16,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0018,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,mpi,4000,16,48,8,6,48,1,1,0,0.382557,334.590,0.209817,0.191211,0.198525,0.183976
+RESULT,blocks,mpi,4000,16,48,8,6,48,1,1,1,0.371680,344.382,0.210629,0.180425,0.198959,0.172563
+RESULT,blocks,mpi,4000,16,48,8,6,48,1,1,2,0.371796,344.275,0.210731,0.180358,0.199040,0.172641
+RESULT,blocks,mpi,4000,16,48,8,6,48,1,1,3,0.370559,345.424,0.210964,0.178970,0.199283,0.171162
+RESULT,blocks,mpi,4000,16,48,8,6,48,1,1,4,0.378676,338.020,0.211002,0.187194,0.199060,0.179554
+VERIFY,blocks,mpi,4000,16,48,full,1.133e-06,3.782e-04,2.384e-04,OK,2.355
+### 10:27:14 blocks blas n=4000 b=16 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=16,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0018,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,16,48,8,6,48,1,1,0,0.181410,705.582,0.055270,0.134566,0.050223,0.131130
+RESULT,blocks,blas,4000,16,48,8,6,48,1,1,1,0.108427,1180.513,0.046840,0.065998,0.044812,0.063511
+RESULT,blocks,blas,4000,16,48,8,6,48,1,1,2,0.093023,1376.005,0.039906,0.054609,0.039279,0.053651
+RESULT,blocks,blas,4000,16,48,8,6,48,1,1,3,0.091771,1394.782,0.039178,0.053958,0.038570,0.053108
+RESULT,blocks,blas,4000,16,48,8,6,48,1,1,4,0.091612,1397.191,0.039384,0.054057,0.038548,0.053025
+VERIFY,blocks,blas,4000,16,48,full,2.988e-07,9.468e-05,2.384e-04,OK,2.353
+### 10:27:23 blocks blas n=4000 b=16 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=16,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0549,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,16,1,1,1,1,1,1,0,1.700719,75.262,1.689458,0.011203,1.689458,0.011203
+RESULT,blocks,blas,4000,16,1,1,1,1,1,1,1,1.700332,75.279,1.689180,0.011096,1.689180,0.011096
+RESULT,blocks,blas,4000,16,1,1,1,1,1,1,2,1.700449,75.274,1.689343,0.011050,1.689343,0.011050
+RESULT,blocks,blas,4000,16,1,1,1,1,1,1,3,1.699796,75.303,1.688972,0.010765,1.688972,0.010765
+RESULT,blocks,blas,4000,16,1,1,1,1,1,1,4,1.700262,75.283,1.689578,0.010626,1.689578,0.010626
+VERIFY,blocks,blas,4000,16,1,full,2.948e-07,9.150e-05,2.384e-04,OK,2.315
+### 10:27:36 blocks mpi n=4000 b=32 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=mpi,n=4000,block=32,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0020,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,mpi,4000,32,48,8,6,48,1,1,0,0.314382,407.148,0.151403,0.174306,0.145799,0.168467
+RESULT,blocks,mpi,4000,32,48,8,6,48,1,1,1,0.347639,368.198,0.149986,0.206710,0.145952,0.201427
+RESULT,blocks,mpi,4000,32,48,8,6,48,1,1,2,0.323024,396.256,0.150061,0.182552,0.145611,0.177218
+RESULT,blocks,mpi,4000,32,48,8,6,48,1,1,3,0.321436,398.212,0.150410,0.181361,0.145694,0.175607
+RESULT,blocks,mpi,4000,32,48,8,6,48,1,1,4,0.317982,402.539,0.150635,0.177688,0.145747,0.172118
+VERIFY,blocks,mpi,4000,32,48,full,1.133e-06,3.782e-04,2.384e-04,OK,2.351
+### 10:27:45 blocks blas n=4000 b=32 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=32,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0020,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,32,48,8,6,48,1,1,0,0.128925,992.825,0.040890,0.090217,0.039739,0.089114
+RESULT,blocks,blas,4000,32,48,8,6,48,1,1,1,0.100545,1273.068,0.037084,0.065654,0.035933,0.064486
+RESULT,blocks,blas,4000,32,48,8,6,48,1,1,2,0.086867,1473.522,0.034869,0.053407,0.034140,0.052655
+RESULT,blocks,blas,4000,32,48,8,6,48,1,1,3,0.087062,1470.211,0.035540,0.053888,0.034395,0.052572
+RESULT,blocks,blas,4000,32,48,8,6,48,1,1,4,0.087179,1468.236,0.036103,0.054007,0.034674,0.052428
+VERIFY,blocks,blas,4000,32,48,full,2.328e-07,5.995e-05,2.384e-04,OK,2.355
+### 10:27:53 blocks blas n=4000 b=32 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=32,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0553,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,32,1,1,1,1,1,1,0,1.298755,98.556,1.288938,0.009792,1.288938,0.009792
+RESULT,blocks,blas,4000,32,1,1,1,1,1,1,1,1.298146,98.602,1.288188,0.009940,1.288188,0.009940
+RESULT,blocks,blas,4000,32,1,1,1,1,1,1,2,1.298052,98.609,1.288299,0.009734,1.288299,0.009734
+RESULT,blocks,blas,4000,32,1,1,1,1,1,1,3,1.298828,98.550,1.289094,0.009714,1.289094,0.009714
+RESULT,blocks,blas,4000,32,1,1,1,1,1,1,4,1.298891,98.546,1.289395,0.009477,1.289395,0.009477
+VERIFY,blocks,blas,4000,32,1,full,2.275e-07,6.976e-05,2.384e-04,OK,2.308
+### 10:28:04 blocks mpi n=4000 b=64 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=mpi,n=4000,block=64,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0018,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,mpi,4000,64,48,8,6,48,1,1,0,0.268946,475.932,0.116469,0.163373,0.111793,0.156918
+RESULT,blocks,mpi,4000,64,48,8,6,48,1,1,1,0.277077,461.966,0.116593,0.171275,0.112341,0.164442
+RESULT,blocks,mpi,4000,64,48,8,6,48,1,1,2,0.269576,474.819,0.116009,0.163446,0.112230,0.157049
+RESULT,blocks,mpi,4000,64,48,8,6,48,1,1,3,0.289364,442.349,0.116357,0.180706,0.113411,0.175443
+RESULT,blocks,mpi,4000,64,48,8,6,48,1,1,4,0.283356,451.729,0.116021,0.175185,0.113066,0.170003
+VERIFY,blocks,mpi,4000,64,48,full,1.133e-06,3.782e-04,2.384e-04,OK,2.351
+### 10:28:13 blocks blas n=4000 b=64 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=64,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0021,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,64,48,8,6,48,1,1,0,0.086356,1482.235,0.033210,0.055330,0.031965,0.054307
+RESULT,blocks,blas,4000,64,48,8,6,48,1,1,1,0.074831,1710.517,0.032108,0.043893,0.031465,0.043240
+RESULT,blocks,blas,4000,64,48,8,6,48,1,1,2,0.062456,2049.448,0.032141,0.031599,0.031499,0.030838
+RESULT,blocks,blas,4000,64,48,8,6,48,1,1,3,0.074323,1722.205,0.032212,0.043582,0.031358,0.042876
+RESULT,blocks,blas,4000,64,48,8,6,48,1,1,4,0.078187,1637.105,0.032595,0.047944,0.031309,0.046763
+VERIFY,blocks,blas,4000,64,48,full,2.075e-07,4.461e-05,2.384e-04,OK,2.359
+### 10:28:20 blocks blas n=4000 b=64 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=64,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0549,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,64,1,1,1,1,1,1,0,1.173920,109.036,1.162310,0.011592,1.162310,0.011592
+RESULT,blocks,blas,4000,64,1,1,1,1,1,1,1,1.174050,109.024,1.162312,0.011724,1.162312,0.011724
+RESULT,blocks,blas,4000,64,1,1,1,1,1,1,2,1.173368,109.088,1.161718,0.011636,1.161718,0.011636
+RESULT,blocks,blas,4000,64,1,1,1,1,1,1,3,1.173360,109.088,1.161852,0.011492,1.161852,0.011492
+RESULT,blocks,blas,4000,64,1,1,1,1,1,1,4,1.174158,109.014,1.162496,0.011647,1.162496,0.011647
+VERIFY,blocks,blas,4000,64,1,full,2.047e-07,4.447e-05,2.384e-04,OK,2.313
+### 10:28:30 blocks mpi n=4000 b=128 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=mpi,n=4000,block=128,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0020,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,mpi,4000,128,48,8,6,48,1,1,0,0.189688,674.794,0.127904,0.078593,0.121055,0.068164
+RESULT,blocks,mpi,4000,128,48,8,6,48,1,1,1,0.175140,730.842,0.128924,0.063229,0.121993,0.052688
+RESULT,blocks,mpi,4000,128,48,8,6,48,1,1,2,0.182729,700.491,0.128487,0.070804,0.122004,0.060252
+RESULT,blocks,mpi,4000,128,48,8,6,48,1,1,3,0.206293,620.477,0.128116,0.091911,0.122519,0.083315
+RESULT,blocks,mpi,4000,128,48,8,6,48,1,1,4,0.188434,679.282,0.128160,0.077681,0.121075,0.066961
+VERIFY,blocks,mpi,4000,128,48,full,1.133e-06,3.782e-04,2.384e-04,OK,2.324
+### 10:28:38 blocks blas n=4000 b=128 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=128,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0018,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,128,48,8,6,48,1,1,0,0.074235,1724.260,0.031252,0.044918,0.030198,0.043914
+RESULT,blocks,blas,4000,128,48,8,6,48,1,1,1,0.057941,2209.160,0.030672,0.028643,0.029996,0.027780
+RESULT,blocks,blas,4000,128,48,8,6,48,1,1,2,0.068053,1880.874,0.030581,0.039008,0.029756,0.038125
+RESULT,blocks,blas,4000,128,48,8,6,48,1,1,3,0.059232,2160.987,0.030506,0.029855,0.029932,0.029159
+RESULT,blocks,blas,4000,128,48,8,6,48,1,1,4,0.065083,1966.732,0.030811,0.036226,0.029900,0.035015
+VERIFY,blocks,blas,4000,128,48,full,2.248e-07,3.654e-05,2.384e-04,OK,2.333
+### 10:28:45 blocks blas n=4000 b=128 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=128,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0549,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,128,1,1,1,1,1,1,0,1.123125,113.968,1.109911,0.013204,1.109911,0.013204
+RESULT,blocks,blas,4000,128,1,1,1,1,1,1,1,1.122857,113.995,1.109967,0.012885,1.109967,0.012885
+RESULT,blocks,blas,4000,128,1,1,1,1,1,1,2,1.122282,114.053,1.109001,0.013270,1.109001,0.013270
+RESULT,blocks,blas,4000,128,1,1,1,1,1,1,3,1.123135,113.967,1.110007,0.013123,1.110007,0.013123
+RESULT,blocks,blas,4000,128,1,1,1,1,1,1,4,1.121280,114.155,1.108809,0.012467,1.108809,0.012467
+VERIFY,blocks,blas,4000,128,1,full,2.278e-07,3.717e-05,2.384e-04,OK,2.309
+### 10:28:55 blocks mpi n=4000 b=256 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=mpi,n=4000,block=256,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0022,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,mpi,4000,256,48,8,6,48,1,1,0,0.227901,561.647,0.157336,0.100344,0.140601,0.085446
+RESULT,blocks,mpi,4000,256,48,8,6,48,1,1,1,0.194394,658.458,0.148554,0.072976,0.132839,0.059397
+RESULT,blocks,mpi,4000,256,48,8,6,48,1,1,2,0.226973,563.944,0.152451,0.099765,0.135452,0.089847
+RESULT,blocks,mpi,4000,256,48,8,6,48,1,1,3,0.201636,634.806,0.149074,0.080176,0.132038,0.068095
+RESULT,blocks,mpi,4000,256,48,8,6,48,1,1,4,0.204146,627.002,0.150040,0.078699,0.133244,0.069375
+VERIFY,blocks,mpi,4000,256,48,full,1.133e-06,3.782e-04,2.384e-04,OK,2.335
+### 10:29:03 blocks blas n=4000 b=256 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=256,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0018,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,256,48,8,6,48,1,1,0,0.076590,1671.239,0.031979,0.047777,0.029791,0.046472
+RESULT,blocks,blas,4000,256,48,8,6,48,1,1,1,0.068518,1868.119,0.030483,0.040240,0.029070,0.039245
+RESULT,blocks,blas,4000,256,48,8,6,48,1,1,2,0.058617,2183.662,0.030261,0.030046,0.029299,0.029119
+RESULT,blocks,blas,4000,256,48,8,6,48,1,1,3,0.070587,1813.367,0.031218,0.041020,0.029952,0.039288
+RESULT,blocks,blas,4000,256,48,8,6,48,1,1,4,0.066015,1938.967,0.030358,0.037264,0.029383,0.036389
+VERIFY,blocks,blas,4000,256,48,full,2.797e-07,4.220e-05,2.384e-04,OK,2.350
+### 10:29:11 blocks blas n=4000 b=256 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=256,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0553,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,256,1,1,1,1,1,1,0,1.097511,116.628,1.084530,0.012975,1.084530,0.012975
+RESULT,blocks,blas,4000,256,1,1,1,1,1,1,1,1.097993,116.576,1.084649,0.013340,1.084649,0.013340
+RESULT,blocks,blas,4000,256,1,1,1,1,1,1,2,1.098048,116.570,1.085059,0.012984,1.085059,0.012984
+RESULT,blocks,blas,4000,256,1,1,1,1,1,1,3,1.095475,116.844,1.082906,0.012565,1.082906,0.012565
+RESULT,blocks,blas,4000,256,1,1,1,1,1,1,4,1.097382,116.641,1.084093,0.013284,1.084093,0.013284
+VERIFY,blocks,blas,4000,256,1,full,2.935e-07,4.077e-05,2.384e-04,OK,2.314
+### 10:29:21 blocks mpi n=4000 b=512 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=mpi,n=4000,block=512,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0020,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,mpi,4000,512,48,8,6,48,1,1,0,0.221413,578.105,0.167125,0.070650,0.158195,0.061900
+RESULT,blocks,mpi,4000,512,48,8,6,48,1,1,1,0.211276,605.844,0.163244,0.060705,0.155858,0.053821
+RESULT,blocks,mpi,4000,512,48,8,6,48,1,1,2,0.218788,585.041,0.165110,0.064708,0.158917,0.058424
+RESULT,blocks,mpi,4000,512,48,8,6,48,1,1,3,0.286166,447.293,0.216397,0.134479,0.158068,0.126092
+RESULT,blocks,mpi,4000,512,48,8,6,48,1,1,4,0.225376,567.940,0.163331,0.069710,0.158706,0.064451
+VERIFY,blocks,mpi,4000,512,48,full,1.133e-06,3.782e-04,2.384e-04,OK,2.340
+### 10:29:29 blocks blas n=4000 b=512 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=512,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0018,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,512,48,8,6,48,1,1,0,0.072931,1755.081,0.031528,0.044028,0.029883,0.042553
+RESULT,blocks,blas,4000,512,48,8,6,48,1,1,1,0.055011,2326.819,0.030372,0.025941,0.029566,0.025065
+RESULT,blocks,blas,4000,512,48,8,6,48,1,1,2,0.062402,2051.210,0.030889,0.032622,0.030127,0.031426
+RESULT,blocks,blas,4000,512,48,8,6,48,1,1,3,0.069981,1829.056,0.030945,0.040780,0.029619,0.039619
+RESULT,blocks,blas,4000,512,48,8,6,48,1,1,4,0.070060,1827.011,0.031056,0.041443,0.029798,0.039865
+VERIFY,blocks,blas,4000,512,48,full,2.705e-07,3.928e-05,2.384e-04,OK,2.331
+### 10:29:35 blocks blas n=4000 b=512 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=512,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0555,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,512,1,1,1,1,1,1,0,1.099009,116.469,1.089435,0.009567,1.089435,0.009567
+RESULT,blocks,blas,4000,512,1,1,1,1,1,1,1,1.098665,116.505,1.088481,0.010179,1.088481,0.010179
+RESULT,blocks,blas,4000,512,1,1,1,1,1,1,2,1.098829,116.488,1.089082,0.009742,1.089082,0.009742
+RESULT,blocks,blas,4000,512,1,1,1,1,1,1,3,1.097145,116.666,1.087619,0.009525,1.087619,0.009525
+RESULT,blocks,blas,4000,512,1,1,1,1,1,1,4,1.099192,116.449,1.089573,0.009615,1.089573,0.009615
+VERIFY,blocks,blas,4000,512,1,full,2.928e-07,4.077e-05,2.384e-04,OK,2.310
+### 10:29:45 blocks mpi n=4000 b=1024 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=mpi,n=4000,block=1024,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0024,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,mpi,4000,1024,48,8,6,48,1,1,0,0.193075,662.956,0.143824,0.062559,0.135965,0.055777
+RESULT,blocks,mpi,4000,1024,48,8,6,48,1,1,1,0.193101,662.864,0.142701,0.061556,0.136533,0.055236
+RESULT,blocks,mpi,4000,1024,48,8,6,48,1,1,2,0.189914,673.991,0.143287,0.057738,0.136865,0.051281
+RESULT,blocks,mpi,4000,1024,48,8,6,48,1,1,3,0.185031,691.776,0.140675,0.054648,0.135346,0.048718
+RESULT,blocks,mpi,4000,1024,48,8,6,48,1,1,4,0.193200,662.525,0.142473,0.064067,0.136528,0.055595
+VERIFY,blocks,mpi,4000,1024,48,full,1.133e-06,3.782e-04,2.384e-04,OK,2.333
+### 10:29:53 blocks blas n=4000 b=1024 nodes=1 ppn=48 np=48 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=1024,procs=48,grid=8x6,nodes=48,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0018,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,1024,48,8,6,48,1,1,0,0.089930,1423.336,0.033367,0.060695,0.030494,0.058608
+RESULT,blocks,blas,4000,1024,48,8,6,48,1,1,1,0.071916,1779.860,0.031035,0.043142,0.029770,0.041737
+RESULT,blocks,blas,4000,1024,48,8,6,48,1,1,2,0.055222,2317.934,0.030698,0.026092,0.029738,0.025099
+RESULT,blocks,blas,4000,1024,48,8,6,48,1,1,3,0.061973,2065.407,0.031336,0.032279,0.030177,0.031156
+RESULT,blocks,blas,4000,1024,48,8,6,48,1,1,4,0.058362,2193.203,0.030400,0.029143,0.029608,0.028359
+VERIFY,blocks,blas,4000,1024,48,full,2.705e-07,3.928e-05,2.384e-04,OK,2.338
+### 10:29:59 blocks blas n=4000 b=1024 nodes=1 ppn=1 np=1 threads=1
+INFO,tag=blocks,version=blas,n=4000,block=1024,procs=1,grid=1x1,nodes=1,ppn=1,blas_threads=1,cores_per_proc=1-1,reps=5,warmup=1,verify=full,gen_s=0.0550,openblas=OpenBLAS 0.3.34 DYNAMIC_ARCH NO_AFFINITY USE_LOCKING Zen MAX_THREADS=512
+HEADER,tag,version,n,block,procs,pr,pc,nodes,ppn,threads,rep,time_s,gflops,comp_max_s,comm_max_s,comp_avg_s,comm_avg_s
+RESULT,blocks,blas,4000,1024,1,1,1,1,1,1,0,1.097678,116.610,1.087179,0.010495,1.087179,0.010495
+RESULT,blocks,blas,4000,1024,1,1,1,1,1,1,1,1.098321,116.542,1.086423,0.011895,1.086423,0.011895
+RESULT,blocks,blas,4000,1024,1,1,1,1,1,1,2,1.097477,116.631,1.087419,0.010055,1.087419,0.010055
+RESULT,blocks,blas,4000,1024,1,1,1,1,1,1,3,1.096769,116.706,1.086935,0.009833,1.086935,0.009833
+RESULT,blocks,blas,4000,1024,1,1,1,1,1,1,4,1.098206,116.554,1.087957,0.010247,1.087957,0.010247
+VERIFY,blocks,blas,4000,1024,1,full,3.074e-07,4.274e-05,2.384e-04,OK,2.311

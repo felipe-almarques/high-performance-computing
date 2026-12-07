@@ -1,0 +1,61 @@
+# -----------------------------------------------------------------------------
+# Ambiente Spack da Atividade 2 - MPICH (CH4 + UCX), OpenBLAS e CMake
+#
+#   Spack:        v1.2.2 (mesmo clone da Atividade 1)
+#   MPICH/UCX:    mesmas especificações da Atividade 1 (reaproveitadas do store)
+#   OpenBLAS:     0.3.34 (última estável), threads=pthreads: o número de threads
+#                 é definido explicitamente pelo programa (openblas_set_num_threads)
+#                 e por OPENBLAS_NUM_THREADS
+#   Compilador:   GCC 8.5.0 do sistema; alvo zen (-march=znver1)
+#
+# O spack.lock gerado ao concretizar contém a especificação concreta completa.
+# -----------------------------------------------------------------------------
+spack:
+  specs:
+  - mpich@5.0.2 device=ch4 netmod=ucx pmi=default +hydra +romio ~fortran ~cuda ~rocm ~slurm ~verbs ~xpmem %gcc
+  - ucx@1.23.0 +verbs +rc +ud +dc +mlx5_dv +ib_hw_tm +dm +rdmacm +cma +optimizations ~logging ~debug ~assertions ~parameter_checking ~thread_multiple ~cuda ~knem ~xpmem ~gdrcopy %gcc
+  - openblas@0.3.34 threads=pthreads ~ilp64 +locking +dynamic_dispatch %gcc
+  - cmake@3.31
+
+  repos:
+    ativ1: $env/repo/spack_repo/ativ1
+    builtin:
+      git: https://github.com/spack/spack-packages.git
+      commit: ddbf8301d314a84c323d1f7bc926fcd416abd3ab
+
+  concretizer:
+    unify: true
+    reuse: true          # reaproveita MPICH/UCX/CMake já instalados na Atividade 1
+
+  config:
+    build_jobs: 16
+
+  packages:
+    all:
+      require: [target=zen]
+    rdma-core:
+      require: ['@48.0 ~pyverbs ~man_pages ~static build_type=Release']
+    c:
+      require: [gcc]
+    cxx:
+      require: [gcc]
+    fortran:
+      require: [gcc]
+    mpi:
+      require: [mpich]
+    blas:
+      require: [openblas]
+    lapack:
+      require: [openblas]
+    gcc:
+      externals:
+      - spec: gcc@8.5.0 languages:='c,c++,fortran'
+        prefix: /usr
+        extra_attributes:
+          compilers:
+            c: /usr/bin/gcc
+            cxx: /usr/bin/g++
+            fortran: /usr/bin/gfortran
+      buildable: false
+
+  view: true

@@ -1,0 +1,5 @@
+# verifica a distribuição dos processos (campos nodes/ppn do programa)
+layout  mpi      2000   128  1  48   1  3 full
+layout  mpi      2000   128  2  24   1  3 full
+layout  mpi      2000   128  4  12   1  3 full
+layout  blas     2000   256  4  48   1  3 full

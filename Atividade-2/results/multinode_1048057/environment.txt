@@ -1,0 +1,21 @@
+job=1048057.ada queue=parexp nodes=adano72 adano73 adano74 adano76 plan=plans/multinode.txt
+date=2026-12-07T10:31:03-03:00 UCX_NET_DEVICES=mlx5_0:1
+MPICH Version:      5.0.2
+MPICH Release date: Fri Sep 25 20:45:26 UTC 2026
+MPICH ABI:          18:2:6
+==> In environment /home/lovelace/proj/proj1164/f236106/hpc-ativ2/spack (4 root specs)
+[+] bgydubj cmake@3.31
+[+] mk5w3i7 mpich@5.0.2~cuda~fortran+hydra~rocm+romio~slurm~verbs~xpmem device=ch4 netmod=ucx pmi=default
+[+] sbkn5nc openblas@0.3.34+dynamic_dispatch~ilp64+locking threads=pthreads
+[+] le33nh5 ucx@1.23.0~assertions+cma~cuda+dc~debug+dm~gdrcopy+ib_hw_tm~knem~logging+mlx5_dv+optimizations~parameter_checking+rc+rdmacm~thread_multiple+ud+verbs~xpmem
+
+-- linux-almalinux8-zen / %c,cxx,fortran=gcc@8.5.0 --------------
+sbkn5nc openblas@0.3.34~bignuma~consistent_fpcsr+dynamic_dispatch+fortran~ilp64+locking+pic+shared~static build_system=makefile max_num_threads=512 patches:=7cf59b4,b047da5,cea51fd,e192335 symbol_suffix=none threads=pthreads
+
+-- linux-almalinux8-zen / %c,cxx=gcc@8.5.0 ----------------------
+mk5w3i7 mpich@5.0.2~argobots~cuda~fortran~hcoll+hwloc+hydra~level_zero+libxml2~mpi5-abi+pci~rocm+romio~slurm~vci~verbs+wrapperrpath~xpmem build_system=autotools datatype-engine=auto device=ch4 netmod=ucx pmi=default
+--- nós
+adano72 AMD EPYC 7443 24-Core Processor 1 cpus
+adano73 AMD EPYC 7443 24-Core Processor 1 cpus
+adano76 AMD EPYC 7443 24-Core Processor 1 cpus
+adano74 AMD EPYC 7443 24-Core Processor 1 cpus

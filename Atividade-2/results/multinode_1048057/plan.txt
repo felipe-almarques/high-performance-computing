@@ -1,0 +1,44 @@
+# tag  versão  N  bloco  nós  procs/nó  threads  reps  verificação
+# mesmo número de processos em mais nós (comparar com 1 nó x 48 do plano 1node)
+nodes   mpi      2000   128  2  24   1 10 full
+nodes   mpi      2000   128  4  12   1 10 full
+nodes   mpi      2000   128  4  24   1 10 full
+nodes   mpi      4000   128  2  24   1 10 full
+nodes   mpi      4000   128  4  12   1 10 full
+nodes   mpi      4000   128  4  24   1 10 full
+nodes   mpi      6000   128  2  24   1 10 full
+nodes   mpi      6000   128  4  12   1 10 full
+nodes   mpi      6000   128  4  24   1 10 full
+nodes   blas     2000   256  2  24   1 10 full
+nodes   blas     2000   256  4  12   1 10 full
+nodes   blas     2000   256  4  24   1 10 full
+nodes   blas     4000   256  2  24   1 10 full
+nodes   blas     4000   256  4  12   1 10 full
+nodes   blas     4000   256  4  24   1 10 full
+nodes   blas     6000   256  2  24   1 10 full
+nodes   blas     6000   256  4  12   1 10 full
+nodes   blas     6000   256  4  24   1 10 full
+# escalabilidade forte em 2-4 nós (48 processos por nó)
+multi   mpi      2000   128  2  48   1 10 full
+multi   mpi      2000   128  3  48   1 10 full
+multi   mpi      2000   128  4  48   1 10 full
+multi   mpi      4000   128  2  48   1 10 full
+multi   mpi      4000   128  3  48   1 10 full
+multi   mpi      4000   128  4  48   1 10 full
+multi   mpi      6000   128  2  48   1 10 full
+multi   mpi      6000   128  3  48   1 10 full
+multi   mpi      6000   128  4  48   1 10 full
+multi   blas     2000   256  2  48   1 10 full
+multi   blas     2000   256  3  48   1 10 full
+multi   blas     2000   256  4  48   1 10 full
+multi   blas     4000   256  2  48   1 10 full
+multi   blas     4000   256  3  48   1 10 full
+multi   blas     4000   256  4  48   1 10 full
+multi   blas     6000   256  2  48   1 10 full
+multi   blas     6000   256  3  48   1 10 full
+multi   blas     6000   256  4  48   1 10 full
+# escalabilidade fraca (2-4 nós)
+weak    mpi     13736   128  2  48   1 10 freivalds
+weak    mpi     17304   128  4  48   1 10 freivalds
+weak    blas    18312   256  2  48   1 10 freivalds
+weak    blas    23072   256  4  48   1 10 freivalds

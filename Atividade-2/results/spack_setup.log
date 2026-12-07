@@ -1,0 +1,104 @@
+spack: 1.2.2 (3e19345b6e12f5ff1b874f4059622fc6a1fd804a)
+[+] ativ1      v2.5    /home/lovelace/proj/proj1164/f236106/hpc-ativ2/spack/repo/spack_repo/ativ1
+[+] builtin    v2.2    /home/lovelace/proj/proj1164/f236106/.cache/spack-ativ1/package_repos/fncqgg4/repos/spack_repo/builtin
+==> Concretized 4 specs:
+[+]  bgydubj  cmake@3.31.12~doc+ncurses+ownlibs~qtgui build_system=generic build_type=Release platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  73xttsp      ^compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5 platform=linux os=almalinux8 target=zen
+[+]  fqxedrj      ^curl@8.23.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs:=shared,static tls:=openssl platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  hnhbaz2          ^nghttp2@1.71.0 build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  4ihoblv          ^openssl@4.1.0~docs+shared build_system=generic certs=mozilla platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  i5wrbkm              ^ca-certificates-mozilla@2026-10-20 build_system=generic platform=linux os=almalinux8 target=zen
+[e]  ccducu6      ^gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran' platform=linux os=almalinux8 target=zen
+[+]  35vk2ja      ^gcc-runtime@8.5.0 build_system=generic platform=linux os=almalinux8 target=zen
+[e]  idabrsw      ^glibc@2.28 build_system=autotools platform=linux os=almalinux8 target=zen
+[+]  lzzi35a      ^gmake@4.4.1~guile build_system=generic platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  jymzd55      ^ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  siwgl4k      ^zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  mk5w3i7  mpich@5.0.2~argobots~cuda~fortran~hcoll+hwloc+hydra~level_zero+libxml2~mpi5-abi+pci~rocm+romio~slurm~vci~verbs+wrapperrpath~xpmem build_system=autotools datatype-engine=auto device=ch4 netmod=ucx pmi=default platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  cihqex3      ^diffutils@3.12 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  3bwcnhm          ^libiconv@1.19.1 build_system=autotools libs:=shared,static platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  r4tgk2r      ^findutils@4.11.0 build_system=autotools patches:=440b954 platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  pxgm76h          ^gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  sdcppmt              ^tar@1.35 build_system=autotools patches:=85cb6b4 zip=pigz platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  yj43pt6                  ^pigz@2.8 build_system=makefile platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  mkkfpod      ^hwloc@2.16.0~cairo~cuda~gl~level_zero~libudev+libxml2~nvml~opencl+pci~rocm build_system=autotools libs:=shared,static platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  6vketl7      ^libpciaccess@0.17 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  4rcojo3          ^util-macros@1.20.2 build_system=autotools platform=linux os=almalinux8 target=zen
+[+]  ynkapa3      ^libxml2@2.15.4+pic~python+shared build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  efxoi2z          ^xz@5.8.4~pic build_system=autotools libs:=shared,static platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  ywcwk25      ^perl@5.44.0+cpanm+opcode+open+shared+threads build_system=generic platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  ojucdjw          ^berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches:=26090f4,b231fcc platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  rzt7v3y          ^bzip2@1.0.8~debug~pic+shared build_system=generic platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  zszdr7j          ^gdbm@1.26 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  dqb2rnz          ^less@710 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  q6qfzjo      ^pkgconf@3.0.10 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  fjlenoe      ^python@3.15.2+bz2+ctypes+curses+dbm~debug~freethreading+libxml2+lzma~optimizations+pic+pyexpat+pythoncmd+readline+shared+sqlite3+ssl~static~tests~tkinter+uuid+zlib+zstd build_system=generic platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  3ftiqbn          ^expat@2.11.0+libbsd+pic build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  kfo5utn              ^libbsd@0.12.2 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  3fyetlz                  ^libmd@1.3.0 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  33cjysd          ^libffi@3.8.2 build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  e3fhmbx          ^mpdecimal@2.5.1 build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  rvwl3kz          ^readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643 platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  m4uiw22          ^sqlite@3.54.1+column_metadata+fts+rtree build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  izdrb6n          ^util-linux-uuid@2.42.4 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  mi3ddjp          ^zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+ -   sbkn5nc  openblas@0.3.34~bignuma~consistent_fpcsr+dynamic_dispatch+fortran~ilp64+locking+pic+shared~static build_system=makefile max_num_threads=512 patches:=7cf59b4,b047da5,cea51fd,e192335 symbol_suffix=none threads=pthreads platform=linux os=almalinux8 target=zen %c,cxx,fortran=gcc@8.5.0
+[+]  le33nh5  ucx@1.23.0~assertions~backtrace_detail+cma~cuda+dc~debug+dm+examples~gdrcopy~gtest+ib_hw_tm~java~knem~logging+mlx5_dv+openmp+optimizations~parameter_checking+pic+rc+rdmacm~rocm~stats~thread_multiple~ucg+ud+verbs~vfs~xpmem~ze build_system=autotools libs:=shared,static opt=3 simd:=auto platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  vtzr22w      ^rdma-core@48.0~ipo~man_pages~pyverbs~static build_system=cmake build_type=Release generator=make patches:=4dec4ad platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  k6nenjj          ^libnl@3.3.0 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  u6sl5qh              ^bison@3.8.2~color build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  qj7pr6v              ^flex@2.7.11+lex~nls build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  xue4sxi              ^m4@1.4.21+sigsegv build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  vzzjgsk                  ^libsigsegv@2.16 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+
+==> Updating view at /home/lovelace/proj/proj1164/f236106/hpc-ativ2/spack/.spack-env/view
+[+]  bgydubj  [b   ]  cmake@3.31.12~doc+ncurses+ownlibs~qtgui build_system=generic build_type=Release platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  73xttsp  [b   ]      ^compiler-wrapper@1.1.0 build_system=generic patches:=043f0d5 platform=linux os=almalinux8 target=zen
+[+]  fqxedrj  [bl  ]      ^curl@8.23.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs:=shared,static tls:=openssl platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  hnhbaz2  [bl  ]          ^nghttp2@1.71.0 build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  4ihoblv  [bl  ]          ^openssl@4.1.0~docs+shared build_system=generic certs=mozilla platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  i5wrbkm  [b   ]              ^ca-certificates-mozilla@2026-10-20 build_system=generic platform=linux os=almalinux8 target=zen
+[e]  ccducu6  [b   ]      ^gcc@8.5.0+binutils+bootstrap+futex~graphite+libsanitizer~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran' platform=linux os=almalinux8 target=zen
+[+]  35vk2ja  [ l  ]      ^gcc-runtime@8.5.0 build_system=generic platform=linux os=almalinux8 target=zen
+[e]  idabrsw  [ l  ]      ^glibc@2.28 build_system=autotools platform=linux os=almalinux8 target=zen
+[+]  lzzi35a  [b r ]      ^gmake@4.4.1~guile build_system=generic platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  jymzd55  [bl  ]      ^ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches:=7a351bc platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  siwgl4k  [bl  ]      ^zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  mk5w3i7  [    ]  mpich@5.0.2~argobots~cuda~fortran~hcoll+hwloc+hydra~level_zero+libxml2~mpi5-abi+pci~rocm+romio~slurm~vci~verbs+wrapperrpath~xpmem build_system=autotools datatype-engine=auto device=ch4 netmod=ucx pmi=default platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  cihqex3  [b   ]      ^diffutils@3.12 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  3bwcnhm  [bl  ]          ^libiconv@1.19.1 build_system=autotools libs:=shared,static platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  r4tgk2r  [b   ]      ^findutils@4.11.0 build_system=autotools patches:=440b954 platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  pxgm76h  [bl  ]          ^gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  sdcppmt  [  r ]              ^tar@1.35 build_system=autotools patches:=85cb6b4 zip=pigz platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  yj43pt6  [  r ]                  ^pigz@2.8 build_system=makefile platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  mkkfpod  [bl  ]      ^hwloc@2.16.0~cairo~cuda~gl~level_zero~libudev+libxml2~nvml~opencl+pci~rocm build_system=autotools libs:=shared,static platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  6vketl7  [bl  ]      ^libpciaccess@0.17 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  4rcojo3  [b   ]          ^util-macros@1.20.2 build_system=autotools platform=linux os=almalinux8 target=zen
+[+]  ynkapa3  [bl  ]      ^libxml2@2.15.4+pic~python+shared build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  efxoi2z  [blr ]          ^xz@5.8.4~pic build_system=autotools libs:=shared,static platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  ywcwk25  [b r ]      ^perl@5.44.0+cpanm+opcode+open+shared+threads build_system=generic platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  ojucdjw  [bl  ]          ^berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches:=26090f4,b231fcc platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  rzt7v3y  [blr ]          ^bzip2@1.0.8~debug~pic+shared build_system=generic platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  zszdr7j  [bl  ]          ^gdbm@1.26 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  dqb2rnz  [  r ]          ^less@710 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  q6qfzjo  [b   ]      ^pkgconf@3.0.10 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  fjlenoe  [b   ]      ^python@3.15.2+bz2+ctypes+curses+dbm~debug~freethreading+libxml2+lzma~optimizations+pic+pyexpat+pythoncmd+readline+shared+sqlite3+ssl~static~tests~tkinter+uuid+zlib+zstd build_system=generic platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  3ftiqbn  [bl  ]          ^expat@2.11.0+libbsd+pic build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  kfo5utn  [bl  ]              ^libbsd@0.12.2 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  3fyetlz  [bl  ]                  ^libmd@1.3.0 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  33cjysd  [bl  ]          ^libffi@3.8.2 build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  e3fhmbx  [bl  ]          ^mpdecimal@2.5.1 build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  rvwl3kz  [bl  ]          ^readline@8.3 build_system=autotools patches:=21f0a03,72dee13,e273643 platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  m4uiw22  [bl  ]          ^sqlite@3.54.1+column_metadata+fts+rtree build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  izdrb6n  [bl  ]          ^util-linux-uuid@2.42.4 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  mi3ddjp  [blr ]          ^zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+ -   sbkn5nc  [    ]  openblas@0.3.34~bignuma~consistent_fpcsr+dynamic_dispatch+fortran~ilp64+locking+pic+shared~static build_system=makefile max_num_threads=512 patches:=7cf59b4,b047da5,cea51fd,e192335 symbol_suffix=none threads=pthreads platform=linux os=almalinux8 target=zen %c,cxx,fortran=gcc@8.5.0
+[+]  le33nh5  [bl  ]  ucx@1.23.0~assertions~backtrace_detail+cma~cuda+dc~debug+dm+examples~gdrcopy~gtest+ib_hw_tm~java~knem~logging+mlx5_dv+openmp+optimizations~parameter_checking+pic+rc+rdmacm~rocm~stats~thread_multiple~ucg+ud+verbs~vfs~xpmem~ze build_system=autotools libs:=shared,static opt=3 simd:=auto platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  vtzr22w  [bl  ]      ^rdma-core@48.0~ipo~man_pages~pyverbs~static build_system=cmake build_type=Release generator=make patches:=4dec4ad platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  k6nenjj  [bl  ]          ^libnl@3.3.0 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+[+]  u6sl5qh  [b   ]              ^bison@3.8.2~color build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  qj7pr6v  [b   ]              ^flex@2.7.11+lex~nls build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  xue4sxi  [b r ]              ^m4@1.4.21+sigsegv build_system=autotools platform=linux os=almalinux8 target=zen %c,cxx=gcc@8.5.0
+[+]  vzzjgsk  [bl  ]                  ^libsigsegv@2.16 build_system=autotools platform=linux os=almalinux8 target=zen %c=gcc@8.5.0
+
+OK. Próximo passo: qsub pbs/spack_install.pbs

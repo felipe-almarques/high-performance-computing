@@ -1,0 +1,5 @@
+tag,version,n,block,procs,mode,err_rel,err_max,tol,status,verify_s
+layout,mpi,2000,128,48,full,8.002e-07,1.450e-04,1.192e-04,OK,0.329
+layout,mpi,2000,128,48,full,8.002e-07,1.450e-04,1.192e-04,OK,0.324
+layout,mpi,2000,128,48,full,8.002e-07,1.450e-04,1.192e-04,OK,0.323
+layout,blas,2000,256,192,full,1.991e-07,2.111e-05,1.192e-04,OK,0.373
