@@ -1,0 +1,27 @@
+job=1048125.ada queue=parexp host=adano73 plan=plans/cpu.txt
+date=2026-12-07T12:09:02-03:00
+AlmaLinux release 8.10 (Cerulean Leopard)
+4.18.0-553.150.1.el8_10.x86_64
+gcc (Spack GCC) 12.2.0
+cmake version 3.31.8
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+CPU(s):              48
+Core(s) per socket:  24
+Socket(s):           2
+NUMA node(s):        8
+Model name:          AMD EPYC 7443 24-Core Processor
+CPU MHz:             2844.591
+L2 cache:            512K
+L3 cache:            32768K
+NUMA node0 CPU(s):   0-5
+NUMA node1 CPU(s):   6-11
+NUMA node2 CPU(s):   12-17
+NUMA node3 CPU(s):   18-23
+NUMA node4 CPU(s):   24-29
+NUMA node5 CPU(s):   30-35
+NUMA node6 CPU(s):   36-41
+NUMA node7 CPU(s):   42-47
+              total        used        free      shared  buff/cache   available
+Mem:            124           1         120           1           2         119
+affinity: pid 2569514's current affinity list: 0-47

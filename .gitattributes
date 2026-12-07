@@ -9,3 +9,6 @@ Dockerfile text eol=lf
 *.c text eol=lf
 *.h text eol=lf
 CMakeLists.txt text eol=lf
+
+*.cu text eol=lf
+*.cuh text eol=lf

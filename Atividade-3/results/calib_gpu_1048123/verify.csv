@@ -1,0 +1,10 @@
+tag,version,variant,n,iters,threads,bind,bx,by,cy,max_abs,max_rel,nfail,status,verify_s,ref_s,ref_source
+calib,cuda,naive,4096,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.035,7.824,calculada
+calib,cuda,shared,4096,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.035,0.015,cache
+calib,cuda,coarse,4096,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.037,0.017,cache
+calib,cuda,fused2,4096,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.035,0.015,cache
+calib,cuda,graph,4096,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.036,0.015,cache
+calib,cuda,naive,512,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.001,0.073,calculada
+calib,cuda,graph,512,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.001,0.002,cache
+calib,cuda,fused2,8192,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.138,30.170,calculada
+calib,cuda,naive,8192,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.139,0.082,cache

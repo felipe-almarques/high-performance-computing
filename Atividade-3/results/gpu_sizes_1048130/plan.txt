@@ -1,0 +1,52 @@
+# tag  executável  bind  argumentos
+# variantes x tamanhos (bloco 32 x 8, memória do host fixada)
+# _rt: bloco definido em tempo de execução (sem templates)
+size      cuda -      -v cuda -k naive -n 512 -i 1000 -r 5
+size      cuda -      -v cuda -k shared -n 512 -i 1000 -r 5
+size      cuda -      -v cuda -k shared_rt -n 512 -i 1000 -r 5
+size      cuda -      -v cuda -k coarse -n 512 -i 1000 -r 5
+size      cuda -      -v cuda -k fused2 -n 512 -i 1000 -r 5
+size      cuda -      -v cuda -k fused2_rt -n 512 -i 1000 -r 5
+size      cuda -      -v cuda -k graph -n 512 -i 1000 -r 5
+size      cuda -      -v cuda -k naive -n 1024 -i 1000 -r 5
+size      cuda -      -v cuda -k shared -n 1024 -i 1000 -r 5
+size      cuda -      -v cuda -k shared_rt -n 1024 -i 1000 -r 5
+size      cuda -      -v cuda -k coarse -n 1024 -i 1000 -r 5
+size      cuda -      -v cuda -k fused2 -n 1024 -i 1000 -r 5
+size      cuda -      -v cuda -k fused2_rt -n 1024 -i 1000 -r 5
+size      cuda -      -v cuda -k graph -n 1024 -i 1000 -r 5
+size      cuda -      -v cuda -k naive -n 2048 -i 1000 -r 5
+size      cuda -      -v cuda -k shared -n 2048 -i 1000 -r 5
+size      cuda -      -v cuda -k shared_rt -n 2048 -i 1000 -r 5
+size      cuda -      -v cuda -k coarse -n 2048 -i 1000 -r 5
+size      cuda -      -v cuda -k fused2 -n 2048 -i 1000 -r 5
+size      cuda -      -v cuda -k fused2_rt -n 2048 -i 1000 -r 5
+size      cuda -      -v cuda -k graph -n 2048 -i 1000 -r 5
+size      cuda -      -v cuda -k naive -n 4096 -i 1000 -r 5
+size      cuda -      -v cuda -k shared -n 4096 -i 1000 -r 5
+size      cuda -      -v cuda -k shared_rt -n 4096 -i 1000 -r 5
+size      cuda -      -v cuda -k coarse -n 4096 -i 1000 -r 5
+size      cuda -      -v cuda -k fused2 -n 4096 -i 1000 -r 5
+size      cuda -      -v cuda -k fused2_rt -n 4096 -i 1000 -r 5
+size      cuda -      -v cuda -k graph -n 4096 -i 1000 -r 5
+size      cuda -      -v cuda -k naive -n 8192 -i 1000 -r 5
+size      cuda -      -v cuda -k shared -n 8192 -i 1000 -r 5
+size      cuda -      -v cuda -k shared_rt -n 8192 -i 1000 -r 5
+size      cuda -      -v cuda -k coarse -n 8192 -i 1000 -r 5
+size      cuda -      -v cuda -k fused2 -n 8192 -i 1000 -r 5
+size      cuda -      -v cuda -k fused2_rt -n 8192 -i 1000 -r 5
+size      cuda -      -v cuda -k graph -n 8192 -i 1000 -r 5
+size      cuda -      -v cuda -k naive -n 16384 -i 1000 -r 3
+size      cuda -      -v cuda -k shared -n 16384 -i 1000 -r 3
+size      cuda -      -v cuda -k shared_rt -n 16384 -i 1000 -r 3
+size      cuda -      -v cuda -k coarse -n 16384 -i 1000 -r 3
+size      cuda -      -v cuda -k fused2 -n 16384 -i 1000 -r 3
+size      cuda -      -v cuda -k fused2_rt -n 16384 -i 1000 -r 3
+size      cuda -      -v cuda -k graph -n 16384 -i 1000 -r 3
+# transferências com memória paginável (comparar com a fixada acima)
+pageable  cuda -      -v cuda -k naive -n 512 -i 1000 --pageable -r 5
+pageable  cuda -      -v cuda -k naive -n 1024 -i 1000 --pageable -r 5
+pageable  cuda -      -v cuda -k naive -n 2048 -i 1000 --pageable -r 5
+pageable  cuda -      -v cuda -k naive -n 4096 -i 1000 --pageable -r 5
+pageable  cuda -      -v cuda -k naive -n 8192 -i 1000 --pageable -r 5
+pageable  cuda -      -v cuda -k naive -n 16384 -i 1000 --pageable -r 3

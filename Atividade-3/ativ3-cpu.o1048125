@@ -1,0 +1,153 @@
+ctest: 100% tests passed, 0 tests failed out of 7
+12:09:04 seq cpu bind=- -v seq -n 512 -i 1000 -r 5 rc=0 VERIFY,OK,0.000
+12:09:05 seq cpu bind=- -v seq -n 1024 -i 1000 -r 5 rc=0 VERIFY,OK,0.001
+12:09:09 seq cpu bind=- -v seq -n 2048 -i 1000 -r 5 rc=0 VERIFY,OK,0.005
+12:09:32 seq cpu bind=- -v seq -n 4096 -i 1000 -r 3 rc=0 VERIFY,OK,0.021
+12:10:40 seq cpu bind=- -v seq -n 8192 -i 1000 -r 3 -w 0 rc=0 VERIFY,OK,0.086
+12:12:09 seq cpu bind=- -v seq -n 16384 -i 1000 -r 1 -w 0 rc=0 VERIFY,OK,0.341
+12:12:12 bw cpu bind=spread -v copy -n 8192 -i 20 -t 1 -r 5 rc=0 RESULT,3.0391,24.313
+12:12:14 bw cpu bind=spread -v copy -n 8192 -i 20 -t 2 -r 5 rc=0 RESULT,5.5604,44.483
+12:12:14 bw cpu bind=spread -v copy -n 8192 -i 20 -t 4 -r 5 rc=0 RESULT,12.5530,100.424
+12:12:15 bw cpu bind=spread -v copy -n 8192 -i 20 -t 8 -r 5 rc=0 RESULT,25.3445,202.756
+12:12:15 bw cpu bind=spread -v copy -n 8192 -i 20 -t 12 -r 5 rc=0 RESULT,22.8026,182.421
+12:12:16 bw cpu bind=spread -v copy -n 8192 -i 20 -t 16 -r 5 rc=0 RESULT,25.6575,205.260
+12:12:16 bw cpu bind=spread -v copy -n 8192 -i 20 -t 24 -r 5 rc=0 RESULT,35.6664,285.331
+12:12:16 bw cpu bind=spread -v copy -n 8192 -i 20 -t 32 -r 5 rc=0 RESULT,19.0902,152.722
+12:12:17 bw cpu bind=spread -v copy -n 8192 -i 20 -t 40 -r 5 rc=0 RESULT,22.1905,177.524
+12:12:17 bw cpu bind=spread -v copy -n 8192 -i 20 -t 48 -r 5 rc=0 RESULT,33.4178,267.342
+12:12:20 bw cpu bind=close -v copy -n 8192 -i 20 -t 1 -r 5 rc=0 RESULT,3.0345,24.276
+12:12:23 bw cpu bind=close -v copy -n 8192 -i 20 -t 2 -r 5 rc=0 RESULT,3.0734,24.587
+12:12:26 bw cpu bind=close -v copy -n 8192 -i 20 -t 4 -r 5 rc=0 RESULT,3.0615,24.492
+12:12:28 bw cpu bind=close -v copy -n 8192 -i 20 -t 8 -r 5 rc=0 RESULT,3.7738,30.190
+12:12:30 bw cpu bind=close -v copy -n 8192 -i 20 -t 12 -r 5 rc=0 RESULT,5.5848,44.679
+12:12:31 bw cpu bind=close -v copy -n 8192 -i 20 -t 16 -r 5 rc=0 RESULT,8.3226,66.581
+12:12:31 bw cpu bind=close -v copy -n 8192 -i 20 -t 24 -r 5 rc=0 RESULT,13.0835,104.668
+12:12:32 bw cpu bind=close -v copy -n 8192 -i 20 -t 32 -r 5 rc=0 RESULT,19.1240,152.992
+12:12:32 bw cpu bind=close -v copy -n 8192 -i 20 -t 40 -r 5 rc=0 RESULT,23.5704,188.563
+12:12:33 bw cpu bind=close -v copy -n 8192 -i 20 -t 48 -r 5 rc=0 RESULT,27.4432,219.546
+12:12:33 scal cpu bind=spread -v omp -k region -n 512 -i 1000 -t 1 -r 5 rc=0 VERIFY,OK,0.000
+12:12:33 scal cpu bind=spread -v omp -k region -n 512 -i 1000 -t 2 -r 5 rc=0 VERIFY,OK,0.001
+12:12:33 scal cpu bind=spread -v omp -k region -n 512 -i 1000 -t 4 -r 5 rc=0 VERIFY,OK,0.001
+12:12:33 scal cpu bind=spread -v omp -k region -n 512 -i 1000 -t 8 -r 5 rc=0 VERIFY,OK,0.001
+12:12:33 scal cpu bind=spread -v omp -k region -n 512 -i 1000 -t 12 -r 5 rc=0 VERIFY,OK,0.001
+12:12:33 scal cpu bind=spread -v omp -k region -n 512 -i 1000 -t 16 -r 5 rc=0 VERIFY,OK,0.001
+12:12:33 scal cpu bind=spread -v omp -k region -n 512 -i 1000 -t 24 -r 5 rc=0 VERIFY,OK,0.001
+12:12:34 scal cpu bind=spread -v omp -k region -n 512 -i 1000 -t 32 -r 5 rc=0 VERIFY,OK,0.001
+12:12:34 scal cpu bind=spread -v omp -k region -n 512 -i 1000 -t 40 -r 5 rc=0 VERIFY,OK,0.001
+12:12:34 scal cpu bind=spread -v omp -k region -n 512 -i 1000 -t 48 -r 5 rc=0 VERIFY,OK,0.001
+12:12:35 scal cpu bind=spread -v omp -k region -n 1024 -i 1000 -t 1 -r 5 rc=0 VERIFY,OK,0.001
+12:12:35 scal cpu bind=spread -v omp -k region -n 1024 -i 1000 -t 2 -r 5 rc=0 VERIFY,OK,0.003
+12:12:35 scal cpu bind=spread -v omp -k region -n 1024 -i 1000 -t 4 -r 5 rc=0 VERIFY,OK,0.002
+12:12:36 scal cpu bind=spread -v omp -k region -n 1024 -i 1000 -t 8 -r 5 rc=0 VERIFY,OK,0.002
+12:12:36 scal cpu bind=spread -v omp -k region -n 1024 -i 1000 -t 12 -r 5 rc=0 VERIFY,OK,0.002
+12:12:36 scal cpu bind=spread -v omp -k region -n 1024 -i 1000 -t 16 -r 5 rc=0 VERIFY,OK,0.002
+12:12:36 scal cpu bind=spread -v omp -k region -n 1024 -i 1000 -t 24 -r 5 rc=0 VERIFY,OK,0.002
+12:12:36 scal cpu bind=spread -v omp -k region -n 1024 -i 1000 -t 32 -r 5 rc=0 VERIFY,OK,0.002
+12:12:36 scal cpu bind=spread -v omp -k region -n 1024 -i 1000 -t 40 -r 5 rc=0 VERIFY,OK,0.002
+12:12:37 scal cpu bind=spread -v omp -k region -n 1024 -i 1000 -t 48 -r 5 rc=0 VERIFY,OK,0.002
+12:12:41 scal cpu bind=spread -v omp -k region -n 2048 -i 1000 -t 1 -r 5 rc=0 VERIFY,OK,0.005
+12:12:43 scal cpu bind=spread -v omp -k region -n 2048 -i 1000 -t 2 -r 5 rc=0 VERIFY,OK,0.009
+12:12:44 scal cpu bind=spread -v omp -k region -n 2048 -i 1000 -t 4 -r 5 rc=0 VERIFY,OK,0.015
+12:12:45 scal cpu bind=spread -v omp -k region -n 2048 -i 1000 -t 8 -r 5 rc=0 VERIFY,OK,0.009
+12:12:45 scal cpu bind=spread -v omp -k region -n 2048 -i 1000 -t 12 -r 5 rc=0 VERIFY,OK,0.008
+12:12:45 scal cpu bind=spread -v omp -k region -n 2048 -i 1000 -t 16 -r 5 rc=0 VERIFY,OK,0.008
+12:12:46 scal cpu bind=spread -v omp -k region -n 2048 -i 1000 -t 24 -r 5 rc=0 VERIFY,OK,0.008
+12:12:46 scal cpu bind=spread -v omp -k region -n 2048 -i 1000 -t 32 -r 5 rc=0 VERIFY,OK,0.007
+12:12:46 scal cpu bind=spread -v omp -k region -n 2048 -i 1000 -t 40 -r 5 rc=0 VERIFY,OK,0.008
+12:12:46 scal cpu bind=spread -v omp -k region -n 2048 -i 1000 -t 48 -r 5 rc=0 VERIFY,OK,0.009
+12:13:08 scal cpu bind=spread -v omp -k region -n 4096 -i 1000 -t 1 -r 3 rc=0 VERIFY,OK,0.021
+12:13:21 scal cpu bind=spread -v omp -k region -n 4096 -i 1000 -t 2 -r 3 rc=0 VERIFY,OK,0.025
+12:13:24 scal cpu bind=spread -v omp -k region -n 4096 -i 1000 -t 4 -r 3 rc=0 VERIFY,OK,0.025
+12:13:27 scal cpu bind=spread -v omp -k region -n 4096 -i 1000 -t 8 -r 5 rc=0 VERIFY,OK,0.025
+12:13:29 scal cpu bind=spread -v omp -k region -n 4096 -i 1000 -t 12 -r 5 rc=0 VERIFY,OK,0.025
+12:13:30 scal cpu bind=spread -v omp -k region -n 4096 -i 1000 -t 16 -r 5 rc=0 VERIFY,OK,0.025
+12:13:31 scal cpu bind=spread -v omp -k region -n 4096 -i 1000 -t 24 -r 5 rc=0 VERIFY,OK,0.025
+12:13:32 scal cpu bind=spread -v omp -k region -n 4096 -i 1000 -t 32 -r 5 rc=0 VERIFY,OK,0.025
+12:13:33 scal cpu bind=spread -v omp -k region -n 4096 -i 1000 -t 40 -r 5 rc=0 VERIFY,OK,0.024
+12:13:34 scal cpu bind=spread -v omp -k region -n 4096 -i 1000 -t 48 -r 5 rc=0 VERIFY,OK,0.025
+12:14:42 scal cpu bind=spread -v omp -k region -n 8192 -i 1000 -t 1 -r 3 -w 0 rc=0 VERIFY,OK,0.085
+12:15:17 scal cpu bind=spread -v omp -k region -n 8192 -i 1000 -t 2 -r 3 -w 0 rc=0 VERIFY,OK,0.085
+12:15:40 scal cpu bind=spread -v omp -k region -n 8192 -i 1000 -t 4 -r 3 rc=0 VERIFY,OK,0.086
+12:15:52 scal cpu bind=spread -v omp -k region -n 8192 -i 1000 -t 8 -r 3 rc=0 VERIFY,OK,0.086
+12:16:03 scal cpu bind=spread -v omp -k region -n 8192 -i 1000 -t 12 -r 3 rc=0 VERIFY,OK,0.085
+12:16:13 scal cpu bind=spread -v omp -k region -n 8192 -i 1000 -t 16 -r 3 rc=0 VERIFY,OK,0.087
+12:16:21 scal cpu bind=spread -v omp -k region -n 8192 -i 1000 -t 24 -r 3 rc=0 VERIFY,OK,0.086
+12:16:35 scal cpu bind=spread -v omp -k region -n 8192 -i 1000 -t 32 -r 3 rc=0 VERIFY,OK,0.086
+12:16:46 scal cpu bind=spread -v omp -k region -n 8192 -i 1000 -t 40 -r 3 rc=0 VERIFY,OK,0.085
+12:16:54 scal cpu bind=spread -v omp -k region -n 8192 -i 1000 -t 48 -r 3 rc=0 VERIFY,OK,0.086
+12:17:29 scal cpu bind=spread -v omp -k region -n 16384 -i 1000 -t 8 -r 3 -w 0 rc=0 VERIFY,OK,0.330
+12:18:10 scal cpu bind=spread -v omp -k region -n 16384 -i 1000 -t 12 -r 3 -w 0 rc=0 VERIFY,OK,0.330
+12:18:39 scal cpu bind=spread -v omp -k region -n 16384 -i 1000 -t 16 -r 3 -w 0 rc=0 VERIFY,OK,0.333
+12:19:11 scal cpu bind=spread -v omp -k region -n 16384 -i 1000 -t 24 -r 3 -w 0 rc=0 VERIFY,OK,0.331
+12:20:05 scal cpu bind=spread -v omp -k region -n 16384 -i 1000 -t 32 -r 3 -w 0 rc=0 VERIFY,OK,0.331
+12:20:50 scal cpu bind=spread -v omp -k region -n 16384 -i 1000 -t 40 -r 3 -w 0 rc=0 VERIFY,OK,0.330
+12:21:27 scal cpu bind=spread -v omp -k region -n 16384 -i 1000 -t 48 -r 3 -w 0 rc=0 VERIFY,OK,0.329
+12:21:31 bind cpu bind=close -v omp -k region -n 2048 -i 1000 -t 1 -r 5 rc=0 VERIFY,OK,0.005
+12:21:33 bind cpu bind=close -v omp -k region -n 2048 -i 1000 -t 2 -r 5 rc=0 VERIFY,OK,0.005
+12:21:34 bind cpu bind=close -v omp -k region -n 2048 -i 1000 -t 4 -r 5 rc=0 VERIFY,OK,0.005
+12:21:35 bind cpu bind=close -v omp -k region -n 2048 -i 1000 -t 8 -r 5 rc=0 VERIFY,OK,0.005
+12:21:35 bind cpu bind=close -v omp -k region -n 2048 -i 1000 -t 12 -r 5 rc=0 VERIFY,OK,0.005
+12:21:35 bind cpu bind=close -v omp -k region -n 2048 -i 1000 -t 16 -r 5 rc=0 VERIFY,OK,0.005
+12:21:36 bind cpu bind=close -v omp -k region -n 2048 -i 1000 -t 24 -r 5 rc=0 VERIFY,OK,0.005
+12:21:36 bind cpu bind=close -v omp -k region -n 2048 -i 1000 -t 32 -r 5 rc=0 VERIFY,OK,0.008
+12:21:36 bind cpu bind=close -v omp -k region -n 2048 -i 1000 -t 40 -r 5 rc=0 VERIFY,OK,0.009
+12:21:36 bind cpu bind=close -v omp -k region -n 2048 -i 1000 -t 48 -r 5 rc=0 VERIFY,OK,0.008
+12:22:44 bind cpu bind=close -v omp -k region -n 8192 -i 1000 -t 1 -r 3 -w 0 rc=0 VERIFY,OK,0.085
+12:23:46 bind cpu bind=close -v omp -k region -n 8192 -i 1000 -t 2 -r 3 -w 0 rc=0 VERIFY,OK,0.082
+12:25:16 bind cpu bind=close -v omp -k region -n 8192 -i 1000 -t 4 -r 3 rc=0 VERIFY,OK,0.081
+12:26:29 bind cpu bind=close -v omp -k region -n 8192 -i 1000 -t 8 -r 3 rc=0 VERIFY,OK,0.081
+12:27:18 bind cpu bind=close -v omp -k region -n 8192 -i 1000 -t 12 -r 3 rc=0 VERIFY,OK,0.081
+12:27:55 bind cpu bind=close -v omp -k region -n 8192 -i 1000 -t 16 -r 3 rc=0 VERIFY,OK,0.082
+12:28:19 bind cpu bind=close -v omp -k region -n 8192 -i 1000 -t 24 -r 3 rc=0 VERIFY,OK,0.082
+12:28:34 bind cpu bind=close -v omp -k region -n 8192 -i 1000 -t 32 -r 3 rc=0 VERIFY,OK,0.085
+12:28:46 bind cpu bind=close -v omp -k region -n 8192 -i 1000 -t 40 -r 3 rc=0 VERIFY,OK,0.086
+12:28:54 bind cpu bind=close -v omp -k region -n 8192 -i 1000 -t 48 -r 3 rc=0 VERIFY,OK,0.085
+12:28:54 variant cpu bind=spread -v omp -k naive -n 512 -i 1000 -t 48 -r 5 rc=0 VERIFY,OK,0.000
+12:28:55 variant cpu bind=spread -v omp -k naive -n 1024 -i 1000 -t 48 -r 5 rc=0 VERIFY,OK,0.001
+12:28:55 variant cpu bind=spread -v omp -k naive -n 2048 -i 1000 -t 48 -r 5 rc=0 VERIFY,OK,0.006
+12:28:56 variant cpu bind=spread -v omp -k naive -n 4096 -i 1000 -t 48 -r 5 rc=0 VERIFY,OK,0.023
+12:29:09 variant cpu bind=spread -v omp -k naive -n 8192 -i 1000 -t 48 -r 3 rc=0 VERIFY,OK,0.083
+12:29:54 variant cpu bind=spread -v omp -k naive -n 16384 -i 1000 -t 48 -r 3 -w 0 rc=0 VERIFY,OK,0.332
+12:29:54 variant cpu bind=spread -v omp -k naive -n 512 -i 1000 -t 1 -r 5 rc=0 VERIFY,OK,0.000
+12:29:54 variant cpu bind=spread -v omp -k naive -n 512 -i 1000 -t 2 -r 5 rc=0 VERIFY,OK,0.000
+12:29:55 variant cpu bind=spread -v omp -k naive -n 512 -i 1000 -t 4 -r 5 rc=0 VERIFY,OK,0.000
+12:29:55 variant cpu bind=spread -v omp -k naive -n 512 -i 1000 -t 8 -r 5 rc=0 VERIFY,OK,0.000
+12:29:55 variant cpu bind=spread -v omp -k naive -n 512 -i 1000 -t 12 -r 5 rc=0 VERIFY,OK,0.000
+12:29:55 variant cpu bind=spread -v omp -k naive -n 512 -i 1000 -t 16 -r 5 rc=0 VERIFY,OK,0.000
+12:29:55 variant cpu bind=spread -v omp -k naive -n 512 -i 1000 -t 24 -r 5 rc=0 VERIFY,OK,0.000
+12:29:55 variant cpu bind=spread -v omp -k naive -n 512 -i 1000 -t 32 -r 5 rc=0 VERIFY,OK,0.000
+12:29:56 variant cpu bind=spread -v omp -k naive -n 512 -i 1000 -t 40 -r 5 rc=0 VERIFY,OK,0.000
+12:31:04 variant cpu bind=spread -v omp -k naive -n 8192 -i 1000 -t 1 -r 3 -w 0 rc=0 VERIFY,OK,0.085
+12:31:40 variant cpu bind=spread -v omp -k naive -n 8192 -i 1000 -t 2 -r 3 -w 0 rc=0 VERIFY,OK,0.086
+12:32:05 variant cpu bind=spread -v omp -k naive -n 8192 -i 1000 -t 4 -r 3 rc=0 VERIFY,OK,0.086
+12:32:18 variant cpu bind=spread -v omp -k naive -n 8192 -i 1000 -t 8 -r 3 rc=0 VERIFY,OK,0.083
+12:32:32 variant cpu bind=spread -v omp -k naive -n 8192 -i 1000 -t 12 -r 3 rc=0 VERIFY,OK,0.083
+12:32:43 variant cpu bind=spread -v omp -k naive -n 8192 -i 1000 -t 16 -r 3 rc=0 VERIFY,OK,0.083
+12:32:55 variant cpu bind=spread -v omp -k naive -n 8192 -i 1000 -t 24 -r 3 rc=0 VERIFY,OK,0.083
+12:33:12 variant cpu bind=spread -v omp -k naive -n 8192 -i 1000 -t 32 -r 3 rc=0 VERIFY,OK,0.084
+12:33:27 variant cpu bind=spread -v omp -k naive -n 8192 -i 1000 -t 40 -r 3 rc=0 VERIFY,OK,0.083
+12:33:27 variant cpu bind=spread -v omp -k firsttouch -n 512 -i 1000 -t 48 -r 5 rc=0 VERIFY,OK,0.001
+12:33:27 variant cpu bind=spread -v omp -k firsttouch -n 1024 -i 1000 -t 48 -r 5 rc=0 VERIFY,OK,0.002
+12:33:28 variant cpu bind=spread -v omp -k firsttouch -n 2048 -i 1000 -t 48 -r 5 rc=0 VERIFY,OK,0.008
+12:33:28 variant cpu bind=spread -v omp -k firsttouch -n 4096 -i 1000 -t 48 -r 5 rc=0 VERIFY,OK,0.025
+12:33:36 variant cpu bind=spread -v omp -k firsttouch -n 8192 -i 1000 -t 48 -r 3 rc=0 VERIFY,OK,0.087
+12:34:13 variant cpu bind=spread -v omp -k firsttouch -n 16384 -i 1000 -t 48 -r 3 -w 0 rc=0 VERIFY,OK,0.331
+12:34:14 variant cpu bind=spread -v omp -k firsttouch -n 512 -i 1000 -t 1 -r 5 rc=0 VERIFY,OK,0.000
+12:34:14 variant cpu bind=spread -v omp -k firsttouch -n 512 -i 1000 -t 2 -r 5 rc=0 VERIFY,OK,0.001
+12:34:14 variant cpu bind=spread -v omp -k firsttouch -n 512 -i 1000 -t 4 -r 5 rc=0 VERIFY,OK,0.001
+12:34:14 variant cpu bind=spread -v omp -k firsttouch -n 512 -i 1000 -t 8 -r 5 rc=0 VERIFY,OK,0.001
+12:34:14 variant cpu bind=spread -v omp -k firsttouch -n 512 -i 1000 -t 12 -r 5 rc=0 VERIFY,OK,0.001
+12:34:14 variant cpu bind=spread -v omp -k firsttouch -n 512 -i 1000 -t 16 -r 5 rc=0 VERIFY,OK,0.001
+12:34:14 variant cpu bind=spread -v omp -k firsttouch -n 512 -i 1000 -t 24 -r 5 rc=0 VERIFY,OK,0.001
+12:34:15 variant cpu bind=spread -v omp -k firsttouch -n 512 -i 1000 -t 32 -r 5 rc=0 VERIFY,OK,0.001
+12:34:15 variant cpu bind=spread -v omp -k firsttouch -n 512 -i 1000 -t 40 -r 5 rc=0 VERIFY,OK,0.001
+12:35:23 variant cpu bind=spread -v omp -k firsttouch -n 8192 -i 1000 -t 1 -r 3 -w 0 rc=0 VERIFY,OK,0.085
+12:35:58 variant cpu bind=spread -v omp -k firsttouch -n 8192 -i 1000 -t 2 -r 3 -w 0 rc=0 VERIFY,OK,0.085
+12:36:21 variant cpu bind=spread -v omp -k firsttouch -n 8192 -i 1000 -t 4 -r 3 rc=0 VERIFY,OK,0.086
+12:36:32 variant cpu bind=spread -v omp -k firsttouch -n 8192 -i 1000 -t 8 -r 3 rc=0 VERIFY,OK,0.086
+12:36:45 variant cpu bind=spread -v omp -k firsttouch -n 8192 -i 1000 -t 12 -r 3 rc=0 VERIFY,OK,0.086
+12:36:54 variant cpu bind=spread -v omp -k firsttouch -n 8192 -i 1000 -t 16 -r 3 rc=0 VERIFY,OK,0.086
+12:37:02 variant cpu bind=spread -v omp -k firsttouch -n 8192 -i 1000 -t 24 -r 3 rc=0 VERIFY,OK,0.087
+12:37:16 variant cpu bind=spread -v omp -k firsttouch -n 8192 -i 1000 -t 32 -r 3 rc=0 VERIFY,OK,0.086
+12:37:27 variant cpu bind=spread -v omp -k firsttouch -n 8192 -i 1000 -t 40 -r 3 rc=0 VERIFY,OK,0.085
+Resultados em /home/lovelace/proj/proj1164/f236106/hpc-ativ3/results/cpu_1048125 (0 falhas)

@@ -1,0 +1,8 @@
+tag,version,variant,n,iters,threads,bind,bx,by,cy,max_abs,max_rel,nfail,status,verify_s,ref_s,ref_source
+calib2,cuda,shared,8192,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.138,0.445,cache
+calib2,cuda,fused2,8192,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.138,0.090,cache
+calib2,cuda,fused2,8192,1000,1,-,64,8,8,0.000e+00,0.000e+00,0,OK,0.151,0.085,cache
+calib2,cuda,fused2,8192,1000,1,-,32,16,8,0.000e+00,0.000e+00,0,OK,0.137,0.080,cache
+calib2,cuda,fused2,8192,1000,1,-,128,4,8,0.000e+00,0.000e+00,0,OK,0.137,0.080,cache
+calib2,cuda,fused2,512,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.001,0.023,cache
+calib2,cuda,coarse,8192,1000,1,-,32,8,16,0.000e+00,0.000e+00,0,OK,0.138,0.081,cache

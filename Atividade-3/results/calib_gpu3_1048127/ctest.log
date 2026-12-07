@@ -1,0 +1,44 @@
+Internal ctest changing into directory: /home/lovelace/proj/proj1164/f236106/hpc-ativ3/build-gpu
+Test project /home/lovelace/proj/proj1164/f236106/hpc-ativ3/build-gpu
+      Start  1: seq_n67_it13
+ 1/19 Test  #1: seq_n67_it13 .....................   Passed    0.02 sec
+      Start  2: omp_naive_n67_it13
+ 2/19 Test  #2: omp_naive_n67_it13 ...............   Passed    0.00 sec
+      Start  3: omp_naive_n130_it20
+ 3/19 Test  #3: omp_naive_n130_it20 ..............   Passed    0.01 sec
+      Start  4: omp_firsttouch_n67_it13
+ 4/19 Test  #4: omp_firsttouch_n67_it13 ..........   Passed    0.00 sec
+      Start  5: omp_firsttouch_n130_it20
+ 5/19 Test  #5: omp_firsttouch_n130_it20 .........   Passed    0.00 sec
+      Start  6: omp_region_n67_it13
+ 6/19 Test  #6: omp_region_n67_it13 ..............   Passed    0.00 sec
+      Start  7: omp_region_n130_it20
+ 7/19 Test  #7: omp_region_n130_it20 .............   Passed    0.00 sec
+      Start  8: cuda_naive_n67_it13
+ 8/19 Test  #8: cuda_naive_n67_it13 ..............   Passed    0.39 sec
+      Start  9: cuda_naive_n300_it20
+ 9/19 Test  #9: cuda_naive_n300_it20 .............   Passed    0.39 sec
+      Start 10: cuda_shared_n67_it13
+10/19 Test #10: cuda_shared_n67_it13 .............   Passed    0.39 sec
+      Start 11: cuda_shared_n300_it20
+11/19 Test #11: cuda_shared_n300_it20 ............   Passed    0.39 sec
+      Start 12: cuda_coarse_n67_it13
+12/19 Test #12: cuda_coarse_n67_it13 .............   Passed    0.39 sec
+      Start 13: cuda_coarse_n300_it20
+13/19 Test #13: cuda_coarse_n300_it20 ............   Passed    0.39 sec
+      Start 14: cuda_fused2_n67_it13
+14/19 Test #14: cuda_fused2_n67_it13 .............   Passed    0.42 sec
+      Start 15: cuda_fused2_n300_it20
+15/19 Test #15: cuda_fused2_n300_it20 ............   Passed    0.39 sec
+      Start 16: cuda_graph_n67_it13
+16/19 Test #16: cuda_graph_n67_it13 ..............   Passed    0.39 sec
+      Start 17: cuda_graph_n300_it20
+17/19 Test #17: cuda_graph_n300_it20 .............   Passed    0.39 sec
+      Start 18: cuda_fused2_n33_it1
+18/19 Test #18: cuda_fused2_n33_it1 ..............   Passed    0.39 sec
+      Start 19: cuda_fused2_n129_b64x2
+19/19 Test #19: cuda_fused2_n129_b64x2 ...........   Passed    0.39 sec
+
+100% tests passed, 0 tests failed out of 19
+
+Total Test time (real) =   4.83 sec

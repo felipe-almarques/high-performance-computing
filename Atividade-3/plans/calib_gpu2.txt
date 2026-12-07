@@ -1,0 +1,8 @@
+# calibração 2: shared e fused2 com laços 2D
+calib2 cuda - -v cuda -k shared -n 8192 -i 1000 -r 3
+calib2 cuda - -v cuda -k fused2 -n 8192 -i 1000 -r 3
+calib2 cuda - -v cuda -k fused2 -n 8192 -i 1000 -r 3 --bx 64 --by 8
+calib2 cuda - -v cuda -k fused2 -n 8192 -i 1000 -r 3 --bx 32 --by 16
+calib2 cuda - -v cuda -k fused2 -n 8192 -i 1000 -r 3 --bx 128 --by 4
+calib2 cuda - -v cuda -k fused2 -n 512 -i 1000 -r 3
+calib2 cuda - -v cuda -k coarse -n 8192 -i 1000 -r 3 --cy 16

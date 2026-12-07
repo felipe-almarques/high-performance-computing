@@ -1,0 +1,157 @@
+# tag  executável  bind  argumentos
+# versão sequencial (referência do speedup e da validação)
+seq       cpu  -      -v seq -n 512 -i 1000 -r 5
+seq       cpu  -      -v seq -n 1024 -i 1000 -r 5
+seq       cpu  -      -v seq -n 2048 -i 1000 -r 5
+seq       cpu  -      -v seq -n 4096 -i 1000 -r 3
+seq       cpu  -      -v seq -n 8192 -i 1000 -r 3 -w 0
+seq       cpu  -      -v seq -n 16384 -i 1000 -r 1 -w 0
+# banda de memória (cópia, first touch), N=8192: 2 x 256 MiB
+bw        cpu  spread -v copy -n 8192 -i 20 -t 1 -r 5
+bw        cpu  spread -v copy -n 8192 -i 20 -t 2 -r 5
+bw        cpu  spread -v copy -n 8192 -i 20 -t 4 -r 5
+bw        cpu  spread -v copy -n 8192 -i 20 -t 8 -r 5
+bw        cpu  spread -v copy -n 8192 -i 20 -t 12 -r 5
+bw        cpu  spread -v copy -n 8192 -i 20 -t 16 -r 5
+bw        cpu  spread -v copy -n 8192 -i 20 -t 24 -r 5
+bw        cpu  spread -v copy -n 8192 -i 20 -t 32 -r 5
+bw        cpu  spread -v copy -n 8192 -i 20 -t 40 -r 5
+bw        cpu  spread -v copy -n 8192 -i 20 -t 48 -r 5
+bw        cpu  close  -v copy -n 8192 -i 20 -t 1 -r 5
+bw        cpu  close  -v copy -n 8192 -i 20 -t 2 -r 5
+bw        cpu  close  -v copy -n 8192 -i 20 -t 4 -r 5
+bw        cpu  close  -v copy -n 8192 -i 20 -t 8 -r 5
+bw        cpu  close  -v copy -n 8192 -i 20 -t 12 -r 5
+bw        cpu  close  -v copy -n 8192 -i 20 -t 16 -r 5
+bw        cpu  close  -v copy -n 8192 -i 20 -t 24 -r 5
+bw        cpu  close  -v copy -n 8192 -i 20 -t 32 -r 5
+bw        cpu  close  -v copy -n 8192 -i 20 -t 40 -r 5
+bw        cpu  close  -v copy -n 8192 -i 20 -t 48 -r 5
+# escalabilidade OpenMP (variante region, threads espalhadas)
+scal      cpu  spread -v omp -k region -n 512 -i 1000 -t 1 -r 5
+scal      cpu  spread -v omp -k region -n 512 -i 1000 -t 2 -r 5
+scal      cpu  spread -v omp -k region -n 512 -i 1000 -t 4 -r 5
+scal      cpu  spread -v omp -k region -n 512 -i 1000 -t 8 -r 5
+scal      cpu  spread -v omp -k region -n 512 -i 1000 -t 12 -r 5
+scal      cpu  spread -v omp -k region -n 512 -i 1000 -t 16 -r 5
+scal      cpu  spread -v omp -k region -n 512 -i 1000 -t 24 -r 5
+scal      cpu  spread -v omp -k region -n 512 -i 1000 -t 32 -r 5
+scal      cpu  spread -v omp -k region -n 512 -i 1000 -t 40 -r 5
+scal      cpu  spread -v omp -k region -n 512 -i 1000 -t 48 -r 5
+scal      cpu  spread -v omp -k region -n 1024 -i 1000 -t 1 -r 5
+scal      cpu  spread -v omp -k region -n 1024 -i 1000 -t 2 -r 5
+scal      cpu  spread -v omp -k region -n 1024 -i 1000 -t 4 -r 5
+scal      cpu  spread -v omp -k region -n 1024 -i 1000 -t 8 -r 5
+scal      cpu  spread -v omp -k region -n 1024 -i 1000 -t 12 -r 5
+scal      cpu  spread -v omp -k region -n 1024 -i 1000 -t 16 -r 5
+scal      cpu  spread -v omp -k region -n 1024 -i 1000 -t 24 -r 5
+scal      cpu  spread -v omp -k region -n 1024 -i 1000 -t 32 -r 5
+scal      cpu  spread -v omp -k region -n 1024 -i 1000 -t 40 -r 5
+scal      cpu  spread -v omp -k region -n 1024 -i 1000 -t 48 -r 5
+scal      cpu  spread -v omp -k region -n 2048 -i 1000 -t 1 -r 5
+scal      cpu  spread -v omp -k region -n 2048 -i 1000 -t 2 -r 5
+scal      cpu  spread -v omp -k region -n 2048 -i 1000 -t 4 -r 5
+scal      cpu  spread -v omp -k region -n 2048 -i 1000 -t 8 -r 5
+scal      cpu  spread -v omp -k region -n 2048 -i 1000 -t 12 -r 5
+scal      cpu  spread -v omp -k region -n 2048 -i 1000 -t 16 -r 5
+scal      cpu  spread -v omp -k region -n 2048 -i 1000 -t 24 -r 5
+scal      cpu  spread -v omp -k region -n 2048 -i 1000 -t 32 -r 5
+scal      cpu  spread -v omp -k region -n 2048 -i 1000 -t 40 -r 5
+scal      cpu  spread -v omp -k region -n 2048 -i 1000 -t 48 -r 5
+scal      cpu  spread -v omp -k region -n 4096 -i 1000 -t 1 -r 3
+scal      cpu  spread -v omp -k region -n 4096 -i 1000 -t 2 -r 3
+scal      cpu  spread -v omp -k region -n 4096 -i 1000 -t 4 -r 3
+scal      cpu  spread -v omp -k region -n 4096 -i 1000 -t 8 -r 5
+scal      cpu  spread -v omp -k region -n 4096 -i 1000 -t 12 -r 5
+scal      cpu  spread -v omp -k region -n 4096 -i 1000 -t 16 -r 5
+scal      cpu  spread -v omp -k region -n 4096 -i 1000 -t 24 -r 5
+scal      cpu  spread -v omp -k region -n 4096 -i 1000 -t 32 -r 5
+scal      cpu  spread -v omp -k region -n 4096 -i 1000 -t 40 -r 5
+scal      cpu  spread -v omp -k region -n 4096 -i 1000 -t 48 -r 5
+scal      cpu  spread -v omp -k region -n 8192 -i 1000 -t 1 -r 3 -w 0
+scal      cpu  spread -v omp -k region -n 8192 -i 1000 -t 2 -r 3 -w 0
+scal      cpu  spread -v omp -k region -n 8192 -i 1000 -t 4 -r 3
+scal      cpu  spread -v omp -k region -n 8192 -i 1000 -t 8 -r 3
+scal      cpu  spread -v omp -k region -n 8192 -i 1000 -t 12 -r 3
+scal      cpu  spread -v omp -k region -n 8192 -i 1000 -t 16 -r 3
+scal      cpu  spread -v omp -k region -n 8192 -i 1000 -t 24 -r 3
+scal      cpu  spread -v omp -k region -n 8192 -i 1000 -t 32 -r 3
+scal      cpu  spread -v omp -k region -n 8192 -i 1000 -t 40 -r 3
+scal      cpu  spread -v omp -k region -n 8192 -i 1000 -t 48 -r 3
+scal      cpu  spread -v omp -k region -n 16384 -i 1000 -t 8 -r 3 -w 0
+scal      cpu  spread -v omp -k region -n 16384 -i 1000 -t 12 -r 3 -w 0
+scal      cpu  spread -v omp -k region -n 16384 -i 1000 -t 16 -r 3 -w 0
+scal      cpu  spread -v omp -k region -n 16384 -i 1000 -t 24 -r 3 -w 0
+scal      cpu  spread -v omp -k region -n 16384 -i 1000 -t 32 -r 3 -w 0
+scal      cpu  spread -v omp -k region -n 16384 -i 1000 -t 40 -r 3 -w 0
+scal      cpu  spread -v omp -k region -n 16384 -i 1000 -t 48 -r 3 -w 0
+# afinidade: threads compactas (close) x espalhadas (spread)
+bind      cpu  close  -v omp -k region -n 2048 -i 1000 -t 1 -r 5
+bind      cpu  close  -v omp -k region -n 2048 -i 1000 -t 2 -r 5
+bind      cpu  close  -v omp -k region -n 2048 -i 1000 -t 4 -r 5
+bind      cpu  close  -v omp -k region -n 2048 -i 1000 -t 8 -r 5
+bind      cpu  close  -v omp -k region -n 2048 -i 1000 -t 12 -r 5
+bind      cpu  close  -v omp -k region -n 2048 -i 1000 -t 16 -r 5
+bind      cpu  close  -v omp -k region -n 2048 -i 1000 -t 24 -r 5
+bind      cpu  close  -v omp -k region -n 2048 -i 1000 -t 32 -r 5
+bind      cpu  close  -v omp -k region -n 2048 -i 1000 -t 40 -r 5
+bind      cpu  close  -v omp -k region -n 2048 -i 1000 -t 48 -r 5
+bind      cpu  close  -v omp -k region -n 8192 -i 1000 -t 1 -r 3 -w 0
+bind      cpu  close  -v omp -k region -n 8192 -i 1000 -t 2 -r 3 -w 0
+bind      cpu  close  -v omp -k region -n 8192 -i 1000 -t 4 -r 3
+bind      cpu  close  -v omp -k region -n 8192 -i 1000 -t 8 -r 3
+bind      cpu  close  -v omp -k region -n 8192 -i 1000 -t 12 -r 3
+bind      cpu  close  -v omp -k region -n 8192 -i 1000 -t 16 -r 3
+bind      cpu  close  -v omp -k region -n 8192 -i 1000 -t 24 -r 3
+bind      cpu  close  -v omp -k region -n 8192 -i 1000 -t 32 -r 3
+bind      cpu  close  -v omp -k region -n 8192 -i 1000 -t 40 -r 3
+bind      cpu  close  -v omp -k region -n 8192 -i 1000 -t 48 -r 3
+# variantes OpenMP: naive -> firsttouch -> region
+variant   cpu  spread -v omp -k naive -n 512 -i 1000 -t 48 -r 5
+variant   cpu  spread -v omp -k naive -n 1024 -i 1000 -t 48 -r 5
+variant   cpu  spread -v omp -k naive -n 2048 -i 1000 -t 48 -r 5
+variant   cpu  spread -v omp -k naive -n 4096 -i 1000 -t 48 -r 5
+variant   cpu  spread -v omp -k naive -n 8192 -i 1000 -t 48 -r 3
+variant   cpu  spread -v omp -k naive -n 16384 -i 1000 -t 48 -r 3 -w 0
+variant   cpu  spread -v omp -k naive -n 512 -i 1000 -t 1 -r 5
+variant   cpu  spread -v omp -k naive -n 512 -i 1000 -t 2 -r 5
+variant   cpu  spread -v omp -k naive -n 512 -i 1000 -t 4 -r 5
+variant   cpu  spread -v omp -k naive -n 512 -i 1000 -t 8 -r 5
+variant   cpu  spread -v omp -k naive -n 512 -i 1000 -t 12 -r 5
+variant   cpu  spread -v omp -k naive -n 512 -i 1000 -t 16 -r 5
+variant   cpu  spread -v omp -k naive -n 512 -i 1000 -t 24 -r 5
+variant   cpu  spread -v omp -k naive -n 512 -i 1000 -t 32 -r 5
+variant   cpu  spread -v omp -k naive -n 512 -i 1000 -t 40 -r 5
+variant   cpu  spread -v omp -k naive -n 8192 -i 1000 -t 1 -r 3 -w 0
+variant   cpu  spread -v omp -k naive -n 8192 -i 1000 -t 2 -r 3 -w 0
+variant   cpu  spread -v omp -k naive -n 8192 -i 1000 -t 4 -r 3
+variant   cpu  spread -v omp -k naive -n 8192 -i 1000 -t 8 -r 3
+variant   cpu  spread -v omp -k naive -n 8192 -i 1000 -t 12 -r 3
+variant   cpu  spread -v omp -k naive -n 8192 -i 1000 -t 16 -r 3
+variant   cpu  spread -v omp -k naive -n 8192 -i 1000 -t 24 -r 3
+variant   cpu  spread -v omp -k naive -n 8192 -i 1000 -t 32 -r 3
+variant   cpu  spread -v omp -k naive -n 8192 -i 1000 -t 40 -r 3
+variant   cpu  spread -v omp -k firsttouch -n 512 -i 1000 -t 48 -r 5
+variant   cpu  spread -v omp -k firsttouch -n 1024 -i 1000 -t 48 -r 5
+variant   cpu  spread -v omp -k firsttouch -n 2048 -i 1000 -t 48 -r 5
+variant   cpu  spread -v omp -k firsttouch -n 4096 -i 1000 -t 48 -r 5
+variant   cpu  spread -v omp -k firsttouch -n 8192 -i 1000 -t 48 -r 3
+variant   cpu  spread -v omp -k firsttouch -n 16384 -i 1000 -t 48 -r 3 -w 0
+variant   cpu  spread -v omp -k firsttouch -n 512 -i 1000 -t 1 -r 5
+variant   cpu  spread -v omp -k firsttouch -n 512 -i 1000 -t 2 -r 5
+variant   cpu  spread -v omp -k firsttouch -n 512 -i 1000 -t 4 -r 5
+variant   cpu  spread -v omp -k firsttouch -n 512 -i 1000 -t 8 -r 5
+variant   cpu  spread -v omp -k firsttouch -n 512 -i 1000 -t 12 -r 5
+variant   cpu  spread -v omp -k firsttouch -n 512 -i 1000 -t 16 -r 5
+variant   cpu  spread -v omp -k firsttouch -n 512 -i 1000 -t 24 -r 5
+variant   cpu  spread -v omp -k firsttouch -n 512 -i 1000 -t 32 -r 5
+variant   cpu  spread -v omp -k firsttouch -n 512 -i 1000 -t 40 -r 5
+variant   cpu  spread -v omp -k firsttouch -n 8192 -i 1000 -t 1 -r 3 -w 0
+variant   cpu  spread -v omp -k firsttouch -n 8192 -i 1000 -t 2 -r 3 -w 0
+variant   cpu  spread -v omp -k firsttouch -n 8192 -i 1000 -t 4 -r 3
+variant   cpu  spread -v omp -k firsttouch -n 8192 -i 1000 -t 8 -r 3
+variant   cpu  spread -v omp -k firsttouch -n 8192 -i 1000 -t 12 -r 3
+variant   cpu  spread -v omp -k firsttouch -n 8192 -i 1000 -t 16 -r 3
+variant   cpu  spread -v omp -k firsttouch -n 8192 -i 1000 -t 24 -r 3
+variant   cpu  spread -v omp -k firsttouch -n 8192 -i 1000 -t 32 -r 3
+variant   cpu  spread -v omp -k firsttouch -n 8192 -i 1000 -t 40 -r 3

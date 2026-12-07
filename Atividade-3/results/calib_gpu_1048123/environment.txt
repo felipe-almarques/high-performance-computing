@@ -1,0 +1,31 @@
+job=1048123.ada queue=testegpu host=adagp01 plan=plans/calib_gpu.txt
+date=2026-12-07T12:07:01-03:00
+AlmaLinux release 8.10 (Cerulean Leopard)
+4.18.0-553.150.1.el8_10.x86_64
+gcc (Spack GCC) 12.2.0
+cmake version 3.31.8
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+CPU(s):              128
+Core(s) per socket:  64
+Socket(s):           2
+NUMA node(s):        8
+Model name:          AMD EPYC 7662 64-Core Processor
+CPU MHz:             1996.326
+L2 cache:            512K
+L3 cache:            16384K
+NUMA node0 CPU(s):   0-15
+NUMA node1 CPU(s):   16-31
+NUMA node2 CPU(s):   32-47
+NUMA node3 CPU(s):   48-63
+NUMA node4 CPU(s):   64-79
+NUMA node5 CPU(s):   80-95
+NUMA node6 CPU(s):   96-111
+NUMA node7 CPU(s):   112-127
+              total        used        free      shared  buff/cache   available
+Mem:            502          89         362          12          51         396
+affinity: pid 448755's current affinity list: 120-127
+GPU 0: NVIDIA A100-PCIE-40GB (UUID: GPU-58d45e3f-6e4f-313d-322e-8f8db946b5ab)
+  MIG 4g.20gb     Device  0: (UUID: MIG-1b1af227-842f-5189-858d-3eb8a715803a)
+name, driver_version, clocks.max.sm [MHz], clocks.max.memory [MHz], mig.mode.current
+NVIDIA A100-PCIE-40GB, 570.124.06, 1410 MHz, 1215 MHz, Enabled

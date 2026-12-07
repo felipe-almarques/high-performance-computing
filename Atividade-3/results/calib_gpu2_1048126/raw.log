@@ -1,0 +1,56 @@
+### 12:09:53 calib2 cuda bind=- -v cuda -k shared -n 8192 -i 1000 -r 3
+INFO,prog=jacobi_cuda,tag=calib2,version=cuda,variant=shared,n=8192,iters=1000,reps=3,warmup=1,seed=1,rtol=1e-05,atol=1e-06,host=adagp01,cc=12.2.0
+INFO,gpu=NVIDIA A100-PCIE-40GB MIG 4g.20gb,cc=8.0,sms=56,mem_total_gib=19.62,l2_mib=20.0,smem_per_block_kib=48,sm_clock_mhz=1410,mem_clock_mhz=1215,bus_bits=2560,driver=12080,runtime=12080,visible=MIG-1b1af227-842f-5189-858d-3eb8a715803a
+HEADER,tag,version,variant,n,iters,threads,bind,bx,by,cy,pinned,rep,time_s,glups,gbs,h2d_s,d2h_s
+RESULT,calib2,cuda,shared,8192,1000,1,-,32,8,8,1,0,1.755779,38.2030,305.624,0.021155,0.010719
+RESULT,calib2,cuda,shared,8192,1000,1,-,32,8,8,1,1,1.755787,38.2029,305.623,0.021272,0.010564
+RESULT,calib2,cuda,shared,8192,1000,1,-,32,8,8,1,2,1.755692,38.2049,305.640,0.021167,0.010801
+VERIFY,calib2,cuda,shared,8192,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.138,0.445,cache
+### 12:10:02 calib2 cuda bind=- -v cuda -k fused2 -n 8192 -i 1000 -r 3
+INFO,prog=jacobi_cuda,tag=calib2,version=cuda,variant=fused2,n=8192,iters=1000,reps=3,warmup=1,seed=1,rtol=1e-05,atol=1e-06,host=adagp01,cc=12.2.0
+INFO,gpu=NVIDIA A100-PCIE-40GB MIG 4g.20gb,cc=8.0,sms=56,mem_total_gib=19.62,l2_mib=20.0,smem_per_block_kib=48,sm_clock_mhz=1410,mem_clock_mhz=1215,bus_bits=2560,driver=12080,runtime=12080,visible=MIG-1b1af227-842f-5189-858d-3eb8a715803a
+HEADER,tag,version,variant,n,iters,threads,bind,bx,by,cy,pinned,rep,time_s,glups,gbs,h2d_s,d2h_s
+RESULT,calib2,cuda,fused2,8192,1000,1,-,32,8,8,1,0,1.750484,38.3186,306.549,0.021215,0.010575
+RESULT,calib2,cuda,fused2,8192,1000,1,-,32,8,8,1,1,1.750379,38.3209,306.567,0.021252,0.010566
+RESULT,calib2,cuda,fused2,8192,1000,1,-,32,8,8,1,2,1.750390,38.3207,306.565,0.021154,0.010762
+VERIFY,calib2,cuda,fused2,8192,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.138,0.090,cache
+### 12:10:10 calib2 cuda bind=- -v cuda -k fused2 -n 8192 -i 1000 -r 3 --bx 64 --by 8
+INFO,prog=jacobi_cuda,tag=calib2,version=cuda,variant=fused2,n=8192,iters=1000,reps=3,warmup=1,seed=1,rtol=1e-05,atol=1e-06,host=adagp01,cc=12.2.0
+INFO,gpu=NVIDIA A100-PCIE-40GB MIG 4g.20gb,cc=8.0,sms=56,mem_total_gib=19.62,l2_mib=20.0,smem_per_block_kib=48,sm_clock_mhz=1410,mem_clock_mhz=1215,bus_bits=2560,driver=12080,runtime=12080,visible=MIG-1b1af227-842f-5189-858d-3eb8a715803a
+HEADER,tag,version,variant,n,iters,threads,bind,bx,by,cy,pinned,rep,time_s,glups,gbs,h2d_s,d2h_s
+RESULT,calib2,cuda,fused2,8192,1000,1,-,64,8,8,1,0,2.093195,32.0448,256.359,0.021187,0.010608
+RESULT,calib2,cuda,fused2,8192,1000,1,-,64,8,8,1,1,2.093021,32.0475,256.380,0.021058,0.010822
+RESULT,calib2,cuda,fused2,8192,1000,1,-,64,8,8,1,2,2.092994,32.0479,256.383,0.021265,0.010558
+VERIFY,calib2,cuda,fused2,8192,1000,1,-,64,8,8,0.000e+00,0.000e+00,0,OK,0.151,0.085,cache
+### 12:10:20 calib2 cuda bind=- -v cuda -k fused2 -n 8192 -i 1000 -r 3 --bx 32 --by 16
+INFO,prog=jacobi_cuda,tag=calib2,version=cuda,variant=fused2,n=8192,iters=1000,reps=3,warmup=1,seed=1,rtol=1e-05,atol=1e-06,host=adagp01,cc=12.2.0
+INFO,gpu=NVIDIA A100-PCIE-40GB MIG 4g.20gb,cc=8.0,sms=56,mem_total_gib=19.62,l2_mib=20.0,smem_per_block_kib=48,sm_clock_mhz=1410,mem_clock_mhz=1215,bus_bits=2560,driver=12080,runtime=12080,visible=MIG-1b1af227-842f-5189-858d-3eb8a715803a
+HEADER,tag,version,variant,n,iters,threads,bind,bx,by,cy,pinned,rep,time_s,glups,gbs,h2d_s,d2h_s
+RESULT,calib2,cuda,fused2,8192,1000,1,-,32,16,8,1,0,2.113812,31.7323,253.858,0.021283,0.010762
+RESULT,calib2,cuda,fused2,8192,1000,1,-,32,16,8,1,1,2.113797,31.7325,253.860,0.021055,0.010545
+RESULT,calib2,cuda,fused2,8192,1000,1,-,32,16,8,1,2,2.113902,31.7309,253.848,0.021191,0.010599
+VERIFY,calib2,cuda,fused2,8192,1000,1,-,32,16,8,0.000e+00,0.000e+00,0,OK,0.137,0.080,cache
+### 12:10:30 calib2 cuda bind=- -v cuda -k fused2 -n 8192 -i 1000 -r 3 --bx 128 --by 4
+INFO,prog=jacobi_cuda,tag=calib2,version=cuda,variant=fused2,n=8192,iters=1000,reps=3,warmup=1,seed=1,rtol=1e-05,atol=1e-06,host=adagp01,cc=12.2.0
+INFO,gpu=NVIDIA A100-PCIE-40GB MIG 4g.20gb,cc=8.0,sms=56,mem_total_gib=19.62,l2_mib=20.0,smem_per_block_kib=48,sm_clock_mhz=1410,mem_clock_mhz=1215,bus_bits=2560,driver=12080,runtime=12080,visible=MIG-1b1af227-842f-5189-858d-3eb8a715803a
+HEADER,tag,version,variant,n,iters,threads,bind,bx,by,cy,pinned,rep,time_s,glups,gbs,h2d_s,d2h_s
+RESULT,calib2,cuda,fused2,8192,1000,1,-,128,4,8,1,0,1.903142,35.2449,281.959,0.021161,0.010701
+RESULT,calib2,cuda,fused2,8192,1000,1,-,128,4,8,1,1,1.903138,35.2450,281.960,0.021143,0.010606
+RESULT,calib2,cuda,fused2,8192,1000,1,-,128,4,8,1,2,1.903123,35.2453,281.962,0.021081,0.010709
+VERIFY,calib2,cuda,fused2,8192,1000,1,-,128,4,8,0.000e+00,0.000e+00,0,OK,0.137,0.080,cache
+### 12:10:40 calib2 cuda bind=- -v cuda -k fused2 -n 512 -i 1000 -r 3
+INFO,prog=jacobi_cuda,tag=calib2,version=cuda,variant=fused2,n=512,iters=1000,reps=3,warmup=1,seed=1,rtol=1e-05,atol=1e-06,host=adagp01,cc=12.2.0
+INFO,gpu=NVIDIA A100-PCIE-40GB MIG 4g.20gb,cc=8.0,sms=56,mem_total_gib=19.62,l2_mib=20.0,smem_per_block_kib=48,sm_clock_mhz=1410,mem_clock_mhz=1215,bus_bits=2560,driver=12080,runtime=12080,visible=MIG-1b1af227-842f-5189-858d-3eb8a715803a
+HEADER,tag,version,variant,n,iters,threads,bind,bx,by,cy,pinned,rep,time_s,glups,gbs,h2d_s,d2h_s
+RESULT,calib2,cuda,fused2,512,1000,1,-,32,8,8,1,0,0.006781,38.3588,306.871,0.000126,0.000065
+RESULT,calib2,cuda,fused2,512,1000,1,-,32,8,8,1,1,0.006775,38.3929,307.143,0.000120,0.000064
+RESULT,calib2,cuda,fused2,512,1000,1,-,32,8,8,1,2,0.006779,38.3697,306.958,0.000121,0.000064
+VERIFY,calib2,cuda,fused2,512,1000,1,-,32,8,8,0.000e+00,0.000e+00,0,OK,0.001,0.023,cache
+### 12:10:41 calib2 cuda bind=- -v cuda -k coarse -n 8192 -i 1000 -r 3 --cy 16
+INFO,prog=jacobi_cuda,tag=calib2,version=cuda,variant=coarse,n=8192,iters=1000,reps=3,warmup=1,seed=1,rtol=1e-05,atol=1e-06,host=adagp01,cc=12.2.0
+INFO,gpu=NVIDIA A100-PCIE-40GB MIG 4g.20gb,cc=8.0,sms=56,mem_total_gib=19.62,l2_mib=20.0,smem_per_block_kib=48,sm_clock_mhz=1410,mem_clock_mhz=1215,bus_bits=2560,driver=12080,runtime=12080,visible=MIG-1b1af227-842f-5189-858d-3eb8a715803a
+HEADER,tag,version,variant,n,iters,threads,bind,bx,by,cy,pinned,rep,time_s,glups,gbs,h2d_s,d2h_s
+RESULT,calib2,cuda,coarse,8192,1000,1,-,32,8,16,1,0,0.828135,80.9965,647.972,0.021106,0.010841
+RESULT,calib2,cuda,coarse,8192,1000,1,-,32,8,16,1,1,0.828133,80.9968,647.974,0.021305,0.010562
+RESULT,calib2,cuda,coarse,8192,1000,1,-,32,8,16,1,2,0.828126,80.9975,647.980,0.021210,0.010772
+VERIFY,calib2,cuda,coarse,8192,1000,1,-,32,8,16,0.000e+00,0.000e+00,0,OK,0.138,0.081,cache

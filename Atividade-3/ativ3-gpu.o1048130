@@ -1,0 +1,50 @@
+ctest: 100% tests passed, 0 tests failed out of 23
+12:22:46 size cuda bind=- -v cuda -k naive -n 512 -i 1000 -r 5 rc=0 VERIFY,OK,0.001
+12:22:47 size cuda bind=- -v cuda -k shared -n 512 -i 1000 -r 5 rc=0 VERIFY,OK,0.001
+12:22:47 size cuda bind=- -v cuda -k shared_rt -n 512 -i 1000 -r 5 rc=0 VERIFY,OK,0.001
+12:22:48 size cuda bind=- -v cuda -k coarse -n 512 -i 1000 -r 5 rc=0 VERIFY,OK,0.001
+12:22:48 size cuda bind=- -v cuda -k fused2 -n 512 -i 1000 -r 5 rc=0 VERIFY,OK,0.001
+12:22:48 size cuda bind=- -v cuda -k fused2_rt -n 512 -i 1000 -r 5 rc=0 VERIFY,OK,0.001
+12:22:49 size cuda bind=- -v cuda -k graph -n 512 -i 1000 -r 5 rc=0 VERIFY,OK,0.001
+12:22:49 size cuda bind=- -v cuda -k naive -n 1024 -i 1000 -r 5 rc=0 VERIFY,OK,0.002
+12:22:50 size cuda bind=- -v cuda -k shared -n 1024 -i 1000 -r 5 rc=0 VERIFY,OK,0.002
+12:22:50 size cuda bind=- -v cuda -k shared_rt -n 1024 -i 1000 -r 5 rc=0 VERIFY,OK,0.002
+12:22:51 size cuda bind=- -v cuda -k coarse -n 1024 -i 1000 -r 5 rc=0 VERIFY,OK,0.002
+12:22:51 size cuda bind=- -v cuda -k fused2 -n 1024 -i 1000 -r 5 rc=0 VERIFY,OK,0.002
+12:22:52 size cuda bind=- -v cuda -k fused2_rt -n 1024 -i 1000 -r 5 rc=0 VERIFY,OK,0.002
+12:22:52 size cuda bind=- -v cuda -k graph -n 1024 -i 1000 -r 5 rc=0 VERIFY,OK,0.002
+12:22:53 size cuda bind=- -v cuda -k naive -n 2048 -i 1000 -r 5 rc=0 VERIFY,OK,0.009
+12:22:54 size cuda bind=- -v cuda -k shared -n 2048 -i 1000 -r 5 rc=0 VERIFY,OK,0.008
+12:22:55 size cuda bind=- -v cuda -k shared_rt -n 2048 -i 1000 -r 5 rc=0 VERIFY,OK,0.008
+12:22:56 size cuda bind=- -v cuda -k coarse -n 2048 -i 1000 -r 5 rc=0 VERIFY,OK,0.009
+12:22:57 size cuda bind=- -v cuda -k fused2 -n 2048 -i 1000 -r 5 rc=0 VERIFY,OK,0.008
+12:22:58 size cuda bind=- -v cuda -k fused2_rt -n 2048 -i 1000 -r 5 rc=0 VERIFY,OK,0.008
+12:22:59 size cuda bind=- -v cuda -k graph -n 2048 -i 1000 -r 5 rc=0 VERIFY,OK,0.008
+12:23:01 size cuda bind=- -v cuda -k naive -n 4096 -i 1000 -r 5 rc=0 VERIFY,OK,0.034
+12:23:03 size cuda bind=- -v cuda -k shared -n 4096 -i 1000 -r 5 rc=0 VERIFY,OK,0.034
+12:23:06 size cuda bind=- -v cuda -k shared_rt -n 4096 -i 1000 -r 5 rc=0 VERIFY,OK,0.034
+12:23:08 size cuda bind=- -v cuda -k coarse -n 4096 -i 1000 -r 5 rc=0 VERIFY,OK,0.034
+12:23:10 size cuda bind=- -v cuda -k fused2 -n 4096 -i 1000 -r 5 rc=0 VERIFY,OK,0.034
+12:23:13 size cuda bind=- -v cuda -k fused2_rt -n 4096 -i 1000 -r 5 rc=0 VERIFY,OK,0.034
+12:23:15 size cuda bind=- -v cuda -k graph -n 4096 -i 1000 -r 5 rc=0 VERIFY,OK,0.034
+12:23:22 size cuda bind=- -v cuda -k naive -n 8192 -i 1000 -r 5 rc=0 VERIFY,OK,0.141
+12:23:30 size cuda bind=- -v cuda -k shared -n 8192 -i 1000 -r 5 rc=0 VERIFY,OK,0.136
+12:23:41 size cuda bind=- -v cuda -k shared_rt -n 8192 -i 1000 -r 5 rc=0 VERIFY,OK,0.136
+12:23:48 size cuda bind=- -v cuda -k coarse -n 8192 -i 1000 -r 5 rc=0 VERIFY,OK,0.136
+12:23:54 size cuda bind=- -v cuda -k fused2 -n 8192 -i 1000 -r 5 rc=0 VERIFY,OK,0.136
+12:24:04 size cuda bind=- -v cuda -k fused2_rt -n 8192 -i 1000 -r 5 rc=0 VERIFY,OK,0.137
+12:24:10 size cuda bind=- -v cuda -k graph -n 8192 -i 1000 -r 5 rc=0 VERIFY,OK,0.137
+12:24:29 size cuda bind=- -v cuda -k naive -n 16384 -i 1000 -r 3 rc=0 VERIFY,OK,0.545
+12:24:52 size cuda bind=- -v cuda -k shared -n 16384 -i 1000 -r 3 rc=0 VERIFY,OK,0.547
+12:25:20 size cuda bind=- -v cuda -k shared_rt -n 16384 -i 1000 -r 3 rc=0 VERIFY,OK,0.558
+12:25:38 size cuda bind=- -v cuda -k coarse -n 16384 -i 1000 -r 3 rc=0 VERIFY,OK,0.547
+12:25:54 size cuda bind=- -v cuda -k fused2 -n 16384 -i 1000 -r 3 rc=0 VERIFY,OK,0.546
+12:26:20 size cuda bind=- -v cuda -k fused2_rt -n 16384 -i 1000 -r 3 rc=0 VERIFY,OK,0.578
+12:26:38 size cuda bind=- -v cuda -k graph -n 16384 -i 1000 -r 3 rc=0 VERIFY,OK,0.548
+12:26:38 pageable cuda bind=- -v cuda -k naive -n 512 -i 1000 --pageable -r 5 rc=0 VERIFY,OK,0.001
+12:26:39 pageable cuda bind=- -v cuda -k naive -n 1024 -i 1000 --pageable -r 5 rc=0 VERIFY,OK,0.002
+12:26:40 pageable cuda bind=- -v cuda -k naive -n 2048 -i 1000 --pageable -r 5 rc=0 VERIFY,OK,0.008
+12:26:42 pageable cuda bind=- -v cuda -k naive -n 4096 -i 1000 --pageable -r 5 rc=0 VERIFY,OK,0.035
+12:26:49 pageable cuda bind=- -v cuda -k naive -n 8192 -i 1000 --pageable -r 5 rc=0 VERIFY,OK,0.137
+12:27:08 pageable cuda bind=- -v cuda -k naive -n 16384 -i 1000 --pageable -r 3 rc=0 VERIFY,OK,0.565
+Resultados em /home/lovelace/proj/proj1164/f236106/hpc-ativ3/results/gpu_sizes_1048130 (0 falhas)

@@ -1,0 +1,20 @@
+Internal ctest changing into directory: /home/lovelace/proj/proj1164/f236106/hpc-ativ3/build-cpu
+Test project /home/lovelace/proj/proj1164/f236106/hpc-ativ3/build-cpu
+    Start 1: seq_n67_it13
+1/7 Test #1: seq_n67_it13 .....................   Passed    0.00 sec
+    Start 2: omp_naive_n67_it13
+2/7 Test #2: omp_naive_n67_it13 ...............   Passed    0.00 sec
+    Start 3: omp_naive_n130_it20
+3/7 Test #3: omp_naive_n130_it20 ..............   Passed    0.00 sec
+    Start 4: omp_firsttouch_n67_it13
+4/7 Test #4: omp_firsttouch_n67_it13 ..........   Passed    0.00 sec
+    Start 5: omp_firsttouch_n130_it20
+5/7 Test #5: omp_firsttouch_n130_it20 .........   Passed    0.00 sec
+    Start 6: omp_region_n67_it13
+6/7 Test #6: omp_region_n67_it13 ..............   Passed    0.00 sec
+    Start 7: omp_region_n130_it20
+7/7 Test #7: omp_region_n130_it20 .............   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 7
+
+Total Test time (real) =   0.03 sec

@@ -1,0 +1,30 @@
+-- The C compiler identification is GNU 12.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /opt/pub/spack/gcc/12.2.0/gcc/8.5.0/bin/gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found OpenMP_C: -fopenmp (found version "4.5")
+-- Found OpenMP: TRUE (found version "4.5")
+-- Looking for a CUDA compiler
+-- Looking for a CUDA compiler - /opt/pub/cuda/12.8/bin/nvcc
+-- The CUDA compiler identification is NVIDIA 12.8.93 with host compiler GNU 12.2.0
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /opt/pub/cuda/12.8/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Configuring done (24.8s)
+-- Generating done (1.0s)
+-- Build files have been written to: /home/lovelace/proj/proj1164/f236106/hpc-ativ3/build-gpu
+[ 12%] Building C object CMakeFiles/jcommon.dir/src/common.c.o
+[ 25%] Linking C static library libjcommon.a
+[ 25%] Built target jcommon
+[ 37%] Building CUDA object CMakeFiles/jacobi_cuda.dir/src/main_cuda.cu.o
+[ 50%] Building CUDA object CMakeFiles/jacobi_cuda.dir/src/jacobi_cuda.cu.o
+[ 62%] Building C object CMakeFiles/jacobi_cpu.dir/src/main_cpu.c.o
+[ 75%] Building C object CMakeFiles/jacobi_cpu.dir/src/jacobi_omp.c.o
+[ 87%] Linking C executable jacobi_cpu
+[ 87%] Built target jacobi_cpu
+[100%] Linking CUDA executable jacobi_cuda
+[100%] Built target jacobi_cuda

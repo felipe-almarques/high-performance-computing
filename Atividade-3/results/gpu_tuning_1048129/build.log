@@ -1,0 +1,10 @@
+-- Configuring done (0.0s)
+-- Generating done (0.9s)
+-- Build files have been written to: /home/lovelace/proj/proj1164/f236106/hpc-ativ3/build-gpu
+[ 12%] Building C object CMakeFiles/jcommon.dir/src/common.c.o
+[ 25%] Linking C static library libjcommon.a
+[ 25%] Built target jcommon
+[ 50%] Linking C executable jacobi_cpu
+[ 50%] Linking CUDA executable jacobi_cuda
+[100%] Built target jacobi_cpu
+[100%] Built target jacobi_cuda

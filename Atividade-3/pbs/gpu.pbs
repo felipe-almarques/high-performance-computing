@@ -1,0 +1,17 @@
+#!/bin/bash
+# -----------------------------------------------------------------------------
+# Experimentos CUDA na fila testegpu (1 GPU: partição MIG 4g.20gb de uma
+# NVIDIA A100-PCIE-40GB; limite de 30 min). Compila, roda o ctest e o plano:
+#   qsub -v PLAN=plans/gpu.txt pbs/gpu.pbs
+# Para uma A100 inteira, use a fila umagpu (16 núcleos, 1 GPU):
+#   qsub -q umagpu -l select=1:ncpus=16:ngpus=1 -v PLAN=plans/gpu.txt pbs/gpu.pbs
+# -----------------------------------------------------------------------------
+#PBS -N ativ3-gpu
+#PBS -q testegpu
+#PBS -l select=1:ncpus=8:ngpus=1
+#PBS -l walltime=00:30:00
+#PBS -j oe
+
+cd "$PBS_O_WORKDIR"
+source ./env.sh
+bash scripts/run_plan.sh gpu "${PLAN:-plans/gpu.txt}"
