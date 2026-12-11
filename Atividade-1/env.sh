@@ -10,7 +10,9 @@ export ATIV1_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # --- Versões (mantidas idênticas no host e no contêiner) ----------------------
 export SPACK_VERSION="v1.2.2"          # release estável do Spack
 export MPICH_VERSION="5.0.2"           # última versão estável do MPICH
-export UCX_VERSION="1.23.0"            # mesma versão de UCX no host e no contêiner
+# (UCX_PKG_VERSION, e não UCX_VERSION: o UCX lê toda variável UCX_* como opção
+# própria e avisaria "unused environment variable" em todos os logs)
+export UCX_PKG_VERSION="1.23.0"        # mesma versão de UCX no host e no contêiner
 export OSU_VERSION="7.5.3"             # última versão estável dos OSU Micro-Benchmarks
 
 # --- Spack isolado no espaço do usuário ---------------------------------------
@@ -26,7 +28,7 @@ export SPACK_ENV_DIR="$ATIV1_DIR/spack"
 # Imagens .sif/.def ficam no $HOME; cache em /work; TMPDIR em /tmp (nunca /work).
 export APPTAINER_MODULE="apptainer/1.5.0"
 export SIF_DIR="$HOME/containers"
-export SIF="$SIF_DIR/osu-mpich${MPICH_VERSION}-ucx${UCX_VERSION}.sif"
+export SIF="$SIF_DIR/osu-mpich${MPICH_VERSION}-ucx${UCX_PKG_VERSION}.sif"
 export APPTAINER_CACHEDIR="/work/$USER/.apptainer/cache"
 export APPTAINER_TMPDIR="/tmp/$USER-apptainer"
 

@@ -1,3 +1,6 @@
+# Normaliza tudo que for texto para LF (scripts precisam rodar no Linux do cluster)
+* text=auto eol=lf
+
 *.sh text eol=lf
 *.pbs text eol=lf
 *.def text eol=lf

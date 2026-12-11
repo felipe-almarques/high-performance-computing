@@ -2,3 +2,5 @@ context/
 .env
 .ssh
 report/
+# pastas com os entregáveis para submissão (geradas localmente)
+entrega/
